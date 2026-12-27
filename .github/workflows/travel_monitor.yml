@@ -1,0 +1,53 @@
+name: Travel Price Monitor & Dashboard (KST 08:30 & 20:30)
+
+on:
+  schedule:
+    # KST 08:30 = UTC 23:30 (전날)
+    - cron: '30 23 * * *'
+    # KST 20:30 = UTC 11:30
+    - cron: '30 11 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: travel-price-monitor
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Run travel monitor and build dashboard
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+        run: |
+          python scripts/01_travel_monitor.py
+          python scripts/03_build_dashboard.py
+
+      - name: Safely commit updated report and GitHub Pages dashboard
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html intermediate_results/latest_report.md intermediate_results/alert_state.json intermediate_results/monitor.log primary_data/price_history.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update travel monitor report and dashboard"
+            git pull --rebase origin main || true
+            git push || true
+          fi

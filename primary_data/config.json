@@ -1,0 +1,109 @@
+{
+  "timezone": "Asia/Seoul",
+  "schedule_kst": ["08:30", "20:30"],
+  "alert_threshold_drop_pct": 5.0,
+  "trips": [
+    {
+      "id": "gangneung_2027_01",
+      "name": "강릉 1박 2일 (3명: 06년생+07년생 2명)",
+      "depart_date": "2027-01-11",
+      "return_date": "2027-01-12",
+      "guests": 3,
+      "transport": {
+        "type": "KTX",
+        "origin": "서울역",
+        "destination": "강릉역",
+        "preferred_depart_window": "08:00~11:00",
+        "preferred_return_window": "15:00~20:00",
+        "baseline_total_krw": 165600
+      },
+      "lodging": {
+        "area": "강릉역·교동택지 또는 경포·강문해변 중심가 (안전·좋은 위치)",
+        "platforms": ["NOL(야놀자)", "여기어때", "아고다", "트립닷컴", "에어비앤비", "공식 홈페이지"],
+        "baseline_total_krw": 180000,
+        "notes": "3명 취침 가능(침대 2개 이상 또는 트리플/온돌), 한국 연 나이 기준 07년생도 2027년 1월 성인 출입 가능, 3:3·게스트하우스 파티·소셜 스팟 병행 체크"
+      }
+    },
+    {
+      "id": "fukuoka_w1_2027_01",
+      "name": "후쿠오카 1주차 합동 3박 4일 (2명: 06년생 본인+07년생 동행 1명)",
+      "depart_date": "2027-01-21",
+      "return_date": "2027-01-24",
+      "guests": 2,
+      "transport": {
+        "type": "FLIGHT",
+        "origin": "ICN",
+        "destination": "FUK",
+        "preferred_depart_window": "06:30~10:30",
+        "preferred_return_window": "13:00~19:00",
+        "must_arrive_before": "2027-01-21T16:30:00+09:00",
+        "event_note": "1/21(목) 19:00 @ne_shigan 한일교류회 참석 필수 → 오전 일찍 출발 우선",
+        "baseline_per_person_krw": 548300,
+        "baseline_detail": "이스타 ZE643 07:00~08:30 + 에어서울 RS458 17:00~18:35 (위탁 15kg 포함)"
+      },
+      "lodging": {
+        "area": "후쿠오카 텐진·다이묘·이마이즈미·야쿠인",
+        "platforms": ["NOL(야놀자)", "여기어때", "트립닷컴", "아고다", "에어비앤비", "공식 홈페이지"],
+        "baseline_total_krw": 408192,
+        "baseline_detail": "201호 신축(싱글2 분리, 3박 40.8만, 숙박세 별도) / 대안 T103(1층, 3박 39.3만)",
+        "notes": "2인 분리 침대 선호, 짐 보관·체크인 시간·현지 숙박세 포함 여부 병기"
+      }
+    },
+    {
+      "id": "solo_w2_plan_a_fukuoka",
+      "name": "2주차 플랜 A: 본인 단독 후쿠오카 잔류 + 사가 당일 원정 (1명)",
+      "depart_date": "2027-01-24",
+      "return_date_candidates": ["2027-01-31", "2027-02-01"],
+      "guests": 1,
+      "transport": {
+        "type": "FLIGHT_ROUNDTRIP",
+        "origin": "ICN",
+        "destination": "FUK",
+        "depart_date": "2027-01-21",
+        "return_dates": ["2027-01-31", "2027-02-01"],
+        "baseline_per_person_krw": 550000
+      },
+      "lodging": {
+        "area": "후쿠오카 텐진·하카타 1인 숙소 (무료취소 조건 우선)",
+        "nights": 7,
+        "baseline_total_krw": 560000
+      }
+    },
+    {
+      "id": "solo_w2_plan_b_tokyo",
+      "name": "2주차 플랜 B: 본인 단독 도쿄 이동 다구간 (1명, 1주차 애프터 0명 비상용)",
+      "depart_date": "2027-01-24",
+      "return_date_candidates": ["2027-01-31", "2027-02-01"],
+      "guests": 1,
+      "transport": {
+        "type": "MULTI_CITY_PLUS_DOMESTIC",
+        "intl_open_jaw": "ICN(1/21 오전)->FUK / TYO(1/31 또는 2/1)->ICN",
+        "domestic_one_way": "FUK(1/24 저녁 또는 1/25)->HND/NRT",
+        "baseline_total_per_person_krw": 700000
+      },
+      "lodging": {
+        "area": "도쿄 신주쿠·다카다노바바·이케부쿠로 1인 숙소 (무료취소 조건 우선)",
+        "nights": 7,
+        "baseline_total_krw": 700000
+      }
+    },
+    {
+      "id": "solo_w2_plan_c_kansai",
+      "name": "2주차 플랜 C: 간사이·오사카 KIX 다구간 + 1/25 국내선 (1명)",
+      "depart_date": "2027-01-24",
+      "return_date_candidates": ["2027-01-31", "2027-02-01"],
+      "guests": 1,
+      "transport": {
+        "type": "MULTI_CITY_PLUS_DOMESTIC",
+        "intl_open_jaw": "ICN(1/21 오전)->FUK / KIX(1/31 또는 2/1)->ICN",
+        "domestic_one_way": "FUK(1/25)->KIX",
+        "baseline_total_per_person_krw": 550000
+      },
+      "lodging": {
+        "area": "교토·오사카 1인 숙소 (무료취소 조건 우선, 나라 단독 불가)",
+        "nights": 7,
+        "baseline_total_krw": 560000
+      }
+    }
+  ]
+}
