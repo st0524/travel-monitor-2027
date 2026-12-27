@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 KST",
+  "updated_at": "2026-12-27 22:02 KST (인스타·네이버 심층 반영)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -34,7 +34,7 @@
     },
     {
       "tag": "강릉 파티",
-      "text": "강릉 1/11(월) 솔게스트하우스 비숙박 파티 또는 씨에스타 불멍파티(3인 예약 시 월요일 오픈) 사전 문의·예약"
+      "text": "강릉 1/11(월) 솔게스트하우스 02~07년생 50% 할인 링크(naver.me/5t79bqD3) 또는 씨에스타 불멍파티(3인 예약 시 월요일 오픈, 1.5만) 사전 문의"
     },
     {
       "tag": "사전 DM",
@@ -76,11 +76,15 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["월요일 확정", "비숙박 가능", "3인 합동"],
+        "tags": [
+          "월요일 확정",
+          "비숙박 가능",
+          "3인 합동"
+        ],
         "schedule": "2027-01-11(월) 저녁 1차·2차 파티 (사전 예약)",
         "location": "강릉 경포해변 권역",
-        "cost_and_rule": "풀패키지 50,000원 / 1차만 35,000원 (07년생 전원 성인 신분증 필수)",
-        "summary": "1월 11일 월요일에도 구매·운영 확인된 경포 대표 게하 파티. 사전 3:3 동행 불발 시 가장 안정적인 대안.",
+        "cost_and_rule": "1+2차 50,000원 / 1차 35,000원 — 02~07년생 50% 할인 이벤트 진행 중! (https://naver.me/5t79bqD3)",
+        "summary": "365일 연중무휴 운영. 1/11(월) 비숙박 구매 가능 + 02~07년생 50% 할인 링크 확인됨(전원 할인 대상!). 평일 2차는 펍파티로 운영될 수 있음.",
         "source": "솔게스트하우스 공식몰",
         "url": "https://www.solguest.com/item_list.php?category_id=372"
       },
@@ -91,7 +95,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["3인 예약 시 월요일 오픈", "가성비 1.5만"],
+        "tags": [
+          "3인 예약 시 월요일 오픈",
+          "가성비 1.5만"
+        ],
         "schedule": "평일(1/11 월) 3명 이상 예약 시 오픈",
         "location": "강릉 경포 권역",
         "cost_and_rule": "1인 15,000원 (3인 일행이므로 최소 개설 인원 충족)",
@@ -106,7 +113,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["비숙박 1~2차", "평일 모객 확인 필수"],
+        "tags": [
+          "비숙박 1~2차",
+          "평일 모객 확인 필수"
+        ],
         "schedule": "2027-01-11(월) 평일 모객 여부 사전 확인 필수",
         "location": "강릉 경포 권역",
         "cost_and_rule": "비숙박 1~2차 60,000~70,000원",
@@ -121,7 +131,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["월요일 영업", "3차 합석 최다"],
+        "tags": [
+          "월요일 영업",
+          "3차 합석 최다"
+        ],
         "schedule": "월요일 영업 17:00~02:00",
         "location": "강릉 경포 (솔게스트하우스 1층)",
         "cost_and_rule": "일반 주점 이용 (신분증 필수)",
@@ -136,7 +149,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["소셜 바", "심야 운영"],
+        "tags": [
+          "소셜 바",
+          "심야 운영"
+        ],
         "schedule": "20:00~04:00 (월요일 운영 확인 권장)",
         "location": "강릉 시내/해변 권역",
         "cost_and_rule": "주류·안주 개별 주문 (신분증 필수)",
@@ -151,7 +167,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["교동택지", "로테이션 교류"],
+        "tags": [
+          "교동택지",
+          "로테이션 교류"
+        ],
         "schedule": "21:00~05:00 (주의: 대동집 교동점은 월요일 정기휴무)",
         "location": "강릉 교동택지 대학가",
         "cost_and_rule": "일반 주점 이용 (신분증 필수)",
@@ -166,7 +185,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["교동택지", "내향인 친화"],
+        "tags": [
+          "교동택지",
+          "내향인 친화"
+        ],
         "schedule": "19:00~03:00",
         "location": "강릉 교동택지",
         "cost_and_rule": "QR 주문 시스템, 일반 주점 이용",
@@ -181,7 +203,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["제외 기준", "주말·직장인 전용"],
+        "tags": [
+          "제외 기준",
+          "주말·직장인 전용"
+        ],
         "schedule": "주말 중심 운영 (1/11 월요일 미개최)",
         "location": "강릉 시내",
         "cost_and_rule": "주말·직장인 연령대 위주로 20~21세 평일 일정에 부적합",
@@ -198,7 +223,11 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["낮 카페", "비음주", "취소 대기 1순위"],
+        "tags": [
+          "낮 카페",
+          "비음주",
+          "취소 대기 1순위"
+        ],
         "schedule": "2027-01-23(토) 10:00~11:30",
         "location": "후쿠오카 시내 카페 (확정 후 안내)",
         "cost_and_rule": "참가비 500엔 + 음료 1잔, 만 19세 동행 가능 (LINE @633gaqse)",
@@ -213,7 +242,10 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["1/21 확정 앵커", "만19세 논알콜 사전확인 필수"],
+        "tags": [
+          "1/21 확정 앵커",
+          "만19세 논알콜 사전확인 필수"
+        ],
         "schedule": "2027-01-21(목) 19:00~ (오전 항공 출발 필수)",
         "location": "후쿠오카 텐진·다이묘 권역",
         "cost_and_rule": "바 형태 운영 → 만 19세 동행자 논알콜 입장 가능 여부 사전 DM 확인 필수",
@@ -222,19 +254,22 @@
         "url": "https://www.instagram.com/ne_shigan/"
       },
       {
-        "name": "유튜브 한일 소개팅 (상우상 5:5 · 소미남)",
+        "name": "상우상 1/23 후쿠오카 5:5 (직장인·30~40대 중심 주의)",
         "handle": "@sangwoosang / @socrazynam",
         "region": "fukuoka_w1",
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["1/23 토 5:5", "한국어 간편 신청"],
+        "tags": [
+          "1/23 토 5:5",
+          "한국어 간편 신청"
+        ],
         "schedule": "2027-01-23(토) 상우상 후쿠오카 5:5 모집 최우선 체크",
         "location": "후쿠오카 시내",
         "cost_and_rule": "유튜브·인스타 DM 한국어 신청 (만 19세 동행 가능 여부 함께 문의)",
-        "summary": "복잡한 일본 앱 없이 한국어 DM으로 간편 신청 가능한 한일 소개팅 채널. 소미남 1:1·2:2 일정도 병행 문의.",
+        "summary": "인스타는 닫혀있고 네이버 카페 한남일녀에서 1/23 모집 중이나 사원증·사업자 직업인증 필수 + 남성 평균 만 38~41세로 06년생 대학생에게는 비추천.",
         "source": "YouTube / Instagram",
-        "url": "https://www.instagram.com/sangwoosang/"
+        "url": "https://cafe.naver.com/sangwoosang"
       },
       {
         "name": "피오레 파티 후쿠오카 (학생·만20세 가능 회차)",
@@ -243,7 +278,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["본인 단독", "소득·대졸 제한 없음", "웹 예약"],
+        "tags": [
+          "본인 단독",
+          "소득·대졸 제한 없음",
+          "웹 예약"
+        ],
         "schedule": "1/22(금) 16:00 (3,400엔) / 1/24(일) 18:30 (3,800엔)",
         "location": "후쿠오카 텐진·하카타 라운지",
         "cost_and_rule": "만 20세 본인 단독 참가, 소득·대졸 제한 없는 회차만 선별, 실물 여권 필수",
@@ -258,11 +297,15 @@
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["2:2 폐쇄형", "낮 디저트 카페", "교직원 계정 제외"],
+        "tags": [
+          "2:2 폐쇄형",
+          "낮 디저트 카페",
+          "교직원 계정 제외"
+        ],
         "schedule": "1/21~1/24 낮 시간대 조율 (출국 전 DM 발송)",
         "location": "텐진·다이묘 밝은 디저트 카페",
         "cost_and_rule": "각자 음료·디저트 실비, 학생 운영 서클만 DM (교직원 공식 계정 @fjgcip 절대 제외)",
-        "summary": "외부 경쟁자 없는 2:2 또래 학생 교류. 후쿠오카여대·규슈대·세이난가쿠인대 학생 운영 계정으로 예의 바른 일본어 DM 발송.",
+        "summary": "로그인 확인 결과 @funtofuture 삭제, @fukujo_iec 9월 이후 휴면, @seinan_sgs 재학생 전용(다음 2/17). 1월 말에는 기대치를 낮추고 확정된 교류회에 집중 권장.",
         "source": "Instagram 학생 서클",
         "url": "https://www.instagram.com/fukujo_iec/"
       },
@@ -273,7 +316,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": false,
         "login_needed": false,
-        "tags": ["배제 목록", "SMS/자격 장벽"],
+        "tags": [
+          "배제 목록",
+          "SMS/자격 장벽"
+        ],
         "schedule": "1주차 일정에서 제외",
         "location": "후쿠오카 전역",
         "cost_and_rule": "마치콘재팬·KOIKOI 일본 SMS 필수 / IBJ 안정수입·앱 / 샹클레르 대졸·정사원 / @cheersfukuoka 서양인 영어교류",
@@ -290,13 +336,18 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["평일 최강", "낮 비음주", "1,000엔", "카톡 예약"],
-        "schedule": "2027-01-28(목) ~ 01-30(토) 낮 카페·언어공부회 총 7회",
+        "tags": [
+          "평일 최강",
+          "낮 비음주",
+          "1,000엔",
+          "카톡 예약"
+        ],
+        "schedule": "1/29(금) 19:00 신오쿠보 술자리(¥5,000) · 1/30(토) 11:00 교류회 / 13:00 런치 / 15:00 스터디(각 ¥1,000)",
         "location": "도쿄 신주쿠·시부야 등 중심가 카페",
         "cost_and_rule": "회당 1,000엔, 카카오톡(edgeplace) 또는 LINE으로 한국에서 즉시 예약 가능",
-        "summary": "앱 없이 평일 낮·비음주·밝은 카페 조건을 완벽하게 충족하는 도쿄 1순위 핵심 채널.",
+        "summary": "공식 일정표 오픈 확인! 특히 1/30(토) 신오쿠보 낮 3연속(Cafe du Riche · 런치 · TheCookie594 스터디, 각 1,000엔)이 차분한 성향에 최적. 카톡 edgeplace로 한국에서 예약 가능.",
         "source": "Edgeplace 공식",
-        "url": "https://edge-place.com/"
+        "url": "https://edge-place.com/event/"
       },
       {
         "name": "YEPKOGUMA 시부야 한일교류회",
@@ -305,7 +356,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["금요일 저녁", "500엔", "웹 사전신청"],
+        "tags": [
+          "금요일 저녁",
+          "500엔",
+          "웹 사전신청"
+        ],
         "schedule": "2027-01-29(금) 19:00",
         "location": "도쿄 시부야",
         "cost_and_rule": "참가비 500엔, Peatix 또는 Meetup으로 일본 번호 없이 사전 신청",
@@ -320,7 +375,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["금요일 저녁", "500엔", "신오쿠보"],
+        "tags": [
+          "금요일 저녁",
+          "500엔",
+          "신오쿠보"
+        ],
         "schedule": "2027-01-29(금) 19:00",
         "location": "도쿄 신오쿠보",
         "cost_and_rule": "참가비 500엔, Meetup 사전 신청",
@@ -335,7 +394,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["토요일 저녁", "신오쿠보"],
+        "tags": [
+          "토요일 저녁",
+          "신오쿠보"
+        ],
         "schedule": "2027-01-30(토) 18:30",
         "location": "도쿄 신오쿠보",
         "cost_and_rule": "Meetup 웹 사전 신청 (일본 번호 불필요)",
@@ -350,7 +412,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["남녀비 1:2", "또래 대학생", "DM 참관 문의"],
+        "tags": [
+          "남녀비 1:2",
+          "또래 대학생",
+          "DM 참관 문의"
+        ],
         "schedule": "1/25~1/31 방학·겨울 활동 일정 인스타 DM 참관 문의",
         "location": "도쿄 다카다노바바·와세다 권역",
         "cost_and_rule": "외부 단기 참관 가능 여부 사전 DM 정중히 문의",
@@ -365,7 +431,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["20~32세", "소득·학력 제한 없음", "주말 1:1 착석"],
+        "tags": [
+          "20~32세",
+          "소득·학력 제한 없음",
+          "주말 1:1 착석"
+        ],
         "schedule": "2027-01-31(일) 16:30~17:50",
         "location": "도쿄 신주쿠 라운지",
         "cost_and_rule": "4,300엔, 소득·학력 제한 없음, 실물 여권 필수",
@@ -376,13 +446,33 @@
     ],
     "kansai_w2": [
       {
+        "name": "URI 오사카 1/30~31 확정 3연속 이벤트 (웹 바로 신청)",
+        "handle": "@uri_kansai",
+        "schedule": "1/30(토) 14:00 한일 GAME(¥1,000) · 20:00 NIGHT PARTY(¥1,500) / 1/31(일) 12:00 한일교류회(¥500)",
+        "location": "오사카 주오구 AhChoo @OSAKA",
+        "cost_and_rule": "500~1,500엔, 일본 번호 없이 웹에서 바로 신청 가능",
+        "summary": "인스타 로그인 심층 확인으로 실제 1월 말 3개 일정 오픈 확인! 오사카 선택 시 가장 쉽고 저렴하게 참여 가능.",
+        "source": "인스타그램 @uri_kansai 공식 일정",
+        "url": "https://uri.jkw0120.chatgpt.site/events",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "tags": [
+          "1/30~31 확정",
+          "웹 바로신청",
+          "500~1500엔"
+        ]
+      },
+      {
         "name": "[주의] 나라현 단독 불가 안내",
         "handle": "나라여대 @nwu_iec 외 공개모임 0건",
         "region": "kansai_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["나라 단독 불가", "교토·오사카 숙박 필수"],
+        "tags": [
+          "나라 단독 불가",
+          "교토·오사카 숙박 필수"
+        ],
         "schedule": "정기 한일교류회·20세 착석콘 0건",
         "location": "나라현 (당일치기 전용)",
         "cost_and_rule": "나라여대 학생 서클(@nwu_iec) DM 외 공개 이벤트 전무",
@@ -397,7 +487,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": false,
-        "tags": ["평일 월요일", "하루 3회", "1,000엔"],
+        "tags": [
+          "평일 월요일",
+          "하루 3회",
+          "1,000엔"
+        ],
         "schedule": "2027-01-25(월) 하루 3회 운영",
         "location": "교토 중심가 카페",
         "cost_and_rule": "회당 1,000엔, 카카오톡·LINE 한국 사전 예약 가능",
@@ -412,7 +506,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["20~32세", "2,900엔", "소득·대졸 조건 없음"],
+        "tags": [
+          "20~32세",
+          "2,900엔",
+          "소득·대졸 조건 없음"
+        ],
         "schedule": "2027-01-30(토) 17:00",
         "location": "교토 카라스마 라운지",
         "cost_and_rule": "2,900엔, 소득·대졸 제한 없음, 실물 여권 필수",
@@ -427,7 +525,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["인도어파·게임 특화", "2,900엔", "소득·대졸 조건 없음"],
+        "tags": [
+          "인도어파·게임 특화",
+          "2,900엔",
+          "소득·대졸 조건 없음"
+        ],
         "schedule": "2027-01-30(토) 18:00",
         "location": "오사카 난바 라운지",
         "cost_and_rule": "2,900엔, 소득·대졸 조건 없음, 실물 여권 필수",
@@ -442,7 +544,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["토요일 낮", "웹 신청"],
+        "tags": [
+          "토요일 낮",
+          "웹 신청"
+        ],
         "schedule": "2027-01-30(토) 15:15",
         "location": "오사카 시내",
         "cost_and_rule": "Meetup 사전 신청 (일본 번호 불필요)",
@@ -452,16 +557,20 @@
       },
       {
         "name": "오사카 인스타 한일교류회 (@cafe_o.ngi · @uri_kansai)",
-        "handle": "@cafe_o.ngi / @uri_kansai",
+        "handle": "@o.ngi_event",
         "region": "kansai_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["600엔", "카페 교류", "인스타 DM"],
-        "schedule": "1월 말 일정 인스타그램 공지 확인 및 DM 신청",
+        "tags": [
+          "600엔",
+          "카페 교류",
+          "인스타 DM"
+        ],
+        "schedule": "1/29(금) 술자리 · 1/30(토) 교류회 (12/26 1월 캘린더 확정)",
         "location": "오사카 시내 카페",
         "cost_and_rule": "@uri_kansai 600엔 기준, 한국에서 인스타 DM 신청 가능",
-        "summary": "오사카 지역 순수 한일 카페 교류회 2종. 간사이 확정 시 평일·주말 보조 슬롯으로 활용.",
+        "summary": "오사카 후세 cafe ONgi. 연령제한 없고 1인 참가 약 90%(최대 20명). 전날까지 @o.ngi_event DM 예약(2일 전까지 무료취소).",
         "source": "Instagram",
         "url": "https://www.instagram.com/cafe_o.ngi/"
       }
@@ -474,7 +583,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["평일 카페", "800엔", "하카타"],
+        "tags": [
+          "평일 카페",
+          "800엔",
+          "하카타"
+        ],
         "schedule": "2027-01-28(목) 17:00",
         "location": "후쿠오카 하카타",
         "cost_and_rule": "참가비 800엔, Meetup 웹 신청",
@@ -489,7 +602,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["토요일 오전", "500엔", "낮 비음주"],
+        "tags": [
+          "토요일 오전",
+          "500엔",
+          "낮 비음주"
+        ],
         "schedule": "2027-01-30(토) 10:00",
         "location": "후쿠오카 시내 카페",
         "cost_and_rule": "500엔 + 음료, LINE @633gaqse 사전 신청",
@@ -504,7 +621,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["목요일 저녁", "단독 방문"],
+        "tags": [
+          "목요일 저녁",
+          "단독 방문"
+        ],
         "schedule": "2027-01-28(목) 19:00",
         "location": "후쿠오카 시내",
         "cost_and_rule": "만 20세 본인 단독 입장, 인스타 DM 확인",
@@ -519,7 +639,11 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["18:30 회차만 가능", "3,800엔", "14:30 제외"],
+        "tags": [
+          "18:30 회차만 가능",
+          "3,800엔",
+          "14:30 제외"
+        ],
         "schedule": "2027-01-31(일) 18:30 (주의: 14:30 회차는 대졸·정사원 조건으로 제외)",
         "location": "후쿠오카 텐진 라운지",
         "cost_and_rule": "3,800엔, 실물 여권 필수, 학생 참가 가능 회차만 신청",
@@ -534,7 +658,10 @@
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
-        "tags": ["1주차 애프터 확정 시 잔류", "공개 착석콘 0건"],
+        "tags": [
+          "1주차 애프터 확정 시 잔류",
+          "공개 착석콘 0건"
+        ],
         "schedule": "1/24~1/31 중 애프터·with 약속 성사 시 당일 원정",
         "location": "사가현 (하카타에서 특급 약 40분)",
         "cost_and_rule": "공개 한일교류회·착석콘 0건 → 1주차 애프터 0명이면 도쿄(플랜 B)로 즉시 전환",
