@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-2027년 1월 여행 통합 대시보드 생성기 (docs/index.html)
+2027년 1월 겨울 여행 플래너 대시보드 생성기 (docs/index.html)
 - 입력:
   1) primary_data/config.json
   2) primary_data/price_history.csv (utf-8-sig)
@@ -8,11 +8,12 @@
 - 출력:
   - docs/index.html (GitHub Pages & 로컬 브라우저 100% 호환 단일 파일)
 - 보안 게이트:
-  - 실명, 계좌번호, 개인 전화번호 패턴 검출 시 빌드 중단 (공개 웹 배포 안전성 보장)
+  - 개인정보 패턴(이메일/계좌/전화번호/주민번호/.pii_blocklist) 검출 시 빌드 중단
 """
 
 from __future__ import annotations
 
+import datetime as dt
 import html
 import importlib
 import json
@@ -45,6 +46,22 @@ GROUPED_ACCOUNT_RE = re.compile(
     r"(?<!\d)(?!20\d{2}-)\d{2,6}[-\s]\d{2,6}[-\s]\d{2,6}(?:[-\s]\d{1,4})?(?!\d)"
 )
 URL_STRIP_RE = re.compile(r'href="[^"]*"|https?://[^\s"\'<>]+', flags=re.IGNORECASE)
+
+CAT_LABELS = {
+    "FLIGHT": "비행기",
+    "FLIGHT_INTL": "국제선",
+    "FLIGHT_DOM": "일본 국내선",
+    "LODGING": "숙소",
+    "KTX": "KTX 기차",
+}
+
+SAFE_TRIP_NAMES = {
+    "gangneung_2027_01": "강릉 1박 2일 (1/11~12 · 3명)",
+    "fukuoka_w1_2027_01": "후쿠오카 1주차 (1/21~24 · 2명)",
+    "solo_w2_plan_a_fukuoka": "2주차 · 후쿠오카 남기 (1명)",
+    "solo_w2_plan_b_tokyo": "2주차 · 도쿄 이동 (1명)",
+    "solo_w2_plan_c_kansai": "2주차 · 오사카·교토 이동 (1명)",
+}
 
 
 def esc(val: object) -> str:
@@ -84,6 +101,20 @@ def load_matching_data() -> dict:
     return json.loads(MATCHING_PATH.read_text(encoding="utf-8"))
 
 
+def format_korean_clock(now_dt: dt.datetime) -> tuple[str, str]:
+    ampm = "오전" if now_dt.hour < 12 else "오후"
+    hour12 = now_dt.hour % 12 or 12
+    last_checked = f"{now_dt.month}월 {now_dt.day}일 {ampm} {hour12}시 {now_dt.minute:02d}분"
+    hm = (now_dt.hour, now_dt.minute)
+    if hm < (8, 30):
+        next_check = "오늘 아침 8:30"
+    elif hm < (20, 30):
+        next_check = "오늘 저녁 8:30"
+    else:
+        next_check = "내일 아침 8:30"
+    return last_checked, next_check
+
+
 def build_trend_series(rows: List[dict], config: dict) -> Dict[str, List[dict]]:
     """(trip_id|category)별 날짜(YYYY-MM-DD) 최저가 시계열 생성."""
     trip_map = {t["id"]: t for t in config.get("trips", [])}
@@ -112,8 +143,8 @@ def build_trend_series(rows: List[dict], config: dict) -> Dict[str, List[dict]]:
 
 def render_sparkline_svg(points: List[dict]) -> str:
     if not points:
-        return '<span class="muted">데이터 없음</span>'
-    w, h, pad = 160, 42, 6
+        return '<span class="muted">기록 준비 중</span>'
+    w, h, pad = 128, 36, 6
     prices = [p["price"] for p in points]
     lo, hi = min(prices), max(prices)
     span = max(hi - lo, 1)
@@ -125,13 +156,14 @@ def render_sparkline_svg(points: List[dict]) -> str:
         y = h - pad - ((pt["price"] - lo) / span) * (h - 2 * pad) if hi != lo else h / 2
         coords.append((round(x, 1), round(y, 1), pt["day"], pt["price"]))
 
+    stroke = "#16a34a" if n > 1 and prices[-1] < prices[0] else "#2563eb"
     poly = " ".join(f"{x},{y}" for x, y, _, _ in coords)
     circles = "".join(
-        f'<circle cx="{x}" cy="{y}" r="3.2" fill="#38bdf8"><title>{esc(d)}: {p:,}원</title></circle>'
+        f'<circle cx="{x}" cy="{y}" r="3.2" fill="{stroke}"><title>{esc(d)}: {p:,}원</title></circle>'
         for x, y, d, p in coords
     )
-    line = f'<polyline fill="none" stroke="#38bdf8" stroke-width="2" points="{poly}" />' if n > 1 else ""
-    return f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" class="spark">{line}{circles}</svg>'
+    line = f'<polyline fill="none" stroke="{stroke}" stroke-width="2.2" stroke-linecap="round" points="{poly}" />' if n > 1 else ""
+    return f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" class="spark" aria-label="가격 흐름">{line}{circles}</svg>'
 
 
 def privacy_check(html_text: str) -> None:
@@ -154,52 +186,66 @@ def privacy_check(html_text: str) -> None:
 
 def render_channel_cards(channels: List[dict], region_key: str = "", enable_filter: bool = False) -> str:
     if not channels:
-        return '<p class="muted">수집된 채널이 없습니다.</p>'
+        return '<p class="muted">아직 등록된 장소가 없어요.</p>'
     cards = []
     for ch in channels:
         tags = ch.get("tags", [])
         age_ok_19 = ch.get("friend_19_ok", False)
         no_jp_phone = ch.get("no_jp_phone_ok", True)
         effective_region = region_key or ch.get("region", "")
+        name_text = str(ch.get("name", ""))
+        is_caution = ("주의" in name_text) or ("제외" in name_text) or ("불가" in name_text)
+
         badge_html = []
-        if age_ok_19:
-            badge_html.append('<span class="badge ok">동행(만19세) 가능</span>')
+        if is_caution:
+            badge_html.append('<span class="pill red">참고 · 제외</span>')
+        elif age_ok_19:
+            badge_html.append('<span class="pill green">친구(19세) 같이 가능</span>')
         elif effective_region != "gangneung":
-            badge_html.append('<span class="badge solo">본인(만20세) 단독</span>')
-        if no_jp_phone:
-            badge_html.append('<span class="badge web">한국 사전예약/DM 가능</span>')
-        else:
-            badge_html.append('<span class="badge warn">현지번호/앱 확인 필요</span>')
-        if ch.get("login_needed"):
-            badge_html.append('<span class="badge info">로그인 확인 권장</span>')
-        for t in tags:
-            badge_html.append(f'<span class="badge">{esc(t)}</span>')
+            badge_html.append('<span class="pill purple">나 혼자만 가능</span>')
+
+        if no_jp_phone and not is_caution:
+            badge_html.append('<span class="pill blue">한국에서 미리 예약</span>')
+        elif not no_jp_phone:
+            badge_html.append('<span class="pill red">일본 번호 · 앱 필요</span>')
+
+        for t in tags[:3]:
+            t_str = str(t)
+            cls = "red" if any(k in t_str for k in ("제외", "불가", "긴급", "배제", "마감")) else "gray"
+            badge_html.append(f'<span class="pill {cls}">{esc(t_str)}</span>')
 
         url = safe_url(ch.get("url", ""))
         link_btn = (
-            f'<a class="btn-link" href="{esc(url)}" target="_blank" rel="noopener noreferrer">바로 열기 ↗</a>'
+            f'<a class="btn-outline" href="{esc(url)}" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>'
             if url
             else ""
         )
         handle = ch.get("handle", "")
-        handle_html = f'<span class="handle">{esc(handle)}</span>' if handle else ""
+        handle_html = f'<div class="handle">{esc(handle)}</div>' if handle else ""
         data_attrs = (
             f'data-friend19="{"1" if age_ok_19 else "0"}" data-nojp="{"1" if no_jp_phone else "0"}"'
             if enable_filter
             else ""
         )
+        card_cls = "card channel-card caution-card" if is_caution else "card channel-card"
         cards.append(
             f"""
-            <article class="card channel-card" {data_attrs}>
-              <div class="card-head">
-                <h4>{esc(ch.get("name", ""))} {handle_html}</h4>
-                <div class="badges">{"".join(badge_html)}</div>
+            <article class="{card_cls}" {data_attrs}>
+              <div class="card-top">
+                <div>
+                  <h4>{esc(name_text)}</h4>
+                  {handle_html}
+                </div>
               </div>
-              <p class="meta"><strong>일정/운영:</strong> {esc(ch.get("schedule", ""))} &nbsp;|&nbsp; <strong>위치:</strong> {esc(ch.get("location", ""))}</p>
-              <p class="meta"><strong>비용/조건:</strong> {esc(ch.get("cost_and_rule", ""))}</p>
+              <div class="pill-row">{"".join(badge_html)}</div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>{esc(ch.get("schedule", ""))}</span></div>
+                <div><span class="info-k">어디</span><span>{esc(ch.get("location", ""))}</span></div>
+                <div><span class="info-k">비용·조건</span><span>{esc(ch.get("cost_and_rule", ""))}</span></div>
+              </div>
               <p class="desc">{esc(ch.get("summary", ""))}</p>
               <div class="card-foot">
-                <span class="source">출처: {esc(ch.get("source", ""))}</span>
+                <span class="source">{esc(ch.get("source", ""))}</span>
                 {link_btn}
               </div>
             </article>
@@ -211,21 +257,14 @@ def render_channel_cards(channels: List[dict], region_key: str = "", enable_filt
 def build_html() -> str:
     config = tm.load_config(CONFIG_PATH)
     rows = tm.load_history(HISTORY_PATH)
-    alerts, summary, diag = tm.evaluate_trends(rows, config, drop_pct=float(config.get("alert_threshold_drop_pct", 5.0)))
+    alerts, summary, _diag = tm.evaluate_trends(
+        rows, config, drop_pct=float(config.get("alert_threshold_drop_pct", 5.0))
+    )
     series = build_trend_series(rows, config)
     matching = load_matching_data()
-    now_str = tm.now_kst_str()
+    last_checked_str, next_check_str = format_korean_clock(tm.now_kst())
 
-    # 익명화된 여행명 매핑
-    safe_trip_names = {
-        "gangneung_2027_01": "강릉 1박 2일 (1/11~12, 3명)",
-        "fukuoka_w1_2027_01": "후쿠오카 1주차 (1/21~24, 2명)",
-        "solo_w2_plan_a_fukuoka": "2주차 플랜 A: 후쿠오카+사가 (1명)",
-        "solo_w2_plan_b_tokyo": "2주차 플랜 B: 도쿄 다구간 (1명)",
-        "solo_w2_plan_c_kansai": "2주차 플랜 C: 간사이+나라 (1명)",
-    }
-
-    # 가격 추세 테이블 행 생성
+    # 가격 비교표 행 생성
     price_rows_html = []
     for (tid, cat), info in sorted(summary.items()):
         key = f"{tid}::{cat}"
@@ -233,29 +272,30 @@ def build_html() -> str:
         spark = render_sparkline_svg(pts)
         pct = info["pct_change_vs_prior_min"]
         if pct is None:
-            pct_str = '<span class="badge">기준가</span>'
-        elif pct <= -5.0:
-            pct_str = f'<span class="badge ok">{pct:+.1f}% ↓</span>'
+            pct_str = '<span class="pill gray">첫 기록</span>'
+        elif pct < 0:
+            pct_str = f'<span class="pill green">{abs(pct):.1f}% 내려감 ↓</span>'
         elif pct > 0:
-            pct_str = f'<span class="badge warn">{pct:+.1f}% ↑</span>'
+            pct_str = f'<span class="pill red">{pct:.1f}% 올라감 ↑</span>'
         else:
-            pct_str = f'<span class="badge">{pct:+.1f}%</span>'
+            pct_str = '<span class="pill gray">변동 없음</span>'
 
         best_item = info["latest_min_item"]
         best_url = safe_url(best_item.get("url", ""))
         best_label = esc(f"{best_item.get('platform', '')} · {best_item.get('item_name', '')}")
         item_cell = (
-            f'<a href="{esc(best_url)}" target="_blank" rel="noopener noreferrer">{best_label}</a>'
+            f'<a class="item-link" href="{esc(best_url)}" target="_blank" rel="noopener noreferrer">{best_label} ↗</a>'
             if best_url
             else best_label
         )
+        cat_ko = CAT_LABELS.get(cat, cat)
         price_rows_html.append(
             f"""
             <tr>
-              <td><strong>{esc(safe_trip_names.get(tid, tid))}</strong></td>
-              <td><code>{esc(cat)}</code></td>
-              <td class="num"><strong>{info['latest_min_krw']:,}원</strong></td>
-              <td class="num">{info['all_time_min_krw']:,}원</td>
+              <td><strong>{esc(SAFE_TRIP_NAMES.get(tid, tid))}</strong></td>
+              <td><span class="cat-chip">{esc(cat_ko)}</span></td>
+              <td class="num price-big">{info['latest_min_krw']:,}원</td>
+              <td class="num muted">{info['all_time_min_krw']:,}원</td>
               <td>{pct_str}</td>
               <td>{spark}</td>
               <td class="small">{item_cell}</td>
@@ -265,85 +305,119 @@ def build_html() -> str:
 
     if not price_rows_html:
         price_rows_html.append(
-            '<tr><td colspan="7" class="muted" style="text-align:center;">수집된 가격 추세 데이터가 없습니다.</td></tr>'
+            '<tr><td colspan="7" class="muted empty-cell">아직 모아둔 가격 기록이 없어요.</td></tr>'
         )
 
-    # 하락/신저가 알림 배너 HTML
+    # 가격 내려감 강조 카드 (alerts 반영)
     alert_banner_html = ""
     if alerts:
         alert_items_html = []
         for a in alerts:
             tid = a.get("trip_id", "")
-            a_name = safe_trip_names.get(tid, tid)
+            a_name = SAFE_TRIP_NAMES.get(tid, tid)
+            cat_ko = CAT_LABELS.get(a.get("category", ""), a.get("category", ""))
             new_min = int(a.get("new_min_krw", 0))
             prev_min = int(a.get("prev_min_krw", 0))
+            diff = prev_min - new_min
             pct = a.get("pct_change")
-            pct_txt = f"{pct:+.1f}%" if isinstance(pct, (int, float)) else ""
-            reason_tag = "급락 5% 이상" if a.get("is_significant") else "신저가 갱신"
+            pct_txt = f"{abs(pct):.1f}% 내려감" if isinstance(pct, (int, float)) and pct < 0 else ""
+            reason_tag = "크게 내려감" if a.get("is_significant") else "가장 저렴해짐"
             item_obj = a.get("item") or {}
             item_desc = " · ".join(
                 p for p in [item_obj.get("platform", ""), item_obj.get("item_name", "")] if p
             )
-            detail_parts = [p for p in [f"기존 {prev_min:,}원 대비 {pct_txt}".strip() if prev_min else "", reason_tag, item_desc] if p]
+            diff_txt = f"어제({prev_min:,}원)보다 {diff:,}원 저렴" if prev_min and diff > 0 else ""
+            detail_parts = [p for p in [diff_txt, pct_txt, reason_tag, item_desc] if p]
             alert_items_html.append(
-                f"<li><strong>{esc(a_name)} [{esc(a.get('category', ''))}]</strong>: "
-                f"{new_min:,}원 ({esc(' · '.join(detail_parts))})</li>"
+                f'<li><span class="pill green">더 싸졌어요</span> '
+                f'<strong>{esc(a_name)} {esc(cat_ko)}</strong> · '
+                f'<span class="alert-price">{new_min:,}원</span> '
+                f'<span class="muted">({esc(" · ".join(detail_parts))})</span></li>'
             )
         alert_banner_html = f"""
-    <section class="alert-banner">
-      <h3>가격 하락 · 신저가 알림 ({len(alerts)}건)</h3>
-      <ul>{"".join(alert_items_html)}</ul>
+    <section class="drop-banner">
+      <div class="drop-title">방금 가격이 내려간 항목 ({len(alerts)}건)</div>
+      <ul class="drop-list">{"".join(alert_items_html)}</ul>
     </section>
 """
 
-    # 체크리스트 HTML
+    # 최근 바뀐 소식 (업데이트 로그 3줄)
+    update_logs = [
+        ("12/27", "green", "후쿠오카 비행기(위탁 20kg 포함) 52.9만원으로 어제보다 3.4만원 내려감"),
+        ("12/27", "red", "후쿠오카 숙소 T103 · 201호 마감 확인 → 대체 숙소 T102(39.0만) · Arty Inn(잔여 1실)"),
+        ("12/26", "blue", "강릉 · 후쿠오카 · 2주차 첫 가격 비교표 준비 완료"),
+    ]
+    update_log_html = "".join(
+        f'<li><span class="pill {cls}">{esc(day)}</span><span>{esc(msg)}</span></li>'
+        for day, cls, msg in update_logs
+    )
+
+    # 체크리스트 HTML (진행률 바 연동)
     checklist_items = matching.get("checklist_dec28", [])
+    checklist_total = len(checklist_items)
     checklist_html = []
     for idx, item in enumerate(checklist_items):
         cid = f"chk_{idx}"
+        tag_str = str(item.get("tag", ""))
+        is_urgent = ("긴급" in tag_str) or ("마감" in tag_str)
+        tag_cls = "red" if is_urgent else "blue"
+        row_cls = "chk-row urgent-row" if is_urgent else "chk-row"
         checklist_html.append(
             f"""
-            <label class="chk-row" for="{cid}">
+            <label class="{row_cls}" for="{cid}">
               <input type="checkbox" id="{cid}" data-key="{cid}" />
-              <span><strong>[{esc(item.get("tag", ""))}]</strong> {esc(item.get("text", ""))}</span>
+              <span class="chk-body"><span class="pill {tag_cls}">{esc(tag_str)}</span> <span class="chk-text">{esc(item.get("text", ""))}</span></span>
             </label>
             """
         )
 
-    # 2주차 3개 권역 비교표
+    # 2주차 3개 지역 한눈에 비교 카드
     w2_comp = matching.get("w2_comparison", [])
-    w2_comp_rows = []
-    for c in w2_comp:
-        w2_comp_rows.append(
+    w2_cards_html = []
+    for idx, c in enumerate(w2_comp):
+        highlight = "w2-card top-pick" if idx == 0 else "w2-card"
+        rank_badge = (
+            '<span class="pill green">모임 제일 많음</span>'
+            if idx == 0
+            else ('<span class="pill blue">약속 생기면 1순위</span>' if idx == 2 else '<span class="pill gray">대안 후보</span>')
+        )
+        w2_cards_html.append(
             f"""
-            <tr>
-              <td><strong>{esc(c.get("region", ""))}</strong></td>
-              <td>{esc(c.get("weekday_events", ""))}</td>
-              <td>{esc(c.get("weekend_events", ""))}</td>
-              <td>{esc(c.get("no_app_difficulty", ""))}</td>
-              <td>{esc(c.get("est_cost_krw", ""))}</td>
-              <td>{esc(c.get("verdict", ""))}</td>
-            </tr>
+            <article class="{highlight}">
+              <div class="w2-head">
+                <h4>{esc(c.get("region", ""))}</h4>
+                {rank_badge}
+              </div>
+              <div class="info-list">
+                <div><span class="info-k">평일 모임</span><span>{esc(c.get("weekday_events", ""))}</span></div>
+                <div><span class="info-k">주말 모임</span><span>{esc(c.get("weekend_events", ""))}</span></div>
+                <div><span class="info-k">예약 편함</span><span>{esc(c.get("no_app_difficulty", ""))}</span></div>
+                <div><span class="info-k">예상 비용</span><strong>{esc(c.get("est_cost_krw", ""))}</strong></div>
+              </div>
+              <div class="verdict-box">{esc(c.get("verdict", ""))}</div>
+            </article>
             """
         )
-    if not w2_comp_rows:
-        w2_comp_rows.append(
-            '<tr><td colspan="6" class="muted" style="text-align:center;">2주차 권역 비교 데이터가 아직 등록되지 않았습니다.</td></tr>'
-        )
+    if not w2_cards_html:
+        w2_cards_html.append('<p class="muted">2주차 비교 정보가 아직 등록되지 않았어요.</p>')
 
-    # DM 템플릿 카드
+    # 복붙 메시지 (카톡/DM 말풍선 카드)
     dm_cards = []
     for idx, tpl in enumerate(matching.get("dm_templates", [])):
         tid = f"dm_text_{idx}"
         dm_cards.append(
             f"""
-            <article class="card">
-              <div class="card-head">
-                <h4>{esc(tpl.get("title", ""))}</h4>
-                <button class="btn-copy" onclick="copyText('{tid}', this)">복사하기</button>
+            <article class="card dm-card">
+              <div class="dm-head">
+                <div>
+                  <h4>{esc(tpl.get("title", ""))}</h4>
+                  <div class="handle">보낼 곳: {esc(tpl.get("target", ""))}</div>
+                </div>
+                <button class="btn-primary" onclick="copyText('{tid}', this)">복사하기</button>
               </div>
-              <p class="meta">대상: {esc(tpl.get("target", ""))}</p>
-              <pre id="{tid}" class="dm-box">{esc(tpl.get("body", ""))}</pre>
+              <div class="bubble-wrap">
+                <pre id="{tid}" class="dm-bubble">{esc(tpl.get("body", ""))}</pre>
+              </div>
             </article>
             """
         )
@@ -356,238 +430,543 @@ def build_html() -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2027년 1월 여행 통합 대시보드 (가격 추세 · 오프라인 매칭)</title>
+  <title>2027년 1월 겨울 여행 플래너 · 강릉 · 후쿠오카 · 도쿄</title>
   <style>
     :root {{
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --panel2: #0b1220;
-      --text: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card-soft: #f1f5f9;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      --blue: #2563eb;
+      --blue-bg: #dbeafe;
+      --blue-tx: #1d4ed8;
+      --green: #16a34a;
+      --green-bg: #dcfce7;
+      --green-tx: #15803d;
+      --red: #dc2626;
+      --red-bg: #fee2e2;
+      --red-tx: #b91c1c;
+      --purple-bg: #ede9fe;
+      --purple-tx: #6d28d9;
+      --gray-bg: #f1f5f9;
+      --gray-tx: #475569;
+      --bubble-bg: #fef08a;
+      --bubble-tx: #1e293b;
+    }}
+    [data-theme="dark"] {{
+      --bg: #0b1220;
+      --card: #162033;
+      --card-soft: #0f172a;
+      --text: #f1f5f9;
       --muted: #94a3b8;
-      --accent: #38bdf8;
-      --ok: #22c55e;
-      --warn: #f59e0b;
-      --solo: #a78bfa;
-      --border: #334155;
+      --border: #293548;
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      --blue: #38bdf8;
+      --blue-bg: rgba(56, 189, 248, 0.16);
+      --blue-tx: #7dd3fc;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.16);
+      --green-tx: #86efac;
+      --red: #f87171;
+      --red-bg: rgba(248, 113, 113, 0.16);
+      --red-tx: #fca5a5;
+      --purple-bg: rgba(167, 139, 250, 0.18);
+      --purple-tx: #ddd6fe;
+      --gray-bg: #1e293b;
+      --gray-tx: #cbd5e1;
+      --bubble-bg: #1e293b;
+      --bubble-tx: #f1f5f9;
     }}
     * {{ box-sizing: border-box; }}
     body {{
       margin: 0;
-      font-family: "Pretendard", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }}
+    .wrap {{ max-width: 1080px; margin: 0 auto; padding: 0 16px; }}
     header {{
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      background: var(--card);
       border-bottom: 1px solid var(--border);
-      padding: 20px 16px;
+      padding: 20px 0 16px;
     }}
-    .wrap {{ max-width: 1120px; margin: 0 auto; padding: 0 14px; }}
-    h1 {{ margin: 0 0 6px; font-size: 1.45rem; }}
-    .sub {{ color: var(--muted); font-size: 0.9rem; margin: 0; }}
-    .kpi-grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin: 18px 0;
-    }}
-    .kpi {{
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-    }}
-    .kpi .label {{ font-size: 0.82rem; color: var(--muted); }}
-    .kpi .val {{ font-size: 1.2rem; font-weight: 700; margin: 4px 0; color: var(--accent); }}
-    .kpi .note {{ font-size: 0.82rem; color: var(--muted); }}
-    .tabs {{
+    .head-row {{
       display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
       flex-wrap: wrap;
-      gap: 8px;
-      margin: 16px 0;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
     }}
-    .tab-btn {{
-      background: var(--panel);
+    h1 {{
+      margin: 0 0 4px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }}
+    .subtitle {{ margin: 0; color: var(--muted); font-size: 0.92rem; }}
+    .theme-btn {{
+      background: var(--card-soft);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }}
+    .theme-btn:hover {{ border-color: var(--blue); }}
+
+    .live-bar {{
+      margin: 16px 0 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 14px 18px;
+    }}
+    .live-status {{
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }}
+    .live-dot {{
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px var(--green-bg);
+      flex-shrink: 0;
+    }}
+    .update-list {{
+      list-style: none;
+      margin: 0;
+      padding: 10px 0 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.88rem;
+    }}
+    .update-list li {{ display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }}
+
+    .drop-banner {{
+      background: var(--green-bg);
+      border: 1px solid var(--green);
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+    }}
+    .drop-title {{ font-weight: 800; color: var(--green-tx); margin-bottom: 6px; font-size: 0.95rem; }}
+    .drop-list {{ list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; }}
+    .alert-price {{ font-weight: 800; font-size: 1rem; color: var(--green-tx); }}
+
+    .kpi-grid {{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }}
+    .kpi {{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+    }}
+    .kpi .k-label {{ font-size: 0.83rem; color: var(--muted); font-weight: 600; }}
+    .kpi .k-val {{
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 6px 0 4px;
+      color: var(--text);
+    }}
+    .kpi .k-note {{ font-size: 0.82rem; color: var(--muted); }}
+
+    .tabs-wrap {{
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      padding: 8px 0 12px;
+      margin-bottom: 8px;
+    }}
+    .tabs {{
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }}
+    .tabs::-webkit-scrollbar {{ display: none; }}
+    .tab-btn {{
+      flex: 0 0 auto;
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 16px;
       cursor: pointer;
       font-size: 0.9rem;
-      font-weight: 600;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 0.15s ease;
     }}
+    .tab-btn:hover {{ color: var(--text); border-color: var(--blue); }}
     .tab-btn.active {{
-      background: var(--accent);
-      color: #0f172a;
-      border-color: var(--accent);
+      background: var(--blue);
+      color: #ffffff;
+      border-color: var(--blue);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
     }}
     .tab-pane {{ display: none; }}
     .tab-pane.active {{ display: block; }}
-    .section-box {{
-      background: var(--panel);
+
+    .section-card {{
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 20px;
       margin-bottom: 16px;
     }}
-    .table-wrap {{ overflow-x: auto; }}
-    table {{ width: 100%; border-collapse: collapse; font-size: 0.88rem; }}
-    th, td {{ padding: 10px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }}
-    th {{ color: var(--muted); font-weight: 600; white-space: nowrap; }}
-    td.num {{ text-align: right; white-space: nowrap; }}
-    td.small {{ font-size: 0.82rem; }}
-    a {{ color: var(--accent); text-decoration: none; }}
-    a:hover {{ text-decoration: underline; }}
-    .badge {{
-      display: inline-block;
-      padding: 2px 8px;
+    .section-head {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }}
+    .section-card h3 {{ margin: 0; font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; }}
+    .section-sub {{ margin: 4px 0 14px; font-size: 0.88rem; color: var(--muted); }}
+
+    .progress-box {{ display: flex; align-items: center; gap: 10px; min-width: 190px; }}
+    .progress-track {{
+      flex: 1;
+      height: 8px;
+      background: var(--card-soft);
       border-radius: 999px;
-      font-size: 0.75rem;
-      background: #334155;
-      color: #e2e8f0;
-      margin-right: 4px;
-      margin-bottom: 4px;
+      overflow: hidden;
+      min-width: 110px;
     }}
-    .badge.ok {{ background: rgba(34, 197, 94, 0.2); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.4); }}
-    .badge.warn {{ background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }}
-    .badge.solo {{ background: rgba(167, 139, 250, 0.2); color: #ddd6fe; border: 1px solid rgba(167, 139, 250, 0.4); }}
-    .badge.web {{ background: rgba(56, 189, 248, 0.2); color: #bae6fd; border: 1px solid rgba(56, 189, 248, 0.4); }}
-    .badge.info {{ background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }}
-    .card-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; }}
-    .card {{
-      background: var(--panel2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
+    .progress-fill {{
+      height: 100%;
+      width: 0%;
+      background: var(--green);
+      border-radius: 999px;
+      transition: width 0.2s ease;
     }}
-    .card-head {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 6px; }}
-    .card h4 {{ margin: 0; font-size: 1rem; }}
-    .handle {{ font-size: 0.82rem; color: var(--accent); font-weight: 500; }}
-    .meta {{ margin: 4px 0; font-size: 0.84rem; color: var(--muted); }}
-    .desc {{ margin: 8px 0; font-size: 0.88rem; }}
-    .card-foot {{ display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 0.8rem; color: var(--muted); }}
-    .btn-link, .btn-copy {{
-      background: #0284c7;
-      color: #fff;
-      border: none;
-      border-radius: 6px;
-      padding: 5px 10px;
-      font-size: 0.8rem;
-      cursor: pointer;
-      text-decoration: none;
-    }}
-    .btn-copy:hover, .btn-link:hover {{ background: #0369a1; text-decoration: none; }}
-    .filter-bar {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }}
-    .filter-btn {{
-      background: var(--panel2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }}
-    .filter-btn.active {{ border-color: var(--accent); color: var(--accent); }}
+    .progress-txt {{ font-size: 0.84rem; font-weight: 700; color: var(--green-tx); white-space: nowrap; }}
+
     .chk-row {{
       display: flex;
       align-items: flex-start;
-      gap: 10px;
-      padding: 8px 10px;
-      border-radius: 8px;
-      background: var(--panel2);
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--card-soft);
+      border: 1px solid transparent;
       margin-bottom: 8px;
       cursor: pointer;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
     }}
-    .chk-row input {{ margin-top: 4px; transform: scale(1.15); }}
-    .dm-box {{
-      white-space: pre-wrap;
-      background: #0f172a;
-      border: 1px solid var(--border);
+    .chk-row.urgent-row {{
+      background: var(--red-bg);
+      border-color: var(--red);
+    }}
+    .chk-row input {{ margin-top: 4px; width: 17px; height: 17px; accent-color: var(--blue); flex-shrink: 0; }}
+    .chk-row.done .chk-text {{ text-decoration: line-through; color: var(--muted); }}
+
+    .table-wrap {{ overflow-x: auto; }}
+    table {{ width: 100%; border-collapse: collapse; font-size: 0.9rem; }}
+    th, td {{ padding: 12px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }}
+    th {{ color: var(--muted); font-size: 0.82rem; font-weight: 700; white-space: nowrap; }}
+    td.num {{ text-align: right; white-space: nowrap; }}
+    td.price-big {{ font-size: 1.08rem; font-weight: 800; color: var(--text); }}
+    td.small {{ font-size: 0.84rem; min-width: 210px; }}
+    .empty-cell {{ text-align: center; padding: 24px; }}
+    .cat-chip {{
+      display: inline-block;
+      padding: 3px 9px;
       border-radius: 8px;
-      padding: 10px;
-      font-size: 0.85rem;
-      font-family: inherit;
-      margin: 8px 0 0;
+      background: var(--card-soft);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 700;
+      white-space: nowrap;
     }}
-    .rec-banner {{
-      background: linear-gradient(135deg, rgba(56,189,248,0.16), rgba(34,197,94,0.12));
-      border: 1px solid rgba(56,189,248,0.45);
-      border-radius: 12px;
-      padding: 16px;
+    a.item-link {{ color: var(--blue); text-decoration: none; font-weight: 600; }}
+    a.item-link:hover {{ text-decoration: underline; }}
+
+    .pill {{
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      line-height: 1.35;
+      white-space: nowrap;
+    }}
+    .pill.green {{ background: var(--green-bg); color: var(--green-tx); }}
+    .pill.red {{ background: var(--red-bg); color: var(--red-tx); }}
+    .pill.blue {{ background: var(--blue-bg); color: var(--blue-tx); }}
+    .pill.purple {{ background: var(--purple-bg); color: var(--purple-tx); }}
+    .pill.gray {{ background: var(--gray-bg); color: var(--gray-tx); }}
+
+    .timeline {{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
       margin-bottom: 16px;
     }}
-    .alert-banner {{
-      background: linear-gradient(135deg, rgba(34,197,94,0.18), rgba(245,158,11,0.14));
-      border: 1px solid rgba(34,197,94,0.55);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 16px 0 0;
+    .tl-step {{
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
     }}
-    .alert-banner h3 {{ margin: 0 0 8px; font-size: 1rem; color: #86efac; }}
-    .alert-banner ul {{ margin: 0; padding-left: 18px; font-size: 0.9rem; }}
+    .tl-time {{ font-size: 0.78rem; font-weight: 800; color: var(--blue-tx); margin-bottom: 4px; }}
+    .tl-title {{ font-size: 0.95rem; font-weight: 800; margin-bottom: 4px; }}
+    .tl-desc {{ font-size: 0.84rem; color: var(--muted); }}
+
+    .filter-bar {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }}
+    .filter-btn {{
+      background: var(--card-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }}
+    .filter-btn.active {{ background: var(--text); color: var(--card); border-color: var(--text); }}
+
+    .card-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }}
+    .card {{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }}
+    .caution-card {{ border-style: dashed; opacity: 0.92; }}
+    .card h4 {{ margin: 0; font-size: 1rem; font-weight: 800; line-height: 1.4; }}
+    .handle {{ font-size: 0.82rem; color: var(--blue); font-weight: 600; margin-top: 2px; }}
+    .pill-row {{ display: flex; flex-wrap: wrap; gap: 5px; }}
+    .info-list {{
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.85rem;
+      background: var(--card-soft);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }}
+    .info-list > div {{ display: flex; gap: 8px; }}
+    .info-k {{ color: var(--muted); font-weight: 700; min-width: 62px; flex-shrink: 0; }}
+    .desc {{ margin: 0; font-size: 0.88rem; color: var(--text); }}
+    .card-foot {{
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }}
+    .btn-outline {{
+      background: var(--card-soft);
+      color: var(--blue-tx);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+    }}
+    .btn-outline:hover {{ border-color: var(--blue); text-decoration: none; }}
+    .btn-primary {{
+      background: var(--blue);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }}
+    .btn-primary:hover {{ opacity: 0.92; }}
+
+    .w2-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }}
+    .w2-card {{
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }}
+    .w2-card.top-pick {{ background: var(--card); border: 2px solid var(--green); box-shadow: var(--shadow); }}
+    .w2-head {{ display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }}
+    .w2-head h4 {{ margin: 0; font-size: 1rem; font-weight: 800; }}
+    .verdict-box {{
+      margin-top: auto;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--blue-bg);
+      color: var(--blue-tx);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }}
+
+    .rec-banner {{
+      background: var(--blue-bg);
+      border: 1px solid var(--blue);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }}
+    .rec-banner h3 {{ margin: 0 0 6px; font-size: 1.06rem; color: var(--blue-tx); }}
+    .rec-banner p {{ margin: 0; font-size: 0.9rem; }}
+
+    .dm-head {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }}
+    .bubble-wrap {{ display: flex; flex-direction: column; }}
+    .dm-bubble {{
+      margin: 0;
+      white-space: pre-wrap;
+      font-family: inherit;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      background: var(--bubble-bg);
+      color: var(--bubble-tx);
+      border-radius: 16px 16px 16px 4px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }}
+
+    .toast {{
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }}
+    .toast.show {{ opacity: 1; transform: translateX(-50%) translateY(0); }}
     .muted {{ color: var(--muted); }}
-    footer {{ text-align: center; color: var(--muted); font-size: 0.8rem; padding: 24px 0 40px; }}
+    footer {{ text-align: center; color: var(--muted); font-size: 0.82rem; padding: 24px 0 44px; }}
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
-      <h1>2027년 1월 여행 통합 대시보드 (가격 추세 · 오프라인 매칭)</h1>
-      <p class="sub">최종 자동 갱신: {esc(now_str)} · 누적 관측 {diag['total_rows']}건 · 매일 08:30 / 20:30 KST 자동 업데이트</p>
+      <div class="head-row">
+        <div>
+          <h1>2027년 1월 겨울 여행 플래너</h1>
+          <p class="subtitle">강릉 먼저 갔다 후쿠오카, 그다음 2주차 선택까지 한 번에 정리</p>
+        </div>
+        <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()">다크 모드</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
+    <section class="live-bar">
+      <div class="live-status">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>마지막 확인: {esc(last_checked_str)} · 다음 확인: {esc(next_check_str)}</span>
+        <span class="pill gray">매일 아침 8:30 · 저녁 8:30 자동 확인</span>
+      </div>
+      <ul class="update-list">
+        {update_log_html}
+      </ul>
+    </section>
+
 {alert_banner_html}
+
     <section class="kpi-grid">
       <div class="kpi">
-        <div class="label">강릉 1박 2일 (1/11~12, 3명)</div>
-        <div class="val">{esc(rec.get("kpi_gangneung", "KTX 11.6~16.6만 + 숙소 8.3~12.1만"))}</div>
-        <div class="note">청소년 드림 10~30% 할인 가능 · 07년생 성인 출입 가능</div>
+        <div class="k-label">강릉 1박 2일 (1/11~12 · 3명)</div>
+        <div class="k-val">{esc(rec.get("kpi_gangneung", "KTX 11.6~16.6만 + 숙소 8.3~12.1만"))}</div>
+        <div class="k-note">청소년 드림 할인 가능 · 07년생 전원 성인 입장</div>
       </div>
       <div class="kpi">
-        <div class="label">후쿠오카 1주차 (1/21~24, 2명)</div>
-        <div class="val">{esc(rec.get("kpi_fukuoka_w1", "항공 54.8~56.4만 + 숙소 37~40.8만"))}</div>
-        <div class="note">1/21 19:00 교류회 참석 필수 → 오전 출발 우선</div>
+        <div class="k-label">후쿠오카 1주차 (1/21~24 · 2명)</div>
+        <div class="k-val">{esc(rec.get("kpi_fukuoka_w1", "비행기 48.7~56.4만 + 숙소 32.6~40.8만"))}</div>
+        <div class="k-note">1/21 저녁 7시 교류회 참석 → 오전 출발 필수</div>
       </div>
       <div class="kpi">
-        <div class="label">2주차 최종 1순위 추천 (1/24~2/1, 1명)</div>
-        <div class="val">{esc(rec.get("top_w2_pick", "도쿄 다구간 + 2/1 귀국 (비상 안전망 최강)"))}</div>
-        <div class="note">{esc(rec.get("top_w2_reason", "앱 없이 오프라인 교류회·착석콘 모수 압도적"))}</div>
+        <div class="k-label">2주차 추천 (1/25~2/1 · 혼자)</div>
+        <div class="k-val">약속 생기면 후쿠오카 · 없으면 도쿄</div>
+        <div class="k-note">{esc(rec.get("top_w2_reason", "2/1 월요일 귀국 시 비행기 5~8만원 절약"))}</div>
       </div>
     </section>
 
-    <nav class="tabs">
-      <button class="tab-btn active" onclick="openTab('tab-price', this)">1. 12/28 신청 & 가격 추세</button>
-      <button class="tab-btn" onclick="openTab('tab-gangneung', this)">2. 강릉 (3:3·1:1·파티)</button>
-      <button class="tab-btn" onclick="openTab('tab-fukuoka', this)">3. 후쿠오카 1주차</button>
-      <button class="tab-btn" onclick="openTab('tab-w2', this)">4. 2주차 비교 (도쿄·간사이+나라·후쿠오카)</button>
-      <button class="tab-btn" onclick="openTab('tab-dm', this)">5. 원클릭 DM 템플릿</button>
-    </nav>
+    <div class="tabs-wrap">
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="openTab('tab-price', this)">내일(12/28) 할 일 &amp; 가격</button>
+        <button class="tab-btn" onclick="openTab('tab-gangneung', this)">강릉 (1/11~12)</button>
+        <button class="tab-btn" onclick="openTab('tab-fukuoka', this)">후쿠오카 (1/21~24)</button>
+        <button class="tab-btn" onclick="openTab('tab-w2', this)">2주차 어디 갈까? (1/25~2/1)</button>
+        <button class="tab-btn" onclick="openTab('tab-dm', this)">복붙 메시지</button>
+      </nav>
+    </div>
 
     <section id="tab-price" class="tab-pane active">
-      <div class="section-box">
-        <h3>12월 28일 신청 전 최종 체크리스트 (브라우저 자동 저장)</h3>
+      <div class="section-card">
+        <div class="section-head">
+          <h3>내일(12/28) 예약 체크리스트</h3>
+          <div class="progress-box">
+            <div class="progress-track"><div id="chk-bar" class="progress-fill"></div></div>
+            <span id="chk-count" class="progress-txt">0 / {checklist_total} 완료</span>
+          </div>
+        </div>
+        <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요.</p>
         {"".join(checklist_html)}
       </div>
 
-      <div class="section-box">
-        <h3>여행별 최신 최저가 및 추세 ({diag['total_rows']}건 누적)</h3>
+      <div class="section-card">
+        <div class="section-head">
+          <h3>일정별 가격 비교표</h3>
+          <span class="pill blue">클릭하면 예약 사이트로 이동</span>
+        </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>여행 구분</th>
-                <th>항목</th>
-                <th>최신 최저가</th>
-                <th>역대 최저가</th>
-                <th>변동</th>
-                <th>추세</th>
-                <th>최저가 기준 상품</th>
+                <th>일정</th>
+                <th>종류</th>
+                <th style="text-align:right">오늘 최저가</th>
+                <th style="text-align:right">가장 쌌을 때</th>
+                <th>어제와 비교</th>
+                <th>가격 흐름</th>
+                <th>최저가 상품</th>
               </tr>
             </thead>
             <tbody>
@@ -599,9 +978,31 @@ def build_html() -> str:
     </section>
 
     <section id="tab-gangneung" class="tab-pane">
-      <div class="section-box">
-        <h3>강릉 1박 2일 (2027-01-11 월 ~ 01-12 화, 3명: 06년생 + 07년생 2명)</h3>
-        <p class="muted">한국 연 나이 기준 2027년 1월 1일부터 07년생 전원 성인입니다(실물/모바일 신분증 필수). 월요일 밤 실제 가동되는 채널만 선별했습니다.</p>
+      <div class="section-card">
+        <h3>강릉 1박 2일 타임라인 (1/11 월 ~ 1/12 화 · 3명)</h3>
+        <p class="section-sub">2027년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
+        <div class="timeline">
+          <div class="tl-step">
+            <div class="tl-time">1/11(월) 오전</div>
+            <div class="tl-title">서울역 KTX 출발</div>
+            <div class="tl-desc">08:57 또는 09:55 출발 · 청소년 드림(10~30%) 각자 예매</div>
+          </div>
+          <div class="tl-step">
+            <div class="tl-time">1/11(월) 오후</div>
+            <div class="tl-title">숙소 체크인</div>
+            <div class="tl-desc">경포(라카이·세인트존스) 또는 강릉역·교동택지(마인드빌라2)</div>
+          </div>
+          <div class="tl-step">
+            <div class="tl-time">1/11(월) 밤</div>
+            <div class="tl-title">월요일 밤 코스 A / B</div>
+            <div class="tl-desc">A: 솔게하·씨에스타 → 난장판포차 / B: 교동택지 난장혼술바·야화 (대동집 휴무)</div>
+          </div>
+          <div class="tl-step">
+            <div class="tl-time">1/12(화) 오후</div>
+            <div class="tl-title">강릉역 KTX 귀가</div>
+            <div class="tl-desc">16:45 또는 17:01 출발 → 저녁 서울 도착</div>
+          </div>
+        </div>
         <div class="card-grid">
           {render_channel_cards(regions.get("gangneung", []), region_key="gangneung")}
         </div>
@@ -609,13 +1010,14 @@ def build_html() -> str:
     </section>
 
     <section id="tab-fukuoka" class="tab-pane">
-      <div class="section-box">
-        <h3>후쿠오카 1주차 (2027-01-21 목 ~ 01-24 일, 합동/단독 분리 운영)</h3>
+      <div class="section-card">
+        <h3>후쿠오카 1주차 (1/21 목 ~ 1/24 일)</h3>
+        <p class="section-sub">일본에서는 만 19세 친구와 같이 갈 수 있는 곳과 나 혼자 가는 곳을 나눠서 움직여요.</p>
         <div class="filter-bar">
-          <button class="filter-btn active" onclick="filterFukuoka('all', this)">전체 보기</button>
-          <button class="filter-btn" onclick="filterFukuoka('friend19', this)">동행(만 19세) 가능만</button>
-          <button class="filter-btn" onclick="filterFukuoka('solo', this)">본인(만 20세) 단독만</button>
-          <button class="filter-btn" onclick="filterFukuoka('nojp', this)">한국 사전예약/DM 가능만</button>
+          <button class="filter-btn active" onclick="filterFukuoka('all', this)">전체</button>
+          <button class="filter-btn" onclick="filterFukuoka('friend19', this)">친구(19세) 같이</button>
+          <button class="filter-btn" onclick="filterFukuoka('solo', this)">나 혼자만</button>
+          <button class="filter-btn" onclick="filterFukuoka('nojp', this)">한국에서 미리 예약</button>
         </div>
         <div class="card-grid" id="fukuoka-grid">
           {render_channel_cards(regions.get("fukuoka_w1", []), region_key="fukuoka_w1", enable_filter=True)}
@@ -625,67 +1027,74 @@ def build_html() -> str:
 
     <section id="tab-w2" class="tab-pane">
       <div class="rec-banner">
-        <h3 style="margin-top:0">2주차 최종 결론: {esc(rec.get("top_w2_pick", ""))}</h3>
-        <p style="margin-bottom:0">{esc(rec.get("detailed_verdict", ""))}</p>
+        <h3>2주차 결정 가이드: 1/23 밤~1/24 아침에 정하기</h3>
+        <p>{esc(rec.get("detailed_verdict", ""))}</p>
       </div>
 
-      <div class="section-box">
-        <h3>2주차 3개 권역 객관적 비교 (앱 없이 오프라인 채널 기준)</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>권역</th>
-                <th>평일(1/25~29) 오프라인</th>
-                <th>주말(1/30~31) 오프라인</th>
-                <th>한국 사전신청 난이도</th>
-                <th>예상 항공+7박 숙소</th>
-                <th>냉정 판정</th>
-              </tr>
-            </thead>
-            <tbody>
-              {"".join(w2_comp_rows)}
-            </tbody>
-          </table>
+      <div class="section-card">
+        <h3>도쿄 vs 오사카·교토 vs 후쿠오카 한눈에 비교</h3>
+        <p class="section-sub">일본 번호나 복잡한 앱 없이 한국에서 미리 예약할 수 있는 모임 기준이에요.</p>
+        <div class="w2-grid">
+          {"".join(w2_cards_html)}
         </div>
       </div>
 
-      <div class="section-box">
-        <h3>권역 B: 도쿄 (신주쿠·다카다노바바·이케부쿠로·시부야)</h3>
+      <div class="section-card">
+        <h3>도쿄 (신주쿠 · 시부야 · 다카다노바바)</h3>
         <div class="card-grid">{render_channel_cards(regions.get("tokyo_w2", []), region_key="tokyo_w2")}</div>
       </div>
 
-      <div class="section-box">
-        <h3>권역 C: 간사이 (나라 + 교토·오사카)</h3>
+      <div class="section-card">
+        <h3>오사카 · 교토 (+ 나라 참고)</h3>
         <div class="card-grid">{render_channel_cards(regions.get("kansai_w2", []), region_key="kansai_w2")}</div>
       </div>
 
-      <div class="section-box">
-        <h3>권역 A: 후쿠오카 잔류 + 사가 당일 원정</h3>
+      <div class="section-card">
+        <h3>후쿠오카 남기 (+ 사가 당일치기)</h3>
         <div class="card-grid">{render_channel_cards(regions.get("fukuoka_w2", []), region_key="fukuoka_w2")}</div>
       </div>
     </section>
 
     <section id="tab-dm" class="tab-pane">
-      <div class="section-box">
-        <h3>한국에서 미리 보내는 원클릭 DM·문의 템플릿</h3>
-        <p class="muted">버튼을 누르면 바로 클립보드에 복사됩니다. 인스타그램 DM·LINE·네이버 톡톡에 그대로 붙여넣으세요.</p>
+      <div class="section-card">
+        <h3>바로 복사해서 보내는 메시지</h3>
+        <p class="section-sub">복사하기 버튼을 누른 뒤 카톡 · 인스타 DM · LINE에 그대로 붙여넣으세요.</p>
         <div class="card-grid">{"".join(dm_cards)}</div>
       </div>
     </section>
   </main>
 
   <footer>
-    2027년 1월 여행 통합 대시보드 · 개인정보 비노출 보안 검증 통과
+    2027년 1월 겨울 여행 플래너 · 매일 아침 8:30 · 저녁 8:30 자동 확인
   </footer>
 
+  <div id="toast" class="toast" role="status" aria-live="polite">메시지를 복사했어요!</div>
+
   <script>
+    function applyTheme(theme) {{
+      document.documentElement.setAttribute('data-theme', theme);
+      const btn = document.getElementById('theme-toggle');
+      if (btn) btn.innerText = theme === 'dark' ? '라이트 모드' : '다크 모드';
+    }}
+    function toggleTheme() {{
+      const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try {{ localStorage.setItem('travel_theme', next); }} catch (e) {{}}
+    }}
+    (function initTheme() {{
+      let saved = 'light';
+      try {{ saved = localStorage.getItem('travel_theme') || 'light'; }} catch (e) {{}}
+      applyTheme(saved);
+    }})();
+
     function openTab(id, btn) {{
       document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById(id).classList.add('active');
       btn.classList.add('active');
     }}
+
     function filterFukuoka(mode, btn) {{
       document.querySelectorAll('#tab-fukuoka .filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -699,6 +1108,17 @@ def build_html() -> str:
         card.style.display = show ? '' : 'none';
       }});
     }}
+
+    let toastTimer = null;
+    function showToast(msg) {{
+      const t = document.getElementById('toast');
+      if (!t) return;
+      t.innerText = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+    }}
+
     function fallbackCopy(txt) {{
       const ta = document.createElement('textarea');
       ta.value = txt;
@@ -711,11 +1131,14 @@ def build_html() -> str:
       document.body.removeChild(ta);
       return ok;
     }}
+
     function markCopied(btn) {{
       const orig = btn.innerText;
-      btn.innerText = '복사 완료!';
+      btn.innerText = '복사됨 ✓';
+      showToast('메시지를 복사했어요!');
       setTimeout(() => btn.innerText = orig, 1400);
     }}
+
     function copyText(id, btn) {{
       const txt = document.getElementById(id).innerText;
       if (navigator.clipboard && navigator.clipboard.writeText) {{
@@ -726,14 +1149,35 @@ def build_html() -> str:
         if (fallbackCopy(txt)) markCopied(btn);
       }}
     }}
-    // 체크리스트 상태 저장 (로컬 file:// 및 제한 환경 안전 처리)
+
+    function updateProgress() {{
+      const boxes = document.querySelectorAll('.chk-row input[type="checkbox"]');
+      const total = boxes.length;
+      let done = 0;
+      boxes.forEach(cb => {{
+        const row = cb.closest('.chk-row');
+        if (cb.checked) {{
+          done += 1;
+          if (row) row.classList.add('done');
+        }} else {{
+          if (row) row.classList.remove('done');
+        }}
+      }});
+      const cntEl = document.getElementById('chk-count');
+      const barEl = document.getElementById('chk-bar');
+      if (cntEl) cntEl.innerText = done + ' / ' + total + ' 완료';
+      if (barEl) barEl.style.width = total ? Math.round((done / total) * 100) + '%' : '0%';
+    }}
+
     document.querySelectorAll('.chk-row input[type="checkbox"]').forEach(cb => {{
       const k = 'travel_dash_' + cb.dataset.key;
       try {{ cb.checked = localStorage.getItem(k) === '1'; }} catch (e) {{}}
       cb.addEventListener('change', () => {{
         try {{ localStorage.setItem(k, cb.checked ? '1' : '0'); }} catch (e) {{}}
+        updateProgress();
       }});
     }});
+    updateProgress();
   </script>
 </body>
 </html>
