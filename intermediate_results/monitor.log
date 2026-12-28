@@ -38,3 +38,5 @@
 2026-12-28 16:06:44,056 [INFO] Run completed: rows=40 alerts=6 fresh=2 skipped_outlier=0 skipped_expired=0
 2026-12-28 16:23:59,365 [INFO] Run completed: rows=48 alerts=3 fresh=2 skipped_outlier=0 skipped_expired=0
 2026-12-28 16:24:28,209 [INFO] Run completed: rows=48 alerts=3 fresh=0 skipped_outlier=0 skipped_expired=0
+2026-12-28 21:16:08,789 [INFO] Run completed: rows=48 alerts=3 fresh=0 skipped_outlier=0 skipped_expired=0
+2026-12-28 21:17:52,942 [INFO] Run completed: rows=51 alerts=4 fresh=1 skipped_outlier=0 skipped_expired=0

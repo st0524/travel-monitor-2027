@@ -131,6 +131,27 @@
     }
     .update-list li { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 
+    .status-banner {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .status-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+    }
+    .status-title { font-weight: 800; margin-right: 4px; }
     .drop-banner {
       background: var(--green-bg);
       border: 1px solid var(--green);
@@ -473,18 +494,29 @@
     <section class="live-bar">
       <div class="live-status">
         <span class="live-dot" aria-hidden="true"></span>
-        <span>마지막 확인: 12월 28일 오후 9시 11분 · 다음 확인: 내일 아침 8:30</span>
+        <span>마지막 확인: 12월 28일 오후 9시 17분 · 다음 확인: 내일 아침 8:30</span>
         <span class="pill gray">매일 아침 8:30 · 저녁 8:30 자동 확인</span>
       </div>
       <ul class="update-list">
-        <li><span class="pill green">12/28</span><span>강릉 1박 2일 숙소 57,585원으로 직전보다 23,415원 내려감</span></li><li><span class="pill green">12/28</span><span>2주차 · 후쿠오카 남기 비행기 404,700원으로 직전보다 31,899원 내려감</span></li><li><span class="pill red">12/28</span><span>후쿠오카 1주차 숙소 319,995원으로 직전보다 23.1% 올라감</span></li><li><span class="pill blue">12/28</span><span>강릉 · 후쿠오카 · 2주차 가격 14건 확인 완료</span></li>
+        <li><span class="pill green">12/28</span><span>강릉 1박 2일 숙소 57,585원으로 직전보다 23,415원 내려감</span></li><li><span class="pill green">12/28</span><span>2주차 · 후쿠오카 남기 비행기 404,700원으로 직전보다 31,899원 내려감</span></li><li><span class="pill red">12/28</span><span>후쿠오카 1주차 숙소 326,000원으로 직전보다 25.4% 올라감</span></li><li><span class="pill blue">12/28</span><span>강릉 · 후쿠오카 · 2주차 가격 17건 확인 완료</span></li>
       </ul>
+    </section>
+
+    <section class="status-banner">
+      <div class="status-group">
+        <span class="status-title">예약 현황</span>
+        <span class="pill green">네시건(1/21) 확정</span>
+        <span class="pill blue">URI(1/23) 취소 대기</span>
+        <span class="pill gray">HARU 미응답</span>
+        <span class="pill blue">상우상(1/23) 신청 완료 · 선발 미정</span>
+      </div>
+      <a class="btn-primary" style="text-decoration:none" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>
     </section>
 
 
     <section class="drop-banner">
-      <div class="drop-title">방금 가격이 내려간 항목 (3건)</div>
-      <ul class="drop-list"><li><span class="pill green">더 싸졌어요</span> <strong>강릉 1박 2일 (1/11~12 · 3명) 숙소</strong> · <span class="alert-price">57,585원</span> <span class="muted">(어제(81,000원)보다 23,415원 저렴 · 28.9% 내려감 · 크게 내려감 · 여기어때 · 경포 에메랄드 호텔 (더블+더블·3인 추가금 포함 실부담·★9.0))</span></li><li><span class="pill green">더 싸졌어요</span> <strong>2주차 · 후쿠오카 남기 (1명) 비행기</strong> · <span class="alert-price">404,700원</span> <span class="muted">(어제(436,599원)보다 31,899원 저렴 · 7.3% 내려감 · 크게 내려감 · Google Flights · 후쿠오카 왕복 라이브 최저가 (1/21~2/1))</span></li><li><span class="pill green">더 싸졌어요</span> <strong>2주차 · 후쿠오카 남기 (1명) 숙소</strong> · <span class="alert-price">406,478원</span> <span class="muted">(어제(449,096원)보다 42,618원 저렴 · 9.5% 내려감 · 크게 내려감 · 에어비앤비 · 梅光園 301 (1인 단독실 7박·무료취소·★4.87))</span></li></ul>
+      <div class="drop-title">방금 가격이 내려간 항목 (4건)</div>
+      <ul class="drop-list"><li><span class="pill green">더 싸졌어요</span> <strong>강릉 1박 2일 (1/11~12 · 3명) 숙소</strong> · <span class="alert-price">57,585원</span> <span class="muted">(어제(81,000원)보다 23,415원 저렴 · 28.9% 내려감 · 크게 내려감 · 여기어때 · 경포 에메랄드 호텔 (더블+더블·3인 추가금 포함 실부담·★9.0))</span></li><li><span class="pill green">더 싸졌어요</span> <strong>2주차 · 후쿠오카 남기 (1명) 비행기</strong> · <span class="alert-price">404,700원</span> <span class="muted">(어제(436,599원)보다 31,899원 저렴 · 7.3% 내려감 · 크게 내려감 · Google Flights · 후쿠오카 왕복 라이브 최저가 (1/21~2/1))</span></li><li><span class="pill green">더 싸졌어요</span> <strong>2주차 · 후쿠오카 남기 (1명) 숙소</strong> · <span class="alert-price">406,478원</span> <span class="muted">(어제(449,096원)보다 42,618원 저렴 · 9.5% 내려감 · 크게 내려감 · 에어비앤비 · 梅光園 301 (1인 단독실 7박·무료취소·★4.87))</span></li><li><span class="pill green">더 싸졌어요</span> <strong>2주차 · 도쿄 이동 (1명) 일본 국내선</strong> · <span class="alert-price">58,027원</span> <span class="muted">(어제(58,072원)보다 45원 저렴 · 0.1% 내려감 · 가장 저렴해짐 · Google Flights · 1/25 국내선 FUK-&gt;NRT 젯스타 (12/28 저녁 신저가 복귀))</span></li></ul>
     </section>
 
 
@@ -525,7 +557,7 @@
             <span id="chk-count" class="progress-txt">0 / 8 완료</span>
           </div>
         </div>
-        <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요.</p>
+        <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요. 상세 일정은 <a class="item-link" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>에서 바로 볼 수 있어요.</p>
         
             <label class="chk-row urgent-row" for="chk_0">
               <input type="checkbox" id="chk_0" data-key="chk_0" />
@@ -534,7 +566,7 @@
             
             <label class="chk-row" for="chk_1">
               <input type="checkbox" id="chk_1" data-key="chk_1" />
-              <span class="chk-body"><span class="pill blue">1순위 항공</span> <span class="chk-text">후쿠오카 1주차 오전 항공권 확보: 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 1인 531,700원 최우선 (1/21 19:00 교류회 참석 필수)</span></span>
+              <span class="chk-body"><span class="pill blue">1순위 항공</span> <span class="chk-text">후쿠오카 1주차 오전 항공권 확보: 제주항공 06:30 50.1만(위탁 확인) vs 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 531,700원 비교 후 최우선 확정 (1/21 19:00 교류회 참석 필수)</span></span>
             </label>
             
             <label class="chk-row" for="chk_2">
@@ -564,7 +596,7 @@
             
             <label class="chk-row" for="chk_7">
               <input type="checkbox" id="chk_7" data-key="chk_7" />
-              <span class="chk-body"><span class="pill blue">사전 DM</span> <span class="chk-text">후쿠오카 사전 DM 발송 (@uri.fukuoka.official 1/23 대기, @ne_shigan 1/21 만19세 논알콜 입장 확인, 유튜브 상우상 1/23 5:5, 도쿄 Edgeplace 카톡 edgeplace)</span></span>
+              <span class="chk-body"><span class="pill blue">사전 DM</span> <span class="chk-text">예약 현황 점검: 네시건(1/21) 확정 · URI(1/23) 취소 대기 · HARU 미응답 · 상우상(1/23) 신청 완료(선발 미정) · 도쿄 Edgeplace 카톡 edgeplace 예약</span></span>
             </label>
             
       </div>
@@ -592,21 +624,21 @@
             <tr>
               <td><strong>후쿠오카 1주차 (1/21~24 · 2명)</strong></td>
               <td><span class="cat-chip">비행기</span></td>
-              <td class="num price-big">531,700원</td>
+              <td class="num price-big">501,000원</td>
               <td class="num muted">450,700원</td>
-              <td><span class="pill red">18.0% 올라감 ↑</span></td>
+              <td><span class="pill red">11.2% 올라감 ↑</span></td>
               <td><svg width="128" height="36" viewBox="0 0 128 36" class="spark" aria-label="가격 흐름"><polyline fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round" points="6.0,6.0 64.0,8.6 122.0,30.0" /><circle cx="6.0" cy="6.0" r="3.2" fill="#16a34a"><title>2026-12-26: 532,000원</title></circle><circle cx="64.0" cy="8.6" r="3.2" fill="#16a34a"><title>2026-12-27: 523,200원</title></circle><circle cx="122.0" cy="30.0" r="3.2" fill="#16a34a"><title>2026-12-28: 450,700원</title></circle></svg></td>
-              <td class="small"><a class="item-link" href="https://kr.trip.com" target="_blank" rel="noopener noreferrer">트립닷컴 · 트리니티 06:55 + 19:55 저녁 귀국 (위탁 20kg 포함) ↗</a></td>
+              <td class="small"><a class="item-link" href="https://www.google.com/travel/flights?hl=ko&amp;curr=KRW" target="_blank" rel="noopener noreferrer">Google Flights · 제주항공 06:30 오전 출발 최저가 (12/28 저녁 실측) ↗</a></td>
             </tr>
             
             <tr>
               <td><strong>후쿠오카 1주차 (1/21~24 · 2명)</strong></td>
               <td><span class="cat-chip">숙소</span></td>
-              <td class="num price-big">319,995원</td>
+              <td class="num price-big">326,000원</td>
               <td class="num muted">259,980원</td>
-              <td><span class="pill red">23.1% 올라감 ↑</span></td>
+              <td><span class="pill red">25.4% 올라감 ↑</span></td>
               <td><svg width="128" height="36" viewBox="0 0 128 36" class="spark" aria-label="가격 흐름"><polyline fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round" points="6.0,6.3 64.0,6.0 122.0,30.0" /><circle cx="6.0" cy="6.3" r="3.2" fill="#16a34a"><title>2026-12-26: 370,308원</title></circle><circle cx="64.0" cy="6.0" r="3.2" fill="#16a34a"><title>2026-12-27: 371,514원</title></circle><circle cx="122.0" cy="30.0" r="3.2" fill="#16a34a"><title>2026-12-28: 259,980원</title></circle></svg></td>
-              <td class="small"><a class="item-link" href="https://www.airbnb.co.kr/rooms/1488066483863465581?adults=2&amp;check_in=2027-01-21&amp;check_out=2027-01-24" target="_blank" rel="noopener noreferrer">에어비앤비 · jkhouse10 (침대4개·무료취소·★4.94) ↗</a></td>
+              <td class="small"><a class="item-link" href="https://www.agoda.com/ko-kr/fukuoka-arty-inn/hotel/fukuoka-jp.html?adults=2&amp;rooms=1&amp;checkIn=2027-01-21&amp;los=3&amp;currencyCode=KRW&amp;finalPriceView=1" target="_blank" rel="noopener noreferrer">아고다 · Fukuoka Arty Inn (12/28 저녁 실측) ↗</a></td>
             </tr>
             
             <tr>
@@ -652,11 +684,11 @@
             <tr>
               <td><strong>2주차 · 도쿄 이동 (1명)</strong></td>
               <td><span class="cat-chip">일본 국내선</span></td>
-              <td class="num price-big">62,768원</td>
-              <td class="num muted">58,072원</td>
-              <td><span class="pill red">8.1% 올라감 ↑</span></td>
-              <td><svg width="128" height="36" viewBox="0 0 128 36" class="spark" aria-label="가격 흐름"><polyline fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" points="6.0,30.0 122.0,6.0" /><circle cx="6.0" cy="30.0" r="3.2" fill="#2563eb"><title>2026-12-26: 58,072원</title></circle><circle cx="122.0" cy="6.0" r="3.2" fill="#2563eb"><title>2026-12-27: 62,768원</title></circle></svg></td>
-              <td class="small"><a class="item-link" href="https://www.google.com/travel/flights?hl=ko&amp;curr=KRW" target="_blank" rel="noopener noreferrer">Google Flights · 1/25 국내선 FUK-&gt;NRT 젯스타 ↗</a></td>
+              <td class="num price-big">58,027원</td>
+              <td class="num muted">58,027원</td>
+              <td><span class="pill green">0.1% 내려감 ↓</span></td>
+              <td><svg width="128" height="36" viewBox="0 0 128 36" class="spark" aria-label="가격 흐름"><polyline fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round" points="6.0,29.8 64.0,6.0 122.0,30.0" /><circle cx="6.0" cy="29.8" r="3.2" fill="#16a34a"><title>2026-12-26: 58,072원</title></circle><circle cx="64.0" cy="6.0" r="3.2" fill="#16a34a"><title>2026-12-27: 62,768원</title></circle><circle cx="122.0" cy="30.0" r="3.2" fill="#16a34a"><title>2026-12-28: 58,027원</title></circle></svg></td>
+              <td class="small"><a class="item-link" href="https://www.google.com/travel/flights?hl=ko&amp;curr=KRW" target="_blank" rel="noopener noreferrer">Google Flights · 1/25 국내선 FUK-&gt;NRT 젯스타 (12/28 저녁 신저가 복귀) ↗</a></td>
             </tr>
             
             <tr>
@@ -718,7 +750,7 @@
     <section id="tab-gangneung" class="tab-pane">
       <div class="section-card">
         <h3>강릉 1박 2일 타임라인 (1/11 월 ~ 1/12 화 · 3명)</h3>
-        <p class="section-sub">2027년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
+        <p class="section-sub">2026년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
         <div class="timeline">
           <div class="tl-step">
             <div class="tl-time">1/11(월) 오전</div>
@@ -890,27 +922,6 @@
             </article>
             
 
-            <article class="card channel-card caution-card" >
-              <div class="card-top">
-                <div>
-                  <h4>[참고/제외] 강릉 로테이션 소개팅 (연애맛집·이제우리·페어링)</h4>
-                  <div class="handle">1/11 월요일 비적합</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill red">참고 · 제외</span><span class="pill red">제외 기준</span><span class="pill gray">주말·직장인 전용</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>주말 중심 운영 (1/11 월요일 미개최)</span></div>
-                <div><span class="info-k">어디</span><span>강릉 시내</span></div>
-                <div><span class="info-k">비용·조건</span><span>주말·직장인 연령대 위주로 20~21세 평일 일정에 부적합</span></div>
-              </div>
-              <p class="desc">강릉 로테이션 소개팅은 대부분 주말·직장인 전용이므로 1/11(월)에는 오픈채팅 사전 3:3 매칭 → 솔게하/씨에스타 파티 순으로 진행하는 것이 합리적.</p>
-              <div class="card-foot">
-                <span class="source">사전 리서치 검증</span>
-                
-              </div>
-            </article>
-            
-
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
@@ -1038,37 +1049,16 @@
                   <div class="handle">@sangwoosang / @socrazynam</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill red">참고 · 제외</span><span class="pill gray">1/23 토 5:5</span><span class="pill gray">한국어 간편 신청</span></div>
+              <div class="pill-row"><span class="pill red">참고 · 제외</span><span class="pill gray">1/23 신청 완료</span><span class="pill gray">선발 미정</span><span class="pill gray">직장인·30~40대 주의</span></div>
               <div class="info-list">
                 <div><span class="info-k">언제</span><span>2027-01-23(토) 상우상 후쿠오카 5:5 모집 최우선 체크</span></div>
                 <div><span class="info-k">어디</span><span>후쿠오카 시내</span></div>
                 <div><span class="info-k">비용·조건</span><span>유튜브·인스타 DM 한국어 신청 (만 19세 동행 가능 여부 함께 문의)</span></div>
               </div>
-              <p class="desc">인스타는 닫혀있고 네이버 카페 한남일녀에서 1/23 모집 중이나 사원증·사업자 직업인증 필수 + 남성 평균 만 38~41세로 06년생 대학생에게는 비추천.</p>
+              <p class="desc">1/23(토) 신청 완료(선발 미정). 네이버 카페 한남일녀 모집 기준 사원증·사업자 인증 및 남성 평균 만 38~41세로 대학생 기준 참고용.</p>
               <div class="card-foot">
                 <span class="source">YouTube / Instagram</span>
                 <a class="btn-outline" href="https://cafe.naver.com/sangwoosang" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" data-friend19="0" data-nojp="1">
-              <div class="card-top">
-                <div>
-                  <h4>피오레 파티 후쿠오카 (학생·만20세 가능 회차)</h4>
-                  <div class="handle">Fiore Party 후쿠오카</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">본인 단독</span><span class="pill gray">소득·대졸 제한 없음</span><span class="pill gray">웹 예약</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>1/22(금) 16:00 (3,400엔) / 1/24(일) 18:30 (3,800엔)</span></div>
-                <div><span class="info-k">어디</span><span>후쿠오카 텐진·하카타 라운지</span></div>
-                <div><span class="info-k">비용·조건</span><span>만 20세 본인 단독 참가, 소득·대졸 제한 없는 회차만 선별, 실물 여권 필수</span></div>
-              </div>
-              <p class="desc">만 20세 본인 단독으로 2시간 분리 운영하는 안전한 1:1 착석 코이카츠 보험. 정사원·대졸 제한 회차는 철저히 제외.</p>
-              <div class="card-foot">
-                <span class="source">Fiore Party 공식</span>
-                <a class="btn-outline" href="https://www.fiore-party.com/pref/pref_fukuoka" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -1098,7 +1088,7 @@
               <div class="card-top">
                 <div>
                   <h4>Planning agent 하카타 20~30대 초보자 보드게임회</h4>
-                  <div class="handle">Event-Box / つなげーと</div>
+                  <div class="handle">Event-Box 하카타</div>
                 </div>
               </div>
               <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/23 토 낮</span><span class="pill gray">초보자 환영</span><span class="pill gray">보드게임</span></div>
@@ -1109,7 +1099,7 @@
               </div>
               <p class="desc">일본어 부담이 적은 보드게임 기반 20~30대 오프라인 교류회. URI 오전(10:00) 이후 오후 동선으로 연계 가능.</p>
               <div class="card-foot">
-                <span class="source">Event-Box / つなげーと</span>
+                <span class="source">Event-Box</span>
                 <a class="btn-outline" href="https://event-box.jp/event/7104/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
@@ -1220,27 +1210,6 @@
             </article>
             
 
-            <article class="card channel-card caution-card" data-friend19="0" data-nojp="0">
-              <div class="card-top">
-                <div>
-                  <h4>[주의/제외] 일본 SMS·정사원 제한·서양인 영어모임</h4>
-                  <div class="handle">마치콘재팬·KOIKOI·IBJ·샹클레르·@cheersfukuoka</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill red">참고 · 제외</span><span class="pill red">일본 번호 · 앱 필요</span><span class="pill red">배제 목록</span><span class="pill gray">SMS/자격 장벽</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>1주차 일정에서 제외</span></div>
-                <div><span class="info-k">어디</span><span>후쿠오카 전역</span></div>
-                <div><span class="info-k">비용·조건</span><span>마치콘재팬·KOIKOI 일본 SMS 필수 / IBJ 안정수입·앱 / 샹클레르 대졸·정사원 / @cheersfukuoka 서양인 영어교류</span></div>
-              </div>
-              <p class="desc">한국 번호로 가입 불가하거나 대졸·정사원 제한이 있는 혼활, 그리고 서양인 영어 교류 모임(@cheersfukuoka·UNPLAN·101 Hakatamingle)은 시간 낭비 방지를 위해 전면 배제.</p>
-              <div class="card-foot">
-                <span class="source">사전 리서치 검증</span>
-                
-              </div>
-            </article>
-            
-
             <article class="card channel-card" data-friend19="1" data-nojp="1">
               <div class="card-top">
                 <div>
@@ -1268,7 +1237,7 @@
     <section id="tab-w2" class="tab-pane">
       <div class="rec-banner">
         <h3>2주차 결정 가이드: 1/23 밤~1/24 아침에 정하기</h3>
-        <p>매칭 앱(Pairs·콘코이 포기, 결제된 with만 보조) 없이 한국에서 사전 확정 가능한 오프라인 채널만 비교한 결과: ① 도쿄는 Edgeplace(카톡·LINE 예약, 1/28~30 낮 카페·공부회 7회, 1,000엔)+Meetup/Peatix(YEPKOGUMA·가나다·신오쿠보)+피오레 신주쿠(1/31 소득제한 없음)로 평일·주말 모수가 압도적 1위입니다. ② 간사이의 경우 나라는 정기 교류회·20세 착석콘이 0건이라 단독 불가하며, 교토(Edgeplace 1/25, 피오레 1/30)+오사카(Meetup 1/30, @cafe_o.ngi, 피오레 인도어파·게임 특화 1/30)로 묶어야 합니다. ③ 후쿠오카+사가는 사가 공개 모임이 전무하므로 1/23 밤~1/24 아침 체크포인트에서 1주차 애프터가 1명 이상 확정됐을 때만 잔류하고, 0명이면 1/25(월) 젯스타(5.8만)로 도쿄 점프하는 전략이 최선입니다.</p>
+        <p>복잡한 일본 매칭 앱이나 포털 없이 한국에서 바로 신청 가능한 오프라인 채널만 비교한 결과: ① 도쿄는 Edgeplace(카톡·LINE 예약, 1/29~30 신오쿠보 낮 카페·스터디 1,000엔)+Meetup/Peatix(YEPKOGUMA·가나다·신오쿠보)+EMBLE(1/29)+타치노미·X 교류회로 평일·주말 모수가 압도적 1위입니다. ② 간사이의 경우 나라는 정기 교류회가 0건이라 단독 불가하며, 교토(Edgeplace 1/25)+오사카(Edgeplace 우메다 1/26~27, URI 1/30~31 3연속, MOIMU 1/30, @cafe_o.ngi, NORI × DODAM)로 묶어야 합니다. ③ 후쿠오카+사가는 사가 공개 모임이 전무하므로 1/23 밤~1/24 아침 체크포인트에서 1주차 애프터가 1명 이상 확정됐을 때만 잔류하고, 0명이면 1/25(월) 젯스타(5.8만)로 도쿄 점프하는 전략이 최선입니다.</p>
       </div>
 
       <div class="section-card">
@@ -1282,8 +1251,8 @@
                 <span class="pill green">모임 제일 많음</span>
               </div>
               <div class="info-list">
-                <div><span class="info-k">평일 모임</span><span>최상: Edgeplace 1/28~30 낮 카페·공부회 7회, 1/29 YEPKOGUMA·가나다 교류회</span></div>
-                <div><span class="info-k">주말 모임</span><span>최상: 1/30 신오쿠보 교류회, 1/31 피오레 신주쿠(20~32세 소득·학력 제한 없음)</span></div>
+                <div><span class="info-k">평일 모임</span><span>최상: Edgeplace 1/29~30 낮 카페·공부회, 1/29 YEPKOGUMA·가나다·EMBLE</span></div>
+                <div><span class="info-k">주말 모임</span><span>최상: 1/30 신오쿠보 100엔 비음주·Edgeplace 낮 3연속·도쿄 타치노미·X 교류회</span></div>
                 <div><span class="info-k">예약 편함</span><span>가장 쉬움 (카톡·LINE·Meetup·Peatix 한국 사전예약)</span></div>
                 <div><span class="info-k">예상 비용</span><strong>오픈조 47.3만 + 국내선 5.8만 + 7박 42.9~60.8만 (총 96~114만)</strong></div>
               </div>
@@ -1296,8 +1265,8 @@
                 <span class="pill gray">대안 후보</span>
               </div>
               <div class="info-list">
-                <div><span class="info-k">평일 모임</span><span>보통: Edgeplace 교토 1/25(월) 3회 (나라는 정기 교류회 0건)</span></div>
-                <div><span class="info-k">주말 모임</span><span>우수: 1/30 피오레 교토/오사카(인도어파·게임 특화), 오사카 Meetup·@cafe_o.ngi</span></div>
+                <div><span class="info-k">평일 모임</span><span>우수: Edgeplace 교토 1/25(월) 3회 + 오사카 우메다 1/26~27 6회 (나라 0건)</span></div>
+                <div><span class="info-k">주말 모임</span><span>우수: 1/30~31 URI 오사카 3연속·MOIMU 1/30·@cafe_o.ngi·NORI × DODAM</span></div>
                 <div><span class="info-k">예약 편함</span><span>보통 (교토·오사카 거점 필수, 나라 단독 불가)</span></div>
                 <div><span class="info-k">예상 비용</span><strong>다구간·이동 + 7박 숙소 약 92~112만 (도쿄와 유사)</strong></div>
               </div>
@@ -1310,8 +1279,8 @@
                 <span class="pill blue">약속 생기면 1순위</span>
               </div>
               <div class="info-list">
-                <div><span class="info-k">평일 모임</span><span>제한적: 1/28 Japanese Café in Fukuoka, @henna_kankokugo_bar (사가 공개 모임 0건)</span></div>
-                <div><span class="info-k">주말 모임</span><span>보통: 1/30 @uri.fukuoka.official 9회, 1/31 피오레 텐진 18:30(학생 가능)</span></div>
+                <div><span class="info-k">평일 모임</span><span>제한적: 1/28 Japanese Café in Fukuoka·헨나 한국어 바·텐진 타치노미 (사가 0건)</span></div>
+                <div><span class="info-k">주말 모임</span><span>보통: 1/30 @uri.fukuoka.official 9회·Cafe Meeple·X 검증 교류회</span></div>
                 <div><span class="info-k">예약 편함</span><span>쉬움 (1주차 연결 인맥·애프터 활용 시 최상)</span></div>
                 <div><span class="info-k">예상 비용</span><strong>왕복 43.7만 + 7박 45.1~50.3만 (총 89~94만, 최저 비용)</strong></div>
               </div>
@@ -1411,29 +1380,8 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>【20대 한정】Smile 이벤트 서클 보드게임회</h4>
-                  <div class="handle">つなげーと 신주쿠</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20대 한정</span><span class="pill gray">1/30 토 낮</span><span class="pill gray">1,000엔~</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 14:00~17:00</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 신주쿠 렌탈스페이스</span></div>
-                <div><span class="info-k">비용·조건</span><span>1,000엔~ (웹 신청 가능, 일본 번호 불필요, 최초 1~2회 본인확인 면제)</span></div>
-              </div>
-              <p class="desc">또래 20대만 모이는 신주쿠 낮 보드게임 교류회. 일본 번호 없이 웹 신청 가능.</p>
-              <div class="card-foot">
-                <span class="source">つなげーと</span>
-                <a class="btn-outline" href="https://tunagate.com/circle/95278/events/656829" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
                   <h4>Planning agent 이케부쿠로 초보자 보드게임회</h4>
-                  <div class="handle">Event-Box 이케부쿠로</div>
+                  <div class="handle">Event-Box 하카타</div>
                 </div>
               </div>
               <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1인 참가 8~9할</span><span class="pill gray">1/30 토 낮</span><span class="pill gray">초보자 환영</span></div>
@@ -1656,27 +1604,6 @@
               <div class="card-foot">
                 <span class="source">Instagram</span>
                 <a class="btn-outline" href="https://www.instagram.com/peace38_nikkori/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>피오레 파티 신주쿠 (1/31 일)</h4>
-                  <div class="handle">Fiore Party 도쿄</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20~32세</span><span class="pill gray">소득·학력 제한 없음</span><span class="pill gray">주말 1:1 착석</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-31(일) 16:30~17:50</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 신주쿠 라운지</span></div>
-                <div><span class="info-k">비용·조건</span><span>4,300엔, 소득·학력 제한 없음, 실물 여권 필수</span></div>
-              </div>
-              <p class="desc">2/1(월) 귀국 전날 일요일 오후에 참가 가능한 1:1 착석 코이카츠. 지방 상경녀·인도어파 비율 높음.</p>
-              <div class="card-foot">
-                <span class="source">Fiore Party 공식</span>
-                <a class="btn-outline" href="https://www.fiore-party.com/pref/pref_tokyo" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -1961,48 +1888,6 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>피오레 교토 카라스마 (1/30 토)</h4>
-                  <div class="handle">Fiore Party 교토</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20~32세</span><span class="pill gray">2,900엔</span><span class="pill gray">소득·대졸 조건 없음</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 17:00</span></div>
-                <div><span class="info-k">어디</span><span>교토 카라스마 라운지</span></div>
-                <div><span class="info-k">비용·조건</span><span>2,900엔, 소득·대졸 제한 없음, 실물 여권 필수</span></div>
-              </div>
-              <p class="desc">합리적인 참가비로 20대 초반 대학생도 부담 없이 참가 가능한 교토 1:1 착석 파티.</p>
-              <div class="card-foot">
-                <span class="source">Fiore Party 공식</span>
-                <a class="btn-outline" href="https://www.fiore-party.com/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>피오레 오사카 난바 (인도어파·게임·애니 특화)</h4>
-                  <div class="handle">Fiore Party 오사카</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">인도어파·게임 특화</span><span class="pill gray">2,900엔</span><span class="pill gray">소득·대졸 조건 없음</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 18:00</span></div>
-                <div><span class="info-k">어디</span><span>오사카 난바 라운지</span></div>
-                <div><span class="info-k">비용·조건</span><span>2,900엔, 소득·대졸 조건 없음, 실물 여권 필수</span></div>
-              </div>
-              <p class="desc">집순이·게임 취미 이상형과 정확히 일치하는 테마 회차. 간사이 플랜 선택 시 주말 핵심 카드.</p>
-              <div class="card-foot">
-                <span class="source">Fiore Party 공식</span>
-                <a class="btn-outline" href="https://www.fiore-party.com/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
                   <h4>오사카 Meetup (Osaka Collective Events)</h4>
                   <div class="handle">Meetup</div>
                 </div>
@@ -2013,7 +1898,7 @@
                 <div><span class="info-k">어디</span><span>오사카 시내</span></div>
                 <div><span class="info-k">비용·조건</span><span>Meetup 사전 신청 (일본 번호 불필요)</span></div>
               </div>
-              <p class="desc">토요일 오후 피오레 난바(18:00) 직전에 가볍게 연계 가능한 오사카 교류 모임.</p>
+              <p class="desc">토요일 오후 오사카 URI/저녁 일정 직전에 가볍게 연계 가능한 오사카 교류 모임.</p>
               <div class="card-foot">
                 <span class="source">Meetup</span>
                 <a class="btn-outline" href="https://www.meetup.com/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
@@ -2059,27 +1944,6 @@
               <div class="card-foot">
                 <span class="source">Edgeplace 공식</span>
                 <a class="btn-outline" href="https://edge-place.com/area/osaka/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>3rd PLACE OSAKA 나카노시마 아침 카페회</h4>
-                  <div class="handle">つなげーと 오사카</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/30 토 아침</span><span class="pill gray">2~4명 소규모</span><span class="pill gray">1,000엔</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 10:00~11:00</span></div>
-                <div><span class="info-k">어디</span><span>오사카 나카노시마 공원 주변 카페</span></div>
-                <div><span class="info-k">비용·조건</span><span>1,000엔 (2~4명 소규모, 20대 OK, 일본 번호 불필요)</span></div>
-              </div>
-              <p class="desc">토요일 아침 조용하고 부담 없는 2~4명 소규모 카페 교류. 오후 URI/피오레 일정과 자연스럽게 연계.</p>
-              <div class="card-foot">
-                <span class="source">つなげーと</span>
-                <a class="btn-outline" href="https://tunagate.com/circle/228560/events/657361" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -2259,27 +2123,6 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>피오레 파티 텐진 (1/31 일 18:30)</h4>
-                  <div class="handle">Fiore Party 텐진</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">18:30 회차만 가능</span><span class="pill gray">3,800엔</span><span class="pill red">14:30 제외</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-31(일) 18:30 (주의: 14:30 회차는 대졸·정사원 조건으로 제외)</span></div>
-                <div><span class="info-k">어디</span><span>후쿠오카 텐진 라운지</span></div>
-                <div><span class="info-k">비용·조건</span><span>3,800엔, 실물 여권 필수, 학생 참가 가능 회차만 신청</span></div>
-              </div>
-              <p class="desc">귀국 전날 텐진에서 참가 가능한 1:1 착석 파티. 반드시 18:30 회차로 신청(14:30 회차는 조건 불일치).</p>
-              <div class="card-foot">
-                <span class="source">Fiore Party 공식</span>
-                <a class="btn-outline" href="https://www.fiore-party.com/pref/pref_fukuoka" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
                   <h4>[참고] 사가현 당일 원정 (공개 모임 0건)</h4>
                   <div class="handle">@sagauniv_life (학내 중심)</div>
                 </div>
@@ -2294,27 +2137,6 @@
               <div class="card-foot">
                 <span class="source">사전 리서치 검증</span>
                 <a class="btn-outline" href="https://www.instagram.com/sagauniv_life/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>후쿠오카 보드게임 교류회 제33회 (초보자 환영)</h4>
-                  <div class="handle">つなげーと 아카사카</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/30 토 낮</span><span class="pill gray">평균 25명</span><span class="pill gray">1,000엔</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 13:00~17:00</span></div>
-                <div><span class="info-k">어디</span><span>후쿠오카 아카사카역 (텐진 인접)</span></div>
-                <div><span class="info-k">비용·조건</span><span>1,000엔 (20~30대 중심, 평균 25명, 남녀 6:4~7:3, 일본 번호 불필요)</span></div>
-              </div>
-              <p class="desc">URI 9회(1/30 10:00) 직후 텐진 옆 아카사카역에서 바로 이어갈 수 있는 초보자 환영 보드게임 교류회.</p>
-              <div class="card-foot">
-                <span class="source">つなげーと</span>
-                <a class="btn-outline" href="https://tunagate.com/circle/93097/events/653959" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -2399,27 +2221,6 @@
               <div class="card-foot">
                 <span class="source">카카오톡 오픈채팅 / Instagram</span>
                 <a class="btn-outline" href="https://open.kakao.com/o/gUgorWah" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>恋来い 1:1 매칭 (@koikoi.one · 텐진 1/30~31)</h4>
-                  <div class="handle">@koikoi.one</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/30~31 텐진</span><span class="pill gray">1:1 매칭</span><span class="pill gray">심사제 사전확인 필수</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 17:00 · 01-31(일) 11:00</span></div>
-                <div><span class="info-k">어디</span><span>후쿠오카 텐진</span></div>
-                <div><span class="info-k">비용·조건</span><span>심사제 (만 20세 대학생 참가 조건 사전 확인 필수)</span></div>
-              </div>
-              <p class="desc">텐진에서 주말 1:1 매칭을 운영하는 심사제 채널. 대학생 참가 가능 여부를 사전에 확인한 뒤 신청 권장.</p>
-              <div class="card-foot">
-                <span class="source">koikoi.one 공식 / Instagram</span>
-                <a class="btn-outline" href="https://www.koikoi.one/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             

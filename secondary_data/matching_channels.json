@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 21:12 KST (유튜브·LINE·인스타·네이버·카톡·타치노미·X 통합 83개 채널)",
+  "updated_at": "2026-12-28 21:15 KST (총점검 정리 완료 · 72개 간편 신청 채널)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
     "top_w2_pick": "조건부 스위칭: 애프터 성사 시 후쿠오카 잔류 / 0명 시 도쿄 이동 (2/1 월 귀국)",
     "top_w2_reason": "앱 없이 오프라인 교류회 모수는 도쿄 압도적 1위, 사가·나라는 20세 공개 교류회 전무",
-    "detailed_verdict": "매칭 앱(Pairs·콘코이 포기, 결제된 with만 보조) 없이 한국에서 사전 확정 가능한 오프라인 채널만 비교한 결과: ① 도쿄는 Edgeplace(카톡·LINE 예약, 1/28~30 낮 카페·공부회 7회, 1,000엔)+Meetup/Peatix(YEPKOGUMA·가나다·신오쿠보)+피오레 신주쿠(1/31 소득제한 없음)로 평일·주말 모수가 압도적 1위입니다. ② 간사이의 경우 나라는 정기 교류회·20세 착석콘이 0건이라 단독 불가하며, 교토(Edgeplace 1/25, 피오레 1/30)+오사카(Meetup 1/30, @cafe_o.ngi, 피오레 인도어파·게임 특화 1/30)로 묶어야 합니다. ③ 후쿠오카+사가는 사가 공개 모임이 전무하므로 1/23 밤~1/24 아침 체크포인트에서 1주차 애프터가 1명 이상 확정됐을 때만 잔류하고, 0명이면 1/25(월) 젯스타(5.8만)로 도쿄 점프하는 전략이 최선입니다."
+    "detailed_verdict": "복잡한 일본 매칭 앱이나 포털 없이 한국에서 바로 신청 가능한 오프라인 채널만 비교한 결과: ① 도쿄는 Edgeplace(카톡·LINE 예약, 1/29~30 신오쿠보 낮 카페·스터디 1,000엔)+Meetup/Peatix(YEPKOGUMA·가나다·신오쿠보)+EMBLE(1/29)+타치노미·X 교류회로 평일·주말 모수가 압도적 1위입니다. ② 간사이의 경우 나라는 정기 교류회가 0건이라 단독 불가하며, 교토(Edgeplace 1/25)+오사카(Edgeplace 우메다 1/26~27, URI 1/30~31 3연속, MOIMU 1/30, @cafe_o.ngi, NORI × DODAM)로 묶어야 합니다. ③ 후쿠오카+사가는 사가 공개 모임이 전무하므로 1/23 밤~1/24 아침 체크포인트에서 1주차 애프터가 1명 이상 확정됐을 때만 잔류하고, 0명이면 1/25(월) 젯스타(5.8만)로 도쿄 점프하는 전략이 최선입니다."
   },
   "checklist_dec28": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "tag": "1순위 항공",
-      "text": "후쿠오카 1주차 오전 항공권 확보: 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 1인 531,700원 최우선 (1/21 19:00 교류회 참석 필수)"
+      "text": "후쿠오카 1주차 오전 항공권 확보: 제주항공 06:30 50.1만(위탁 확인) vs 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 531,700원 비교 후 최우선 확정 (1/21 19:00 교류회 참석 필수)"
     },
     {
       "tag": "2순위 숙소",
@@ -38,30 +38,30 @@
     },
     {
       "tag": "사전 DM",
-      "text": "후쿠오카 사전 DM 발송 (@uri.fukuoka.official 1/23 대기, @ne_shigan 1/21 만19세 논알콜 입장 확인, 유튜브 상우상 1/23 5:5, 도쿄 Edgeplace 카톡 edgeplace)"
+      "text": "예약 현황 점검: 네시건(1/21) 확정 · URI(1/23) 취소 대기 · HARU 미응답 · 상우상(1/23) 신청 완료(선발 미정) · 도쿄 Edgeplace 카톡 edgeplace 예약"
     }
   ],
   "w2_comparison": [
     {
       "region": "도쿄 (신주쿠·시부야·이케부쿠로)",
-      "weekday_events": "최상: Edgeplace 1/28~30 낮 카페·공부회 7회, 1/29 YEPKOGUMA·가나다 교류회",
-      "weekend_events": "최상: 1/30 신오쿠보 교류회, 1/31 피오레 신주쿠(20~32세 소득·학력 제한 없음)",
+      "weekday_events": "최상: Edgeplace 1/29~30 낮 카페·공부회, 1/29 YEPKOGUMA·가나다·EMBLE",
+      "weekend_events": "최상: 1/30 신오쿠보 100엔 비음주·Edgeplace 낮 3연속·도쿄 타치노미·X 교류회",
       "no_app_difficulty": "가장 쉬움 (카톡·LINE·Meetup·Peatix 한국 사전예약)",
       "est_cost_krw": "오픈조 47.3만 + 국내선 5.8만 + 7박 42.9~60.8만 (총 96~114만)",
       "verdict": "1순위 추천 (1주차 애프터 0명 시 비상 안전망 최강)"
     },
     {
       "region": "간사이 (교토·오사카 + 나라)",
-      "weekday_events": "보통: Edgeplace 교토 1/25(월) 3회 (나라는 정기 교류회 0건)",
-      "weekend_events": "우수: 1/30 피오레 교토/오사카(인도어파·게임 특화), 오사카 Meetup·@cafe_o.ngi",
+      "weekday_events": "우수: Edgeplace 교토 1/25(월) 3회 + 오사카 우메다 1/26~27 6회 (나라 0건)",
+      "weekend_events": "우수: 1/30~31 URI 오사카 3연속·MOIMU 1/30·@cafe_o.ngi·NORI × DODAM",
       "no_app_difficulty": "보통 (교토·오사카 거점 필수, 나라 단독 불가)",
       "est_cost_krw": "다구간·이동 + 7박 숙소 약 92~112만 (도쿄와 유사)",
       "verdict": "대안 2순위 (나라 단독 불가, 교토·오사카 숙박 묶음 전제)"
     },
     {
       "region": "후쿠오카 잔류 + 사가 당일 원정",
-      "weekday_events": "제한적: 1/28 Japanese Café in Fukuoka, @henna_kankokugo_bar (사가 공개 모임 0건)",
-      "weekend_events": "보통: 1/30 @uri.fukuoka.official 9회, 1/31 피오레 텐진 18:30(학생 가능)",
+      "weekday_events": "제한적: 1/28 Japanese Café in Fukuoka·헨나 한국어 바·텐진 타치노미 (사가 0건)",
+      "weekend_events": "보통: 1/30 @uri.fukuoka.official 9회·Cafe Meeple·X 검증 교류회",
       "no_app_difficulty": "쉬움 (1주차 연결 인맥·애프터 활용 시 최상)",
       "est_cost_krw": "왕복 43.7만 + 7박 45.1~50.3만 (총 89~94만, 최저 비용)",
       "verdict": "조건부 1순위 (1주차 애프터 1명 이상 확정 시 잔류, 0명이면 도쿄 점프)"
@@ -197,24 +197,6 @@
         "url": "https://m.place.naver.com/restaurant/2046566507/home"
       },
       {
-        "name": "[참고/제외] 강릉 로테이션 소개팅 (연애맛집·이제우리·페어링)",
-        "handle": "1/11 월요일 비적합",
-        "region": "gangneung",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "제외 기준",
-          "주말·직장인 전용"
-        ],
-        "schedule": "주말 중심 운영 (1/11 월요일 미개최)",
-        "location": "강릉 시내",
-        "cost_and_rule": "주말·직장인 연령대 위주로 20~21세 평일 일정에 부적합",
-        "summary": "강릉 로테이션 소개팅은 대부분 주말·직장인 전용이므로 1/11(월)에는 오픈채팅 사전 3:3 매칭 → 솔게하/씨에스타 파티 순으로 진행하는 것이 합리적.",
-        "source": "사전 리서치 검증",
-        "url": ""
-      },
-      {
         "name": "[유튜브 최신 참고] 워크돌 강릉 게하 파티 & 솔픽 솔게하 실체 비교",
         "handle": "YouTube 2026.12 최신",
         "region": "gangneung",
@@ -318,34 +300,16 @@
         "no_jp_phone_ok": true,
         "login_needed": true,
         "tags": [
-          "1/23 토 5:5",
-          "한국어 간편 신청"
+          "1/23 신청 완료",
+          "선발 미정",
+          "직장인·30~40대 주의"
         ],
         "schedule": "2027-01-23(토) 상우상 후쿠오카 5:5 모집 최우선 체크",
         "location": "후쿠오카 시내",
         "cost_and_rule": "유튜브·인스타 DM 한국어 신청 (만 19세 동행 가능 여부 함께 문의)",
-        "summary": "인스타는 닫혀있고 네이버 카페 한남일녀에서 1/23 모집 중이나 사원증·사업자 직업인증 필수 + 남성 평균 만 38~41세로 06년생 대학생에게는 비추천.",
+        "summary": "1/23(토) 신청 완료(선발 미정). 네이버 카페 한남일녀 모집 기준 사원증·사업자 인증 및 남성 평균 만 38~41세로 대학생 기준 참고용.",
         "source": "YouTube / Instagram",
         "url": "https://cafe.naver.com/sangwoosang"
-      },
-      {
-        "name": "피오레 파티 후쿠오카 (학생·만20세 가능 회차)",
-        "handle": "Fiore Party 후쿠오카",
-        "region": "fukuoka_w1",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "본인 단독",
-          "소득·대졸 제한 없음",
-          "웹 예약"
-        ],
-        "schedule": "1/22(금) 16:00 (3,400엔) / 1/24(일) 18:30 (3,800엔)",
-        "location": "후쿠오카 텐진·하카타 라운지",
-        "cost_and_rule": "만 20세 본인 단독 참가, 소득·대졸 제한 없는 회차만 선별, 실물 여권 필수",
-        "summary": "만 20세 본인 단독으로 2시간 분리 운영하는 안전한 1:1 착석 코이카츠 보험. 정사원·대졸 제한 회차는 철저히 제외.",
-        "source": "Fiore Party 공식",
-        "url": "https://www.fiore-party.com/pref/pref_fukuoka"
       },
       {
         "name": "후쿠오카 여대·학생 운영 서클 2:2 카페 DM",
@@ -368,7 +332,7 @@
       },
       {
         "name": "Planning agent 하카타 20~30대 초보자 보드게임회",
-        "handle": "Event-Box / つなげーと",
+        "handle": "Event-Box 하카타",
         "region": "fukuoka_w1",
         "friend_19_ok": true,
         "no_jp_phone_ok": true,
@@ -382,7 +346,7 @@
         "location": "후쿠오카 하카타역 도보 5분",
         "cost_and_rule": "1,500엔~ (이메일 가입, 일본 번호 불필요, 만 19세 동행 사전 문의 권장)",
         "summary": "일본어 부담이 적은 보드게임 기반 20~30대 오프라인 교류회. URI 오전(10:00) 이후 오후 동선으로 연계 가능.",
-        "source": "Event-Box / つなげーと",
+        "source": "Event-Box",
         "url": "https://event-box.jp/event/7104/"
       },
       {
@@ -479,24 +443,6 @@
         "summary": "후쿠오카 현지 한일교류회 1·2차 진행 흐름과 실제 대화 감각을 미리 익힐 수 있는 실전 브이로그.",
         "source": "YouTube",
         "url": "https://www.youtube.com/watch?v=hrwp8GvDssw"
-      },
-      {
-        "name": "[주의/제외] 일본 SMS·정사원 제한·서양인 영어모임",
-        "handle": "마치콘재팬·KOIKOI·IBJ·샹클레르·@cheersfukuoka",
-        "region": "fukuoka_w1",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": false,
-        "login_needed": false,
-        "tags": [
-          "배제 목록",
-          "SMS/자격 장벽"
-        ],
-        "schedule": "1주차 일정에서 제외",
-        "location": "후쿠오카 전역",
-        "cost_and_rule": "마치콘재팬·KOIKOI 일본 SMS 필수 / IBJ 안정수입·앱 / 샹클레르 대졸·정사원 / @cheersfukuoka 서양인 영어교류",
-        "summary": "한국 번호로 가입 불가하거나 대졸·정사원 제한이 있는 혼활, 그리고 서양인 영어 교류 모임(@cheersfukuoka·UNPLAN·101 Hakatamingle)은 시간 낭비 방지를 위해 전면 배제.",
-        "source": "사전 리서치 검증",
-        "url": ""
       },
       {
         "name": "ボードゲームカフェフレンズフレンズ (하카타 합석 보드게임)",
@@ -598,27 +544,8 @@
         "url": "https://www.meetup.com/%e6%96%b0%e5%a4%a7%e4%b9%85%e4%bf%9d%e6%97%a5%e9%9f%93%e4%ba%a4%e6%b5%81%e4%bc%9a/events/317964208/"
       },
       {
-        "name": "【20대 한정】Smile 이벤트 서클 보드게임회",
-        "handle": "つなげーと 신주쿠",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "20대 한정",
-          "1/30 토 낮",
-          "1,000엔~"
-        ],
-        "schedule": "2027-01-30(토) 14:00~17:00",
-        "location": "도쿄 신주쿠 렌탈스페이스",
-        "cost_and_rule": "1,000엔~ (웹 신청 가능, 일본 번호 불필요, 최초 1~2회 본인확인 면제)",
-        "summary": "또래 20대만 모이는 신주쿠 낮 보드게임 교류회. 일본 번호 없이 웹 신청 가능.",
-        "source": "つなげーと",
-        "url": "https://tunagate.com/circle/95278/events/656829"
-      },
-      {
         "name": "Planning agent 이케부쿠로 초보자 보드게임회",
-        "handle": "Event-Box 이케부쿠로",
+        "handle": "Event-Box 하카타",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
@@ -824,25 +751,6 @@
         "summary": "여학생 비율이 높은(남녀비 1:2) 와세다 한일교류 서클. 다카다노바바 숙소 선택 시 접근성 최상.",
         "source": "Instagram",
         "url": "https://www.instagram.com/peace38_nikkori/"
-      },
-      {
-        "name": "피오레 파티 신주쿠 (1/31 일)",
-        "handle": "Fiore Party 도쿄",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "20~32세",
-          "소득·학력 제한 없음",
-          "주말 1:1 착석"
-        ],
-        "schedule": "2027-01-31(일) 16:30~17:50",
-        "location": "도쿄 신주쿠 라운지",
-        "cost_and_rule": "4,300엔, 소득·학력 제한 없음, 실물 여권 필수",
-        "summary": "2/1(월) 귀국 전날 일요일 오후에 참가 가능한 1:1 착석 코이카츠. 지방 상경녀·인도어파 비율 높음.",
-        "source": "Fiore Party 공식",
-        "url": "https://www.fiore-party.com/pref/pref_tokyo"
       },
       {
         "name": "純米酒専門 YATA 渋谷店",
@@ -1101,44 +1009,6 @@
         "url": "https://edge-place.com/"
       },
       {
-        "name": "피오레 교토 카라스마 (1/30 토)",
-        "handle": "Fiore Party 교토",
-        "region": "kansai_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "20~32세",
-          "2,900엔",
-          "소득·대졸 조건 없음"
-        ],
-        "schedule": "2027-01-30(토) 17:00",
-        "location": "교토 카라스마 라운지",
-        "cost_and_rule": "2,900엔, 소득·대졸 제한 없음, 실물 여권 필수",
-        "summary": "합리적인 참가비로 20대 초반 대학생도 부담 없이 참가 가능한 교토 1:1 착석 파티.",
-        "source": "Fiore Party 공식",
-        "url": "https://www.fiore-party.com/"
-      },
-      {
-        "name": "피오레 오사카 난바 (인도어파·게임·애니 특화)",
-        "handle": "Fiore Party 오사카",
-        "region": "kansai_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "인도어파·게임 특화",
-          "2,900엔",
-          "소득·대졸 조건 없음"
-        ],
-        "schedule": "2027-01-30(토) 18:00",
-        "location": "오사카 난바 라운지",
-        "cost_and_rule": "2,900엔, 소득·대졸 조건 없음, 실물 여권 필수",
-        "summary": "집순이·게임 취미 이상형과 정확히 일치하는 테마 회차. 간사이 플랜 선택 시 주말 핵심 카드.",
-        "source": "Fiore Party 공식",
-        "url": "https://www.fiore-party.com/"
-      },
-      {
         "name": "오사카 Meetup (Osaka Collective Events)",
         "handle": "Meetup",
         "region": "kansai_w2",
@@ -1152,7 +1022,7 @@
         "schedule": "2027-01-30(토) 15:15",
         "location": "오사카 시내",
         "cost_and_rule": "Meetup 사전 신청 (일본 번호 불필요)",
-        "summary": "토요일 오후 피오레 난바(18:00) 직전에 가볍게 연계 가능한 오사카 교류 모임.",
+        "summary": "토요일 오후 오사카 URI/저녁 일정 직전에 가볍게 연계 가능한 오사카 교류 모임.",
         "source": "Meetup",
         "url": "https://www.meetup.com/"
       },
@@ -1193,25 +1063,6 @@
         "summary": "교토 1/25(월) 이후 오사카 평일(1/26~27) 공백을 완벽하게 채워주는 낮 카페·런치 교류회.",
         "source": "Edgeplace 공식",
         "url": "https://edge-place.com/area/osaka/"
-      },
-      {
-        "name": "3rd PLACE OSAKA 나카노시마 아침 카페회",
-        "handle": "つなげーと 오사카",
-        "region": "kansai_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/30 토 아침",
-          "2~4명 소규모",
-          "1,000엔"
-        ],
-        "schedule": "2027-01-30(토) 10:00~11:00",
-        "location": "오사카 나카노시마 공원 주변 카페",
-        "cost_and_rule": "1,000엔 (2~4명 소규모, 20대 OK, 일본 번호 불필요)",
-        "summary": "토요일 아침 조용하고 부담 없는 2~4명 소규모 카페 교류. 오후 URI/피오레 일정과 자연스럽게 연계.",
-        "source": "つなげーと",
-        "url": "https://tunagate.com/circle/228560/events/657361"
       },
       {
         "name": "OneCafe / ChoHa / hanakouryukai (오사카·교토 낮 카페 교류)",
@@ -1367,25 +1218,6 @@
         "url": "https://www.instagram.com/henna_kankokugo_bar/"
       },
       {
-        "name": "피오레 파티 텐진 (1/31 일 18:30)",
-        "handle": "Fiore Party 텐진",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "18:30 회차만 가능",
-          "3,800엔",
-          "14:30 제외"
-        ],
-        "schedule": "2027-01-31(일) 18:30 (주의: 14:30 회차는 대졸·정사원 조건으로 제외)",
-        "location": "후쿠오카 텐진 라운지",
-        "cost_and_rule": "3,800엔, 실물 여권 필수, 학생 참가 가능 회차만 신청",
-        "summary": "귀국 전날 텐진에서 참가 가능한 1:1 착석 파티. 반드시 18:30 회차로 신청(14:30 회차는 조건 불일치).",
-        "source": "Fiore Party 공식",
-        "url": "https://www.fiore-party.com/pref/pref_fukuoka"
-      },
-      {
         "name": "[참고] 사가현 당일 원정 (공개 모임 0건)",
         "handle": "@sagauniv_life (학내 중심)",
         "region": "fukuoka_w2",
@@ -1402,25 +1234,6 @@
         "summary": "사가대 학생 계정 등 학내 중심 채널만 존재해 현장 즉흥 매칭 불가. 1주차 애프터가 확정됐을 때만 잔류.",
         "source": "사전 리서치 검증",
         "url": "https://www.instagram.com/sagauniv_life/"
-      },
-      {
-        "name": "후쿠오카 보드게임 교류회 제33회 (초보자 환영)",
-        "handle": "つなげーと 아카사카",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/30 토 낮",
-          "평균 25명",
-          "1,000엔"
-        ],
-        "schedule": "2027-01-30(토) 13:00~17:00",
-        "location": "후쿠오카 아카사카역 (텐진 인접)",
-        "cost_and_rule": "1,000엔 (20~30대 중심, 평균 25명, 남녀 6:4~7:3, 일본 번호 불필요)",
-        "summary": "URI 9회(1/30 10:00) 직후 텐진 옆 아카사카역에서 바로 이어갈 수 있는 초보자 환영 보드게임 교류회.",
-        "source": "つなげーと",
-        "url": "https://tunagate.com/circle/93097/events/653959"
       },
       {
         "name": "Fukuoka Language Exchange & Games (Cafe Meeple)",
@@ -1497,25 +1310,6 @@
         "summary": "텐진에서 부담 없이 프리토킹하는 카페형 한일교류회. 1주차·2주차 모두 1월 공지 확인 후 참여 가능.",
         "source": "카카오톡 오픈채팅 / Instagram",
         "url": "https://open.kakao.com/o/gUgorWah"
-      },
-      {
-        "name": "恋来い 1:1 매칭 (@koikoi.one · 텐진 1/30~31)",
-        "handle": "@koikoi.one",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/30~31 텐진",
-          "1:1 매칭",
-          "심사제 사전확인 필수"
-        ],
-        "schedule": "2027-01-30(토) 17:00 · 01-31(일) 11:00",
-        "location": "후쿠오카 텐진",
-        "cost_and_rule": "심사제 (만 20세 대학생 참가 조건 사전 확인 필수)",
-        "summary": "텐진에서 주말 1:1 매칭을 운영하는 심사제 채널. 대학생 참가 가능 여부를 사전에 확인한 뒤 신청 권장.",
-        "source": "koikoi.one 공식 / Instagram",
-        "url": "https://www.koikoi.one/"
       },
       {
         "name": "岩瀬串店 (이와세 쿠시텐)",

@@ -615,6 +615,27 @@ def build_html() -> str:
     }}
     .update-list li {{ display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }}
 
+    .status-banner {{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }}
+    .status-group {{
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+    }}
+    .status-title {{ font-weight: 800; margin-right: 4px; }}
     .drop-banner {{
       background: var(--green-bg);
       border: 1px solid var(--green);
@@ -965,6 +986,17 @@ def build_html() -> str:
       </ul>
     </section>
 
+    <section class="status-banner">
+      <div class="status-group">
+        <span class="status-title">예약 현황</span>
+        <span class="pill green">네시건(1/21) 확정</span>
+        <span class="pill blue">URI(1/23) 취소 대기</span>
+        <span class="pill gray">HARU 미응답</span>
+        <span class="pill blue">상우상(1/23) 신청 완료 · 선발 미정</span>
+      </div>
+      <a class="btn-primary" style="text-decoration:none" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>
+    </section>
+
 {alert_banner_html}
 
     <section class="kpi-grid">
@@ -1004,7 +1036,7 @@ def build_html() -> str:
             <span id="chk-count" class="progress-txt">0 / {checklist_total} 완료</span>
           </div>
         </div>
-        <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요.</p>
+        <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요. 상세 일정은 <a class="item-link" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>에서 바로 볼 수 있어요.</p>
         {"".join(checklist_html)}
       </div>
 
@@ -1037,7 +1069,7 @@ def build_html() -> str:
     <section id="tab-gangneung" class="tab-pane">
       <div class="section-card">
         <h3>강릉 1박 2일 타임라인 (1/11 월 ~ 1/12 화 · 3명)</h3>
-        <p class="section-sub">2027년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
+        <p class="section-sub">2026년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
         <div class="timeline">
           <div class="tl-step">
             <div class="tl-time">1/11(월) 오전</div>
