@@ -1,19 +1,24 @@
 # -*- coding: utf-8 -*-
 """
 Playwright 기반 실시간 항공권·숙소 가격 수집기 (scripts/00_live_fetcher.py)
-- Google Flights & Airbnb에서 최신 KRW 최저가를 추출해 primary_data/price_history.csv (utf-8-sig)에 append한다.
-- 만료 여행 자동 스킵, 타깃별 독립 try/except, 타임아웃 25초, 이상치 차단(is_price_in_bounds) 적용.
+- Airbnb(집 전체·침대 수 정밀 필터 4개 타깃) + Google Flights(tfs 직접 검색 URL 4개 노선)에서
+  최신 KRW 최저가를 추출해 primary_data/price_history.csv (utf-8-sig)에 append한다.
+- 만료 여행 자동 스킵, 타깃별 독립 try/except, 타임아웃 25초, 이상치 차단(is_price_in_bounds),
+  안티봇/CAPTCHA 페이지 감지 시 우회 없이 즉시 안전 스킵 적용.
 - playwright 미설치 환경에서도 크래시 없이 경고만 출력하고 종료 코드 0을 반환한다.
 """
 
 from __future__ import annotations
 
+import base64
 import csv
 import importlib
+import io
 import re
 import sys
+import urllib.parse
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "primary_data" / "config.json"
@@ -37,7 +42,15 @@ CSV_FIELDS = [
     "notes",
 ]
 
-PRICE_KRW_RE = re.compile(r"(?:₩\s*([\d,]{4,9})|([\d,]{4,9})\s*원)")
+PRICE_KRW_RE = re.compile(r"(?:₩\s*([\d,]{4,9})|([\d,]{4,9})\s*(?:원|대한민국 원))")
+ANTIBOT_MARKERS = (
+    "비정상적인 트래픽",
+    "로봇이 아니라",
+    "unusual traffic",
+    "/sorry/",
+    "/sgsync",
+    "captcha",
+)
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -46,8 +59,139 @@ USER_AGENT = (
 PAGE_TIMEOUT_MS = 25000
 
 
+def _pb_varint(n: int) -> bytes:
+    out = bytearray()
+    while True:
+        b = n & 0x7F
+        n >>= 7
+        if n:
+            out.append(b | 0x80)
+        else:
+            out.append(b)
+            break
+    return bytes(out)
+
+
+def _pb_field_varint(num: int, val: int) -> bytes:
+    return _pb_varint((num << 3) | 0) + _pb_varint(val)
+
+
+def _pb_field_bytes(num: int, data: bytes) -> bytes:
+    return _pb_varint((num << 3) | 2) + _pb_varint(len(data)) + data
+
+
+def build_google_flights_tfs_url(
+    legs: List[Tuple[str, str, str]],
+    adults: int = 1,
+    one_way: bool = False,
+) -> str:
+    """Google Flights 직접 검색(tfs protobuf) URL 생성."""
+    msg = _pb_field_varint(1, 28) + _pb_field_varint(2, 2)
+    for dep, arr, date_str in legs:
+        f_dep = _pb_field_varint(1, 1) + _pb_field_bytes(2, dep.encode("ascii"))
+        f_arr = _pb_field_varint(1, 1) + _pb_field_bytes(2, arr.encode("ascii"))
+        leg = _pb_field_bytes(2, date_str.encode("ascii")) + _pb_field_bytes(13, f_dep) + _pb_field_bytes(14, f_arr)
+        msg += _pb_field_bytes(3, leg)
+    for _ in range(max(adults, 1)):
+        msg += _pb_field_varint(8, 1)
+    trip_type = 2 if one_way else 1
+    msg += _pb_field_varint(9, 1) + _pb_field_varint(14, 1) + _pb_field_varint(19, trip_type)
+    tfs = base64.urlsafe_b64encode(msg).decode("ascii").rstrip("=")
+    return f"https://www.google.com/travel/flights/search?tfs={tfs}&hl=ko&curr=KRW"
+
+
+def build_airbnb_filtered_url(
+    place_slug: str,
+    checkin: str,
+    checkout: str,
+    adults: int,
+    min_beds: Optional[int] = None,
+    price_min: Optional[int] = None,
+) -> str:
+    base = tm.build_airbnb_url(place_slug, checkin, checkout, adults=adults)
+    params = [
+        ("room_types[]", "Entire home/apt"),
+        ("currency", "KRW"),
+    ]
+    if min_beds:
+        params.append(("min_beds", str(min_beds)))
+    if price_min:
+        params.append(("price_min", str(price_min)))
+    return base + "&" + urllib.parse.urlencode(params)
+
+
 def build_targets() -> List[dict]:
     return [
+        # 1) 에어비앤비 정밀 필터 숙소 4종 (집 전체 + 침대/최소가 조건 일치)
+        {
+            "trip_id": "fukuoka_w1_2027_01",
+            "category": "LODGING",
+            "source_type": "airbnb",
+            "platform": "에어비앤비",
+            "item_name": "후쿠오카 텐진 집전체·침대2+ 3박 라이브 최저가",
+            "depart_info": "2027-01-21",
+            "return_info": "2027-01-24",
+            "baggage_or_room": "집 전체·침대 2개 이상(3박 총액)",
+            "unit_type": "2인 3박",
+            "guests": 2,
+            "nights": 3,
+            "min_valid_krw": 250000,
+            "url": build_airbnb_filtered_url(
+                "Fukuoka-Tenjin--Japan", "2027-01-21", "2027-01-24", adults=2, min_beds=2, price_min=85000
+            ),
+        },
+        {
+            "trip_id": "gangneung_2027_01",
+            "category": "LODGING",
+            "source_type": "airbnb",
+            "platform": "에어비앤비",
+            "item_name": "강릉 집전체·침대2+ 3인 1박 라이브 최저가",
+            "depart_info": "2027-01-11",
+            "return_info": "2027-01-12",
+            "baggage_or_room": "집 전체·침대 2개 이상(1박 총액)",
+            "unit_type": "3인 1박",
+            "guests": 3,
+            "nights": 1,
+            "min_valid_krw": 70000,
+            "url": build_airbnb_filtered_url(
+                "Gangneung--South-Korea", "2027-01-11", "2027-01-12", adults=3, min_beds=2, price_min=70000
+            ),
+        },
+        {
+            "trip_id": "solo_w2_plan_a_fukuoka",
+            "category": "LODGING",
+            "source_type": "airbnb",
+            "platform": "에어비앤비",
+            "item_name": "후쿠오카 1인 집전체 7박 라이브 최저가",
+            "depart_info": "2027-01-24",
+            "return_info": "2027-01-31",
+            "baggage_or_room": "1인 집 전체(7박 총액)",
+            "unit_type": "1인 7박",
+            "guests": 1,
+            "nights": 7,
+            "min_valid_krw": 300000,
+            "url": build_airbnb_filtered_url(
+                "Fukuoka-Tenjin--Japan", "2027-01-24", "2027-01-31", adults=1, price_min=45000
+            ),
+        },
+        {
+            "trip_id": "solo_w2_plan_b_tokyo",
+            "category": "LODGING",
+            "source_type": "airbnb",
+            "platform": "에어비앤비",
+            "item_name": "도쿄 신주쿠 1인 집전체 7박 라이브 최저가",
+            "depart_info": "2027-01-24",
+            "return_info": "2027-01-31",
+            "baggage_or_room": "1인 집 전체(7박 총액)",
+            "unit_type": "1인 7박",
+            "guests": 1,
+            "nights": 7,
+            "min_valid_krw": 300000,
+            "url": build_airbnb_filtered_url(
+                "Shinjuku--Tokyo--Japan", "2027-01-24", "2027-01-31", adults=1, price_min=45000
+            ),
+        },
+        # 2) Google Flights 직접 검색(tfs) 4개 노선
         {
             "trip_id": "fukuoka_w1_2027_01",
             "category": "FLIGHT",
@@ -59,35 +203,9 @@ def build_targets() -> List[dict]:
             "baggage_or_room": "라이브 최저가 기준",
             "unit_type": "1인 왕복",
             "guests": 2,
-            "url": tm.build_google_flights_url("ICN", "FUK", "2027-01-21", "2027-01-24", adults=2),
-        },
-        {
-            "trip_id": "fukuoka_w1_2027_01",
-            "category": "LODGING",
-            "source_type": "airbnb",
-            "platform": "에어비앤비",
-            "item_name": "후쿠오카 텐진 2인 3박 라이브 최저가",
-            "depart_info": "2027-01-21",
-            "return_info": "2027-01-24",
-            "baggage_or_room": "2인 3박 총액 기준",
-            "unit_type": "2인 3박",
-            "guests": 2,
-            "nights": 3,
-            "url": tm.build_airbnb_url("Fukuoka-Tenjin--Japan", "2027-01-21", "2027-01-24", adults=2) + "&currency=KRW",
-        },
-        {
-            "trip_id": "gangneung_2027_01",
-            "category": "LODGING",
-            "source_type": "airbnb",
-            "platform": "에어비앤비",
-            "item_name": "강릉 3인 1박 라이브 최저가",
-            "depart_info": "2027-01-11",
-            "return_info": "2027-01-12",
-            "baggage_or_room": "3인 1박 총액 기준",
-            "unit_type": "3인 1박",
-            "guests": 3,
-            "nights": 1,
-            "url": tm.build_airbnb_url("Gangneung--South-Korea", "2027-01-11", "2027-01-12", adults=3) + "&currency=KRW",
+            "url": build_google_flights_tfs_url(
+                [("ICN", "FUK", "2027-01-21"), ("FUK", "ICN", "2027-01-24")], adults=2, one_way=False
+            ),
         },
         {
             "trip_id": "solo_w2_plan_a_fukuoka",
@@ -100,7 +218,9 @@ def build_targets() -> List[dict]:
             "baggage_or_room": "라이브 최저가 기준",
             "unit_type": "1인 왕복",
             "guests": 1,
-            "url": tm.build_google_flights_url("ICN", "FUK", "2027-01-21", "2027-02-01", adults=1),
+            "url": build_google_flights_tfs_url(
+                [("ICN", "FUK", "2027-01-21"), ("FUK", "ICN", "2027-02-01")], adults=1, one_way=False
+            ),
         },
         {
             "trip_id": "solo_w2_plan_b_tokyo",
@@ -113,7 +233,7 @@ def build_targets() -> List[dict]:
             "baggage_or_room": "라이브 최저가 기준",
             "unit_type": "1인 편도",
             "guests": 1,
-            "url": tm.build_google_flights_url("FUK", "TYO", "2027-01-25", None, adults=1),
+            "url": build_google_flights_tfs_url([("FUK", "HND", "2027-01-25")], adults=1, one_way=True),
         },
         {
             "trip_id": "solo_w2_plan_c_kansai",
@@ -126,9 +246,15 @@ def build_targets() -> List[dict]:
             "baggage_or_room": "라이브 최저가 기준",
             "unit_type": "1인 편도",
             "guests": 1,
-            "url": tm.build_google_flights_url("FUK", "KIX", "2027-01-25", None, adults=1),
+            "url": build_google_flights_tfs_url([("FUK", "KIX", "2027-01-25")], adults=1, one_way=True),
         },
     ]
+
+
+def is_antibot_page(page, body_text: str) -> bool:
+    url_low = (page.url or "").lower()
+    txt_low = (body_text or "").lower()
+    return any(m in url_low or m in txt_low for m in ANTIBOT_MARKERS)
 
 
 def extract_prices_from_text(text: str) -> List[int]:
@@ -147,7 +273,7 @@ def extract_prices_from_text(text: str) -> List[int]:
 
 
 def dismiss_consent(page) -> None:
-    """Google/Airbnb 쿠키 동의 또는 팝업이 있으면 조용히 닫는다."""
+    """Google/Airbnb 쿠키 동의 배너가 있으면 조용히 닫는다."""
     for label in ("모두 수락", "Accept all", "동의", "확인"):
         try:
             btn = page.get_by_role("button", name=label).first
@@ -159,37 +285,52 @@ def dismiss_consent(page) -> None:
             continue
 
 
-def fetch_google_flights_min(page, target: dict, trip_cfg: Optional[dict]) -> Optional[int]:
+def fetch_google_flights_min(page, target: dict, trip_cfg: Optional[dict]) -> Tuple[Optional[int], bool]:
+    """반환: (최저가 또는 None, 안티봇 게이트 감지 여부)."""
     page.goto(target["url"], wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS)
     dismiss_consent(page)
-    # Google Flights 실제 가격 요소 렌더링 대기 (네비게이션 li 오매칭 방지)
     try:
         page.wait_for_selector(
-            "[aria-label*='대한민국 원'], [aria-label*='KRW'], span:has-text('₩')",
-            timeout=15000,
+            "[role='listitem'] span:has-text('₩'), [aria-label*='대한민국 원'], span:has-text('₩')",
+            timeout=12000,
         )
     except Exception:
         pass
     page.wait_for_timeout(2500)
 
-    candidates: List[int] = []
-    # 1) aria-label 기반 가격 추출 (Google Flights는 '523,200 대한민국 원' 형태 제공)
+    body_text = ""
     try:
-        labels = page.eval_on_selector_all(
-            "[aria-label*='원'], [aria-label*='KRW']",
-            "els => els.map(e => e.getAttribute('aria-label') || '')",
-        )
-        for lbl in labels:
-            candidates.extend(extract_prices_from_text(lbl))
+        body_text = page.inner_text("body")
     except Exception:
         pass
 
-    # 2) 가시 텍스트 기반 보조 추출
+    if is_antibot_page(page, body_text):
+        return None, True
+
+    candidates: List[int] = []
     try:
-        body_text = page.inner_text("body")
-        candidates.extend(extract_prices_from_text(body_text))
+        list_texts = page.eval_on_selector_all(
+            "[role='listitem']",
+            "els => els.slice(0, 20).map(e => e.innerText || '')",
+        )
+        for lt in list_texts:
+            candidates.extend(extract_prices_from_text(lt))
     except Exception:
         pass
+
+    if not candidates:
+        try:
+            labels = page.eval_on_selector_all(
+                "[aria-label*='원'], [aria-label*='KRW']",
+                "els => els.map(e => e.getAttribute('aria-label') || '')",
+            )
+            for lbl in labels:
+                candidates.extend(extract_prices_from_text(lbl))
+        except Exception:
+            pass
+
+    if not candidates:
+        candidates.extend(extract_prices_from_text(body_text))
 
     guests = int(target.get("guests", 1))
     cat = target["category"]
@@ -205,12 +346,11 @@ def fetch_google_flights_min(page, target: dict, trip_cfg: Optional[dict]) -> Op
     valid: List[int] = []
     for p in candidates:
         adjusted = p
-        # 2인 조회 시 페이지가 2인 합계를 반환한 경우 1인 환산 처리
         if guests > 1 and isinstance(baseline, (int, float)) and baseline > 0 and p >= baseline * 1.6:
             adjusted = round(p / guests)
         if tm.is_price_in_bounds(cat, adjusted, trip_cfg):
             valid.append(adjusted)
-    return min(valid) if valid else None
+    return (min(valid) if valid else None), False
 
 
 def fetch_airbnb_min(page, target: dict, trip_cfg: Optional[dict]) -> Optional[int]:
@@ -225,43 +365,48 @@ def fetch_airbnb_min(page, target: dict, trip_cfg: Optional[dict]) -> Optional[i
     candidates: List[int] = []
     nights = int(target.get("nights", 1))
     cat = target["category"]
+    min_valid_krw = int(target.get("min_valid_krw", 0))
 
-    # 카드 단위로 총액 우선 추출
+    def accept_price(val: int) -> bool:
+        if min_valid_krw and val < min_valid_krw:
+            return False
+        return tm.is_price_in_bounds(cat, val, trip_cfg)
+
     try:
         card_texts = page.eval_on_selector_all(
             "[data-testid='card-container']",
             "els => els.slice(0, 20).map(e => e.innerText || '')",
         )
         for txt in card_texts:
-            # '총액 ₩382,622' 또는 '₩382,622 총액' 또는 '3박 ₩382,622' 우선
-            total_matches = re.findall(r"(?:총액|합계|총)\s*₩?\s*([\d,]{4,9})|₩\s*([\d,]{4,9})\s*(?:총액|합계|총)", txt)
+            total_matches = re.findall(
+                r"(?:총액|합계|총)\s*₩?\s*([\d,]{4,9})|₩\s*([\d,]{4,9})\s*(?:총액|합계|총)",
+                txt,
+            )
             found_total = False
             for g1, g2 in total_matches:
                 raw = g1 or g2
                 if raw:
                     val = int(raw.replace(",", ""))
-                    if tm.is_price_in_bounds(cat, val, trip_cfg):
+                    if accept_price(val):
                         candidates.append(val)
                         found_total = True
             if not found_total:
                 nums = extract_prices_from_text(txt)
                 for n in nums:
-                    # 3박인데 1박 단가로만 표기된 경우(기준가 45% 미만) nights 곱해 총액 환산 시도
-                    if nights > 1 and ("/박" in txt or "1박" in txt) and n < 200000:
+                    if nights > 1 and ("/박" in txt or "1박" in txt) and n < max(min_valid_krw, 200000):
                         est = n * nights
-                        if tm.is_price_in_bounds(cat, est, trip_cfg):
+                        if accept_price(est):
                             candidates.append(est)
-                    elif tm.is_price_in_bounds(cat, n, trip_cfg):
+                    elif accept_price(n):
                         candidates.append(n)
     except Exception:
         pass
 
-    # 폴백: 전체 본문 스캔
     if not candidates:
         try:
             body_text = page.inner_text("body")
             for n in extract_prices_from_text(body_text):
-                if tm.is_price_in_bounds(cat, n, trip_cfg):
+                if accept_price(n):
                     candidates.append(n)
         except Exception:
             pass
@@ -276,12 +421,9 @@ def append_rows_utf8_sig(rows: List[dict], csv_path: Path = HISTORY_PATH) -> Non
     existing_text = csv_path.read_text(encoding="utf-8-sig") if exists else ""
     needs_header = not existing_text.strip()
 
-    # 기존 내용이 있으면 줄바꿈 보장 후 utf-8-sig로 안전하게 기록
     lines_out: List[str] = []
     if existing_text:
         lines_out.append(existing_text.rstrip("\r\n"))
-
-    import io
 
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=CSV_FIELDS, lineterminator="\n")
@@ -291,11 +433,7 @@ def append_rows_utf8_sig(rows: List[dict], csv_path: Path = HISTORY_PATH) -> Non
         writer.writerow({k: r.get(k, "") for k in CSV_FIELDS})
 
     new_chunk = buf.getvalue().rstrip("\r\n")
-    if lines_out:
-        final_text = "\n".join(lines_out) + "\n" + new_chunk + "\n"
-    else:
-        final_text = new_chunk + "\n"
-
+    final_text = ("\n".join(lines_out) + "\n" + new_chunk + "\n") if lines_out else (new_chunk + "\n")
     tm.atomic_write_text(csv_path, final_text, encoding="utf-8-sig")
 
 
@@ -322,6 +460,7 @@ def main() -> int:
     }
     ts_str = tm.now_kst_str()
     collected: List[dict] = []
+    gflights_blocked = False
 
     try:
         with sync_playwright() as pw:
@@ -343,9 +482,19 @@ def main() -> int:
                     print(f"[SKIP] Expired trip: {tid} ({cat})")
                     continue
 
+                if target["source_type"] == "google_flights" and gflights_blocked:
+                    print(f"[SKIP] {tid} / {cat}: Google Flights anti-bot gate active (respecting limit)")
+                    continue
+
                 try:
                     if target["source_type"] == "google_flights":
-                        min_price = fetch_google_flights_min(page, target, trip_cfg)
+                        min_price, blocked = fetch_google_flights_min(page, target, trip_cfg)
+                        if blocked:
+                            gflights_blocked = True
+                            print(f"[SKIP] {tid} / {cat}: Google anti-bot/CAPTCHA gate detected; skipping remaining flight queries")
+                            logger.warning("Google Flights anti-bot gate detected on %s/%s", tid, cat)
+                            continue
+                        page.wait_for_timeout(2000)
                     else:
                         min_price = fetch_airbnb_min(page, target, trip_cfg)
 
@@ -366,7 +515,7 @@ def main() -> int:
                         "price_krw": str(min_price),
                         "unit_type": target["unit_type"],
                         "url": target["url"],
-                        "notes": "Playwright 라이브 자동 수집",
+                        "notes": "Playwright 라이브 자동 수집 (정밀 필터)",
                     }
                     collected.append(row)
                     print(f"[LIVE] {tid} / {cat}: {min_price:,}원 ({target['platform']})")

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 22:02 KST (인스타·네이버 심층 반영)",
+  "updated_at": "2026-12-28 16:23 KST (12/28 최종 실측 8건 및 주의사항 반영)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -10,19 +10,19 @@
   "checklist_dec28": [
     {
       "tag": "긴급 마감 주의",
-      "text": "후쿠오카 T103·201호 신축이 12/27 기준 마감됨! 대체 1순위 T102(39.0만)·JKhouse6(38.3만) 또는 아고다 Arty Inn(37.2만, 잔여 1객실) 즉시 선점 필요! + 트립닷컴 트리니티 06:55/12:45 위탁 20kg 포함 529,600원 신저가(-3.4만) 포착!"
+      "text": "후쿠오카 T103·201호 마감! 대체 숙소 jkhouse10(32.0만 무료취소) / JKhouse6(38.3만 무료취소) / T102(39.1만) 즉시 선점 + 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 1인 531,700원(12:45 귀국과 동일가) 확보!"
     },
     {
       "tag": "1순위 항공",
-      "text": "후쿠오카 1주차 오전 항공권 확보 (1/21 19:00 교류회 참석 필수 → 06:30~10:30 출발, 위탁 15kg+ 포함 기준 54.8만 이하)"
+      "text": "후쿠오카 1주차 오전 항공권 확보: 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 1인 531,700원 최우선 (1/21 19:00 교류회 참석 필수)"
     },
     {
       "tag": "2순위 숙소",
-      "text": "후쿠오카 1주차 숙소 3박 예약 (텐진·다이묘·이마이즈미 분리침대 선호, 40.8만 이하, 숙박세·짐보관 확인)"
+      "text": "후쿠오카 1주차 대체 숙소 3박 예약: jkhouse10(32.0만 무료취소) / JKhouse6(38.3만 무료취소) / T102(39.1만) 중 택1 (숙박세·짐보관 확인)"
     },
     {
       "tag": "2주차 안전망",
-      "text": "2주차 귀국 항공편(2/1 월 귀국 시 5.4~8.8만원 절감) 및 1/24~2/1 무료취소 1인 숙소 예약 (편도 입국거부 방지)"
+      "text": "2주차 귀국 항공편(2/1 월 귀국 시 5.4~8.8만원 절감) 및 1/24~2/1 무료취소 1인 단독 숙소 예약 (후쿠오카 40.6만 / 도쿄 신주쿠 37.5만 / 오사카 난바 34.4만)"
     },
     {
       "tag": "3순위 강릉 KTX",
@@ -30,11 +30,11 @@
     },
     {
       "tag": "3순위 강릉 숙소",
-      "text": "강릉 3인 숙소 1박 예약 (라카이 샌드파인 12만 / 세인트존스 12.1만 / 마인드빌라2 11.8만 중 택1)"
+      "text": "강릉 3인 숙소 1박 예약: 경포 에메랄드(실부담 5.8만) / 브라운도트 조식무료(8.3만+) / 라카이 샌드파인(11.2만 잔여 2실) 중 택1"
     },
     {
       "tag": "강릉 파티",
-      "text": "강릉 1/11(월) 솔게스트하우스 02~07년생 50% 할인 링크(naver.me/5t79bqD3) 또는 씨에스타 불멍파티(3인 예약 시 월요일 오픈, 1.5만) 사전 문의"
+      "text": "강릉 1/11(월) 솔게스트하우스 50% 할인은 [여성전용] 분리 주의 → 남성 3인 적용 여부 네이버 톡톡(https://naver.me/Fuzp9QNY) 사전 확인 또는 씨에스타 불멍파티(1.5만) 문의"
     },
     {
       "tag": "사전 DM",
@@ -83,8 +83,8 @@
         ],
         "schedule": "2027-01-11(월) 저녁 1차·2차 파티 (사전 예약)",
         "location": "강릉 경포해변 권역",
-        "cost_and_rule": "1+2차 50,000원 / 1차 35,000원 — 02~07년생 50% 할인 이벤트 진행 중! (https://naver.me/5t79bqD3)",
-        "summary": "365일 연중무휴 운영. 1/11(월) 비숙박 구매 가능 + 02~07년생 50% 할인 링크 확인됨(전원 할인 대상!). 평일 2차는 펍파티로 운영될 수 있음.",
+        "cost_and_rule": "1+2차 50,000원 / 1차 35,000원 — 주의: 공식 홈페이지 기준 50% 할인은 [여성전용] 상품으로 분리되어 있어, 남성 3인 적용 여부는 입금 전 네이버 톡톡(https://naver.me/Fuzp9QNY) 사전 확인 필수!",
+        "summary": "365일 연중무휴 운영. 1/11(월) 비숙박 구매 가능하나, 공식 홈페이지 기준 50% 할인은 [여성전용] 상품으로 분리되어 있으므로 남성 3인 적용 여부는 입금 전 네이버 톡톡(https://naver.me/Fuzp9QNY) 사전 확인 필수! 평일 2차는 펍파티로 운영될 수 있음.",
         "source": "솔게스트하우스 공식몰",
         "url": "https://www.solguest.com/item_list.php?category_id=372"
       },
@@ -310,6 +310,63 @@
         "url": "https://www.instagram.com/fukujo_iec/"
       },
       {
+        "name": "Planning agent 하카타 20~30대 초보자 보드게임회",
+        "handle": "Event-Box / つなげーと",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/23 토 낮",
+          "초보자 환영",
+          "보드게임"
+        ],
+        "schedule": "2027-01-23(토) 13:00~16:00",
+        "location": "후쿠오카 하카타역 도보 5분",
+        "cost_and_rule": "1,500엔~ (이메일 가입, 일본 번호 불필요, 만 19세 동행 사전 문의 권장)",
+        "summary": "일본어 부담이 적은 보드게임 기반 20~30대 오프라인 교류회. URI 오전(10:00) 이후 오후 동선으로 연계 가능.",
+        "source": "Event-Box / つなげーと",
+        "url": "https://event-box.jp/event/7104/"
+      },
+      {
+        "name": "Fukuoka Language Exchange & Games (Cafe Meeple)",
+        "handle": "Meetup 텐진",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/22 금 저녁",
+          "1,000엔",
+          "다국적 혼합"
+        ],
+        "schedule": "2027-01-22(금) 19:00~23:00",
+        "location": "후쿠오카 텐진 Cafe Meeple",
+        "cost_and_rule": "1,000엔(게임+1음료, 일본 번호 불필요, 만 19세 동행 가능, 다국적 혼합)",
+        "summary": "텐진 중심 보드게임 카페 교류회. 다국적 혼합이므로 참고 후 선택 참여 권장.",
+        "source": "Meetup",
+        "url": "https://www.meetup.com/fukuoka-language-exchange-and-games/events/zqffxtykccbdc/"
+      },
+      {
+        "name": "esports Challenger's Park (チャレパ) 주말 체험회",
+        "handle": "텐진 e스포츠 파크",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "주말 낮",
+          "VALORANT 성지",
+          "당일 입장"
+        ],
+        "schedule": "토·일 12:00~18:00 (주말 체험회)",
+        "location": "후쿠오카 텐진 Luz 8F",
+        "cost_and_rule": "무료/시설요금 (당일 입장, 만 19세 동행 가능, 과거 VALORANT 교류회 개최지)",
+        "summary": "발로란트 취미와 딱 맞는 텐진 e스포츠 복합 공간. 주말 낮 체험회 및 이벤트 일정 확인 후 방문 추천.",
+        "source": "esports Challenger's Park 공식",
+        "url": "https://challepa.jp/events/"
+      },
+      {
         "name": "[주의/제외] 일본 SMS·정사원 제한·서양인 영어모임",
         "handle": "마치콘재팬·KOIKOI·IBJ·샹클레르·@cheersfukuoka",
         "region": "fukuoka_w1",
@@ -359,14 +416,14 @@
         "tags": [
           "금요일 저녁",
           "500엔",
-          "웹 사전신청"
+          "Peatix 직접 신청"
         ],
         "schedule": "2027-01-29(금) 19:00",
         "location": "도쿄 시부야",
-        "cost_and_rule": "참가비 500엔, Peatix 또는 Meetup으로 일본 번호 없이 사전 신청",
+        "cost_and_rule": "참가비 500엔, Peatix에서 일본 번호 없이 바로 사전 신청",
         "summary": "금요일 저녁 합리적인 비용으로 참가할 수 있는 도쿄 한일교류회. Edgeplace 낮 일정과 연계 최적.",
-        "source": "Meetup / Peatix",
-        "url": "https://www.meetup.com/"
+        "source": "Peatix 공식",
+        "url": "https://peatix.com/event/5298199"
       },
       {
         "name": "가나다 한일교류회 (신오쿠보)",
@@ -388,22 +445,99 @@
         "url": "https://www.meetup.com/"
       },
       {
-        "name": "신오쿠보 한일교류회 (토요일)",
-        "handle": "Meetup",
+        "name": "新大久保日韓交流会 (신오쿠보 토요일 100엔 비음주)",
+        "handle": "Meetup 신오쿠보",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
         "tags": [
+          "100엔 비음주",
           "토요일 저녁",
           "신오쿠보"
         ],
         "schedule": "2027-01-30(토) 18:30",
         "location": "도쿄 신오쿠보",
-        "cost_and_rule": "Meetup 웹 사전 신청 (일본 번호 불필요)",
-        "summary": "토요일 낮 Edgeplace 참가 후 저녁 동선으로 자연스럽게 이어갈 수 있는 신오쿠보 교류회.",
-        "source": "Meetup",
-        "url": "https://www.meetup.com/"
+        "cost_and_rule": "100엔 비음주 모임, Meetup 웹 직접 신청 (일본 번호 불필요)",
+        "summary": "토요일 낮 Edgeplace 참가 후 저녁 동선으로 이어가기 좋은 100엔 비음주 신오쿠보 한일교류회.",
+        "source": "Meetup 공식",
+        "url": "https://www.meetup.com/%e6%96%b0%e5%a4%a7%e4%b9%85%e4%bf%9d%e6%97%a5%e9%9f%93%e4%ba%a4%e6%b5%81%e4%bc%9a/events/317964208/"
+      },
+      {
+        "name": "【20대 한정】Smile 이벤트 서클 보드게임회",
+        "handle": "つなげーと 신주쿠",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "20대 한정",
+          "1/30 토 낮",
+          "1,000엔~"
+        ],
+        "schedule": "2027-01-30(토) 14:00~17:00",
+        "location": "도쿄 신주쿠 렌탈스페이스",
+        "cost_and_rule": "1,000엔~ (웹 신청 가능, 일본 번호 불필요, 최초 1~2회 본인확인 면제)",
+        "summary": "또래 20대만 모이는 신주쿠 낮 보드게임 교류회. 일본 번호 없이 웹 신청 가능.",
+        "source": "つなげーと",
+        "url": "https://tunagate.com/circle/95278/events/656829"
+      },
+      {
+        "name": "Planning agent 이케부쿠로 초보자 보드게임회",
+        "handle": "Event-Box 이케부쿠로",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1인 참가 8~9할",
+          "1/30 토 낮",
+          "초보자 환영"
+        ],
+        "schedule": "2027-01-30(토) 13:00~16:00",
+        "location": "도쿄 이케부쿠로",
+        "cost_and_rule": "1,500~2,000엔 (1인 참가 8~9할, 일본 번호 불필요)",
+        "summary": "혼자 참가하는 비율이 80~90%로 높아 어색함 없이 어울리기 좋은 이케부쿠로 낮 보드게임회.",
+        "source": "Event-Box",
+        "url": "https://event-box.jp/event/6744/"
+      },
+      {
+        "name": "日韓交流サークル Three times (20대 이하 우선)",
+        "handle": "@threetimes_japan_korea / LINE @425devxz",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "30세 이하 한정",
+          "한일 남녀 5:5",
+          "낮 카페"
+        ],
+        "schedule": "월 1회 신오쿠보·도내 낮 카페 (1월 말 일정 인스타·LINE 확인)",
+        "location": "도쿄 신오쿠보·도내 카페",
+        "cost_and_rule": "남성 1,500엔 전후 (30세 이하 한정, 한일 남녀 5:5, 일본 번호 불필요)",
+        "summary": "20대 이하 우선·한일 남녀비 5:5로 균형 잡힌 도쿄 낮 카페 순수 한일교류 서클.",
+        "source": "Instagram / LINE",
+        "url": "https://www.instagram.com/threetimes_japan_korea/"
+      },
+      {
+        "name": "日韓交流会オノコレ (ONOCORE)",
+        "handle": "@onokore",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "18~39세 비음주",
+          "소프트드링크 무제한",
+          "1,500엔"
+        ],
+        "schedule": "월 1~2회 (1월 말 일정 인스타 확인)",
+        "location": "도쿄 코엔지 라이트사이드 카페",
+        "cost_and_rule": "1,500엔 (소프트드링크 무제한, 18~39세 비음주 카페)",
+        "summary": "술 없이 밝은 카페에서 소프트드링크 무제한으로 대화하는 차분한 도쿄 한일교류회.",
+        "source": "Instagram",
+        "url": "https://www.instagram.com/onokore/"
       },
       {
         "name": "와세다 대학 한일교류 서클 니코리",
@@ -573,6 +707,63 @@
         "summary": "오사카 후세 cafe ONgi. 연령제한 없고 1인 참가 약 90%(최대 20명). 전날까지 @o.ngi_event DM 예약(2일 전까지 무료취소).",
         "source": "Instagram",
         "url": "https://www.instagram.com/cafe_o.ngi/"
+      },
+      {
+        "name": "Edge place 오사카 우메다 평일 카페·런치회",
+        "handle": "LINE lin.ee/Ykjrvmd",
+        "region": "kansai_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "1/26~27 평일 6회",
+          "각 1,000엔",
+          "평일 공백 보완"
+        ],
+        "schedule": "1/26(화) 3회 · 1/27(수) 3회",
+        "location": "오사카 우메다 그랑프론트·차야마치 등",
+        "cost_and_rule": "각 1,000엔 (LINE lin.ee/Ykjrvmd 예약, 일본 번호 불필요)",
+        "summary": "교토 1/25(월) 이후 오사카 평일(1/26~27) 공백을 완벽하게 채워주는 낮 카페·런치 교류회.",
+        "source": "Edgeplace 공식",
+        "url": "https://edge-place.com/area/osaka/"
+      },
+      {
+        "name": "3rd PLACE OSAKA 나카노시마 아침 카페회",
+        "handle": "つなげーと 오사카",
+        "region": "kansai_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/30 토 아침",
+          "2~4명 소규모",
+          "1,000엔"
+        ],
+        "schedule": "2027-01-30(토) 10:00~11:00",
+        "location": "오사카 나카노시마 공원 주변 카페",
+        "cost_and_rule": "1,000엔 (2~4명 소규모, 20대 OK, 일본 번호 불필요)",
+        "summary": "토요일 아침 조용하고 부담 없는 2~4명 소규모 카페 교류. 오후 URI/피오레 일정과 자연스럽게 연계.",
+        "source": "つなげーと",
+        "url": "https://tunagate.com/circle/228560/events/657361"
+      },
+      {
+        "name": "OneCafe / ChoHa / hanakouryukai (오사카·교토 낮 카페 교류)",
+        "handle": "공식웹 / Meetup",
+        "region": "kansai_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "20~33세",
+          "500~1,100엔",
+          "낮 카페 정기"
+        ],
+        "schedule": "주간·주말 낮 정기 개최",
+        "location": "오사카 우메다·난바·교토",
+        "cost_and_rule": "500~1,100엔 (20~33세, 일본 번호 불필요)",
+        "summary": "우메다·난바·교토 중심의 20~33세 비음주 낮 카페 교류회 3종 묶음. 평일·주말 빈 슬롯 보강용.",
+        "source": "OneCafe 공식 / Meetup",
+        "url": "https://onecafe-osaka.jp/"
       }
     ],
     "fukuoka_w2": [
@@ -668,6 +859,44 @@
         "summary": "사가대 학생 계정 등 학내 중심 채널만 존재해 현장 즉흥 매칭 불가. 1주차 애프터가 확정됐을 때만 잔류.",
         "source": "사전 리서치 검증",
         "url": "https://www.instagram.com/sagauniv_life/"
+      },
+      {
+        "name": "후쿠오카 보드게임 교류회 제33회 (초보자 환영)",
+        "handle": "つなげーと 아카사카",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/30 토 낮",
+          "평균 25명",
+          "1,000엔"
+        ],
+        "schedule": "2027-01-30(토) 13:00~17:00",
+        "location": "후쿠오카 아카사카역 (텐진 인접)",
+        "cost_and_rule": "1,000엔 (20~30대 중심, 평균 25명, 남녀 6:4~7:3, 일본 번호 불필요)",
+        "summary": "URI 9회(1/30 10:00) 직후 텐진 옆 아카사카역에서 바로 이어갈 수 있는 초보자 환영 보드게임 교류회.",
+        "source": "つなげーと",
+        "url": "https://tunagate.com/circle/93097/events/653959"
+      },
+      {
+        "name": "Fukuoka Language Exchange & Games (Cafe Meeple)",
+        "handle": "Meetup 텐진",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/29 금 저녁",
+          "1,000엔",
+          "보드게임"
+        ],
+        "schedule": "2027-01-29(금) 19:00~23:00",
+        "location": "후쿠오카 텐진 Cafe Meeple",
+        "cost_and_rule": "1,000엔 (일본 번호 불필요)",
+        "summary": "2주차 후쿠오카 잔류 시 금요일 저녁 텐진에서 가볍게 참여 가능한 보드게임·언어교류 모임.",
+        "source": "Meetup",
+        "url": "https://www.meetup.com/fukuoka-language-exchange-and-games/events/zqffxtykccbmc/"
       }
     ]
   },

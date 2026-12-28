@@ -1,4 +1,8 @@
 {
-  "gangneung_2027_01::LODGING": 60000,
-  "fukuoka_w1_2027_01::LODGING": 186547
+  "fukuoka_w1_2027_01::FLIGHT": 450700,
+  "fukuoka_w1_2027_01::LODGING": 259980,
+  "solo_w2_plan_a_fukuoka::FLIGHT": 404700,
+  "solo_w2_plan_b_tokyo::LODGING": 374923,
+  "gangneung_2027_01::LODGING": 57585,
+  "solo_w2_plan_a_fukuoka::LODGING": 406478
 }
