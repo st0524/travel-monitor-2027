@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 07:25 KST (한일교류회 중심 개편 · 총 147개 · 여초/여대 서클 46개)",
+  "updated_at": "2026-12-29 08:25 KST (전면 리뉴얼 v2 · 총 161개 · 100% 내용물 실측)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
     "top_w2_pick": "조건부 스위칭: 애프터 성사 시 후쿠오카 잔류 / 0명 시 도쿄 이동 (2/1 월 귀국)",
     "top_w2_reason": "앱 없이 오프라인 교류회 모수는 도쿄 압도적 1위, 사가·나라는 20세 공개 교류회 전무",
-    "detailed_verdict": "한국어가 통하는 한일교류회 · 친교회 · moimu.app을 메인으로 전면 배치하고, 순수 일본어 환경(EMBLE · KOIKOI 애니콘 · @bgcfriends)은 일본어 선택 카드로 분리했습니다. ① 후쿠오카 1주차: 1/21 네시건(=헨나 동일 공간) 확정, 1/22 히타 투어 → 18:30 하카타 → 야오지노유(1,250엔) + 돈키호테 나카스점(24시간), 1/23 URI 대기 · 일한모/김치스시 · MOIMU 규슈 + 여초/여대 서클 24개. ② 도쿄 2주차: 언어고래 · アイリス · ThreeTimes 1부(1/30 15:20 확정) · omnivore · Edgeplace 1/30 2픽 · shibataku + MOIMU 관동 38건 · 주일한국문화원 매듭(1/29~30) · YEPKOGUMA 11회(1/29) · 쓰쿠바 한일 포럼(1/31) · 모이조 도쿄 · 김치스시."
+    "detailed_verdict": "모든 항목의 실제 페이지 내용물(개최일·대상·한국인 자격·모집상태)을 100% 실측 검증해 오분류 4종을 제거했습니다. ① 후쿠오카는 네시건(=헨나 동일 공간 1/21 19:00 확정) · URI(1/23 대기·1/30 9회) · bar TOMINAGA + 신규 한일 채널 14개(모이zyo·수다쟁이·ii fukuoka 화요 러닝·부카츠·우리 한국어학교·규슈대 KUFSA/Q Mate/ISA/IYEO/KSA·코리안바 4선)로 전면 보강했습니다. ② 도쿄는 1/29(금) 주일한국문화원 매듭(16:00)→언어고래(19:00 확정, 백업 YEPKOGUMA), 1/30(토) 문화원/Edgeplace(11:00)→ThreeTimes 1부(15:20) 또는 Edgeplace 공부회(15:00 선착 2명 무료)→@kankokugo1 100엔 교류회(18:30) 황금 동선을 완성했습니다."
   },
   "checklist_dec28": [
     {
@@ -22,26 +22,26 @@
     },
     {
       "tag": "후쿠오카 동선",
-      "text": "1/21 텐진 굿즈샵(애니메이트·만다라케) + 돈키호테 텐진 본점(24시간) → 19:00 네시건(=헨나) / 1/22 히타 투어 → 18:30 하카타 → 야오지노유(1,250엔) → 돈키호테 나카스점(24시간)·가라오케"
+      "text": "1/21 텐진 굿즈샵+돈키 텐진(24h) → 19:00 네시건(=헨나) / 1/22 히타 투어 → 18:30 하카타 → 야오지노유(1,250엔) → 돈키 나카스(24h)·가라오케"
     },
     {
-      "tag": "후쿠오카 한일교류",
-      "text": "네시건(=헨나) 1/21 확정 · URI 1/23 대기 · bar TOMINAGA 문의 · 일한모/김치스시 · MOIMU 규슈 캘린더 · [일본어 선택] @bgcfriends"
+      "tag": "후쿠오카 한일 14+",
+      "text": "네시건(=헨나) · URI · TOMINAGA + 모이zyo · 수다쟁이 · ii fukuoka(화) · 부카츠 · 우리 한국어학교 · 규슈대 KUFSA/Q Mate/ISA/IYEO/KSA · 코리안바 4선"
     },
     {
-      "tag": "도쿄 한일교류",
-      "text": "언어고래 · アイリス · ThreeTimes 1/30 15:20 확정 · omnivore · Edgeplace 1/30 2픽 · shibataku + 주일한국문화원 매듭(1/18 마감) · YEPKOGUMA(1/29) · 쓰쿠바 포럼(1/31) · 모이조 도쿄 · MOIMU 관동"
+      "tag": "도쿄 황금 동선",
+      "text": "1/29 문화원 매듭(16:00, 1/18 마감) → 언어고래(19:00, 1/22 오픈 알람 / 백업 YEPKOGUMA) · 1/30 Edgeplace(11:00·15:00) → ThreeTimes(15:20) → @kankokugo1 100엔(18:30)"
     },
     {
-      "tag": "대학 서클 DM",
-      "text": "여초/여대 중심 대학 서클 46개(후쿠오카 24 · 도쿄 22) + 기존 8장 28개 = 총 74개 실존 서클 DM 발송 (1월 말 시험기간 배려 템플릿 활용)"
+      "tag": "DM·메일 골든타임",
+      "text": "사토 교수님 메일은 게이오 시무일 1/6~7 09:30~10:30 권장 · 인스타 DM 74개(8장 28 + 11장 여초 46)는 20:00~22:30 분산 발송(Action Block 방지)"
     }
   ],
   "w2_comparison": [
     {
       "region": "도쿄 (신주쿠·시부야·이케부쿠로)",
-      "weekday_events": "최상: 언어고래 · アイリス · omnivore · 1/29 주일한국문화원 매듭 · 1/29 YEPKOGUMA(Meetup) · MOIMU 관동 38건",
-      "weekend_events": "최상: 1/30 Edgeplace 11:00·15:00 2픽 · 1/30 ThreeTimes 15:20 확정 · 1/31 쓰쿠바 한일 대학생 포럼 · shibataku MBTI",
+      "weekday_events": "최상: 1/29 주일한국문화원 매듭(16:00) · 1/29 언어고래(19:00 확정) · YEPKOGUMA(19:00) · omnivore · 아이리스 · Moibe",
+      "weekend_events": "최상: 1/30 Edgeplace(11:00·15:00 선착2명 무료) · ThreeTimes 1부(15:20) · @kankokugo1 100엔(18:30)",
       "no_app_difficulty": "가장 쉬움 (카톡·LINE·Meetup·Peatix 한국 사전예약)",
       "est_cost_krw": "오픈조 47.3만 + 국내선 5.8만 + 7박 42.9~60.8만 (총 96~114만)",
       "verdict": "1순위 추천 (1주차 애프터 0명 시 비상 안전망 최강)"
@@ -56,8 +56,8 @@
     },
     {
       "region": "후쿠오카 잔류 + 사가 당일 원정",
-      "weekday_events": "핵심: 네시건(=헨나 동일 공간) · bar TOMINAGA · 일한모/김치스시 · 텐진 전석 금연 타치노미",
-      "weekend_events": "보통: 1/30 URI 후쿠오카 9회 · MOIMU 규슈 캘린더 · [일본어 선택] @bgcfriends",
+      "weekday_events": "보강: 월 토키토키/온에어 · 화 ii fukuoka 러닝 · 수 수다쟁이/대학단체 · 목 네시건(=헨나)/TOMINAGA · 금 부카츠",
+      "weekend_events": "우수: 토 10:00 URI 9회 · 우리 한국어학교 토요 요리 · MAPPA EXPO · [일본어 선택] @bgcfriends",
       "no_app_difficulty": "쉬움 (1주차 연결 인맥·애프터 활용 시 최상)",
       "est_cost_krw": "왕복 43.7만 + 7박 45.1~50.3만 (총 89~94만, 최저 비용)",
       "verdict": "조건부 1순위 (1주차 애프터 1명 이상 확정 시 잔류, 0명이면 도쿄 점프)"
@@ -1143,25 +1143,6 @@
         "url": "https://moimu.app/ko/calendar?ym=2027-01&c=jp&a=kyushu"
       },
       {
-        "name": "일한모 후쿠오카 교류 게시판 & 김치스시 커뮤니티",
-        "handle": "korean.co.jp / kimchi-sushi",
-        "region": "fukuoka_w1",
-        "friend_19_ok": true,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "한국어 100%",
-          "AI 번역 지원",
-          "06+07 동행 가능"
-        ],
-        "schedule": "1/21~1/24 현지 언어교환·식사·카페 동행 상시 탐색",
-        "location": "후쿠오카 텐진·하카타",
-        "cost_and_rule": "한국어 100%, VPN 불필요, 비음주 동행 시 07(만 19세) 가능",
-        "summary": "일본어 부담 없이 한국어로 후쿠오카 현지 한일 언어교환 파트너·소모임·카페 동행을 찾는 실전 채널.",
-        "source": "일한모 / 김치스시 실측",
-        "url": "https://korean.co.jp/"
-      },
-      {
         "name": "[쇼핑·굿즈 동선] 돈키호테 텐진 본점·나카스점(24시간) + 시내 애니 굿즈샵",
         "handle": "1/21·1/22·1/24 시간 쪼개기",
         "region": "fukuoka_w1",
@@ -1179,6 +1160,215 @@
         "summary": "1/21 낮 텐진 굿즈샵 1.5시간+돈키 텐진 본점, 1/22 야오지노유 온천 후 점프샵·돈키 나카스점(24시간), 1/24 귀국 전 마지막 쇼핑 동선.",
         "source": "돈키호테 공식 실측",
         "url": "https://www.donki.com/"
+      },
+      {
+        "name": "모이zyo 후쿠오카 (@mo2zyo_fukuoka · 텐진 카페 교류)",
+        "handle": "@mo2zyo_fukuoka / LINE oshareppjp",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "06+07 1차 가능",
+          "1차 1,000엔",
+          "1월 초 발표 대기"
+        ],
+        "schedule": "1월 초 일정 발표 확인 대기 (텐진 cafe de CRIE 1차)",
+        "location": "후쿠오카 텐진 cafe de CRIE",
+        "cost_and_rule": "1차 1,000엔 · 18~40세(06+07 1차 가능) · 카톡/LINE oshareppjp 문의",
+        "summary": "텐진 카페에서 부담 없이 1차 1,000엔으로 참여하는 한국어 가능 한일교류회.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/mo2zyo_fukuoka/"
+      },
+      {
+        "name": "수다쟁이 카페 후쿠오카 (@sudajyenicape · 야쿠인 소규모)",
+        "handle": "@sudajyenicape / LINE lin.ee/9f0AIwN",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "야쿠인 소규모",
+          "외부인 환영",
+          "공식 LINE"
+        ],
+        "schedule": "월 1~2회 소규모 착석 교류·식사회 (공식 LINE 일정 확인)",
+        "location": "후쿠오카 야쿠인",
+        "cost_and_rule": "외부인 환영, 20~60대 참여이므로 20대 비중 사전 LINE 문의 권장",
+        "summary": "야쿠인에서 차분하게 착석해 대화하는 소규모 한일 교류·식사회.",
+        "source": "공식 LINE / Instagram 실측",
+        "url": "https://lin.ee/9f0AIwN"
+      },
+      {
+        "name": "ii fukuoka 한일교류 러닝 (@ii_fukuoka_official)",
+        "handle": "@ii_fukuoka_official / Linktree",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "매주 화 정기(1/26)",
+          "06+07 전원 가능",
+          "러닝+카페"
+        ],
+        "schedule": "매주 화요일 정기(1/26 화) + 주말 스페셜",
+        "location": "후쿠오카 오호리공원·이마이즈미·야쿠인",
+        "cost_and_rule": "0~1,500엔, 20명 내외 러닝+카페, 06+07 전원 가능",
+        "summary": "건강하고 건전하게 오호리공원 등을 함께 달리고 카페에서 어울리는 후쿠오카 대표 한일 러닝 커뮤니티.",
+        "source": "Linktree / Instagram 실측",
+        "url": "https://linktr.ee/iifukuoka"
+      },
+      {
+        "name": "후쿠오카 한일 동아리 부카츠 (@one_for_aii)",
+        "handle": "@one_for_aii (주최 @lucky_fukuoka)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "한국인 01년생 운영",
+          "일본어 몰라도 OK",
+          "소규모 게임·친목"
+        ],
+        "schedule": "1월 일정 및 07 가능 여부 인스타 DM 확인",
+        "location": "후쿠오카 시내",
+        "cost_and_rule": "한국인 01년생 운영 소규모 한일 게임·친목 동아리, 일본어 몰라도 OK",
+        "summary": "또래 한국인이 직접 운영하는 소규모 한일 게임·친목 동아리.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/one_for_aii/"
+      },
+      {
+        "name": "후쿠오카 한국어학교 우리 (토요 한국요리교실)",
+        "handle": "fukuokauri.com (URI와 별개)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "매주 토 요리교실",
+          "07 가능",
+          "웹 사전 문의"
+        ],
+        "schedule": "매주 토요일 배 교장님 한국요리교실 (1/23·1/30 단기 게스트 사전 문의)",
+        "location": "후쿠오카 텐진·이마이즈미·야쿠인",
+        "cost_and_rule": "비음주 요리·문화 체험(07 가능, 단기 게스트 참여 가능 여부 웹 사전 문의 필수)",
+        "summary": "Beyond cultures URI와는 별개 기관으로, 매주 토요일 한국요리교실을 운영하는 현지 한국어학교.",
+        "source": "공식 웹 실측",
+        "url": "https://fukuokauri.com/"
+      },
+      {
+        "name": "[대학·청년 단체] 규슈대 유학생회 KUFSA (@kufsa_info)",
+        "handle": "@kufsa_info (2,436 팔로워)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "규슈대 공인",
+          "06+07 친화",
+          "2,436 팔로워"
+        ],
+        "schedule": "1월 하순 공개 교류·스포츠 행사 여부 DM 문의",
+        "location": "규슈대 이토 캠퍼스·후쿠오카",
+        "cost_and_rule": "비음주 캠퍼스 행사 07 가능(외부인 동반 가능 여부 사전 DM 확인)",
+        "summary": "규슈대 전 유학생 및 일본인 학생 교류 대표 공인 학생 조직(182 게시물 활성).",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kufsa_info/"
+      },
+      {
+        "name": "[대학·청년 단체] 규슈대 국제교류 학생스태프 Q Mate",
+        "handle": "@kyushu.unv.intl.student.staff (971 팔로워)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "규슈대 Q Mate",
+          "06+07 친화",
+          "유학 관심 일본인"
+        ],
+        "schedule": "1월 하순 낮 카페·캠퍼스 교류 DM 문의",
+        "location": "규슈대 이토 캠퍼스 센터 6호관",
+        "cost_and_rule": "한국 유학 관심 규슈대 일본인 학생 접점, 07 동반 낮 카페 교류 DM 문의",
+        "summary": "해외유학에 관심 있는 규슈대 일본인 학생들과 연결되는 학생교류살롱 운영 스태프(102 게시물 활성).",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kyushu.unv.intl.student.staff/"
+      },
+      {
+        "name": "[대학·청년 단체] 일본국제학생협회 ISA 규슈지부 (@kyushuisa)",
+        "handle": "@kyushuisa (507 팔로워)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "규슈 대학생 교류",
+          "06+07 가능",
+          "비음주 문화교류"
+        ],
+        "schedule": "1월 하순 규슈권 학생 교류회 여부 DM 문의",
+        "location": "후쿠오카 · 규슈권",
+        "cost_and_rule": "건전 비음주 문화교류(07 가능), 인스타 DM 문의",
+        "summary": "규슈권 대학생이 직접 운영하는 국제교류 단체(135 게시물 활성).",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kyushuisa/"
+      },
+      {
+        "name": "[대학·청년 단체] 내각부 후쿠오카 청년국제교류기구 福岡IYEO",
+        "handle": "@fukuoka_iyeo (234 팔로워)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "내각부 공익 청년",
+          "06+07 가능",
+          "20대 네트워크"
+        ],
+        "schedule": "1월 하순 공개 교류회 여부 인스타 DM 문의",
+        "location": "후쿠오카 시내",
+        "cost_and_rule": "공익 기반 건전 20대 청년 국제교류(07 가능)",
+        "summary": "내각부 청년국제교류사업 OB·OG 및 후쿠오카 20대 대학생·청년 공익 교류 네트워크.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/fukuoka_iyeo/"
+      },
+      {
+        "name": "[대학·청년 단체] 규슈대 한국인 유학생회 KSA (국립대 연합 KSANU)",
+        "handle": "ksanu-jp.com",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국어 100%",
+          "11개 국립대 연합",
+          "06+07 가능"
+        ],
+        "schedule": "현지 캠퍼스 탐방·한일 학생 소개 정중히 문의",
+        "location": "규슈대 · 후쿠오카",
+        "cost_and_rule": "한국어 100% 소통 가능, 07 가능",
+        "summary": "일본 11개 국립대 한인 유학생회 연합 공식 소속 규슈대 한인 유학생회.",
+        "source": "KSANU 공식 실측",
+        "url": "https://www.ksanu-jp.com/"
+      },
+      {
+        "name": "[조건부 참고] 아이사츄 (@aisachu.krjp · 연령 심사제)",
+        "handle": "@aisachu.krjp / aisachu.com",
+        "region": "fukuoka_w1",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "조건부 참고",
+          "매월 1일 오픈",
+          "06 심사제"
+        ],
+        "schedule": "매월 1일 신규 모집 오픈 (베이직 06년생 심사제)",
+        "location": "후쿠오카 · 도쿄",
+        "cost_and_rule": "06년생 본인 단독 심사제 신청(골드 35세+ 제외)",
+        "summary": "한일 매칭 플랫폼 아이사츄. 매월 1일 오픈 시 베이직 코스 심사 조건 확인 후 참고.",
+        "source": "아이사츄 공식",
+        "url": "https://www.aisachu.com/"
       }
     ],
     "tokyo_w2": [
@@ -1190,20 +1380,20 @@
         "no_jp_phone_ok": true,
         "login_needed": false,
         "tags": [
-          "1/30 토 2개 회차 픽",
-          "비음주 각 1,000엔",
-          "카톡·LINE 예약"
+          "1/30 토 2픽 확정",
+          "관광 한국인 환영",
+          "선착 2명 무료"
         ],
-        "schedule": "픽1: 1/30(토) 11:00~12:45 ☆日韓交流会 新大久保☆ / 픽2: 1/30(토) 15:00~16:30 ☆日韓交流勉強会☆",
+        "schedule": "픽1: 1/30(토) 11:00~12:45 교류회(\"관광 한국인 대환영\") / 픽2: 1/30(토) 15:00~16:30 공부회(\"한국인 선착순 2명 무료\")",
         "location": "오쿠보 1-17-10 (11:00) / 히야쿠닌초 1-11-22 B1F (15:00)",
-        "cost_and_rule": "각 1,000엔 비음주, 카톡(edgeplace) 또는 공식 LINE(https://lin.ee/MUz4ZzI) 신청 (20대 비중 1줄 확인 권장)",
+        "cost_and_rule": "11:00 1,000엔+음료 / 15:00 한국인 선착순 2명 무료(이후 1,000엔) · 카톡 edgeplace 또는 LINE lin.ee/MUz4ZzI 직접 신청",
         "summary": "1/25~2/1 총 10개 회차 중 직장인·40UP·술자리 8개 제외하고 20대 한일·비음주 2개 회차만 콕 집어 선정!",
         "source": "Edgeplace 공식",
         "url": "https://edge-place.com/event/"
       },
       {
         "name": "日韓交流サークル Three times (20대 이하 우선)",
-        "handle": "@threetimes_japan_korea / LINE @425devxz",
+        "handle": "@threetimes_japan_korea / LINE @425devxz (lin.ee/8VSzkhwM)",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
@@ -1213,29 +1403,29 @@
           "1부 착석 위주 권장",
           "30세 이하"
         ],
-        "schedule": "2027-01-30(토) 15:20~17:10 신오쿠보 수다회 확정 실측 (30대 이하)",
+        "schedule": "2027-01-30(토) 15:20~17:10 신오쿠보 수다회 확정·모집중",
         "location": "도쿄 신오쿠보·도내 카페",
-        "cost_and_rule": "남성 1,500엔 / 여성 500엔, 공식 LINE 신청 (1부 착석 위주 참여 권장)",
+        "cost_and_rule": "30대 이하(20대 메인) · 남 1,500엔 / 여 500엔 · 공식 LINE(@425devxz) 신청 · 1부 착석 위주 권장",
         "summary": "20대 이하 우선 · 20명 규모 · 오쿠보 1부+2차 자유 진행. 혼자 방문 시 그룹 소외 위험이 있어 1부 착석 위주 참여 권장.",
         "source": "Instagram / LINE",
-        "url": "https://lin.ee/ltawvsp"
+        "url": "https://lin.ee/8VSzkhwM"
       },
       {
-        "name": "日韓交流会オノコレ (ONOCORE)",
+        "name": "언어고래 ONOCORE (@onokore · 1/29 금 19:00 확정!)",
         "handle": "@onokore",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": true,
         "tags": [
-          "18~39세 비음주",
-          "소프트드링크 무제한",
-          "1,500엔"
+          "1/29 금 19:00 확정",
+          "1/22경 오픈 알람",
+          "비음주 1,500엔"
         ],
-        "schedule": "월 1~2회 (1월 말 일정 인스타 확인)",
+        "schedule": "2027-01-29(금) 19:00~20:40 고엔지 라이트사이드 카페 확정 실측 (1/22경 Linktree 구글폼 오픈 알람 필수!)",
         "location": "도쿄 코엔지 라이트사이드 카페",
         "cost_and_rule": "1,500엔 (소프트드링크 무제한, 18~39세 비음주 카페)",
-        "summary": "술 없이 밝은 카페에서 소프트드링크 무제한으로 대화하는 차분한 도쿄 한일교류회.",
+        "summary": "18~39세 비음주 소프트드링크 무제한 4~6인 초소규모 카페 교류회. 1/29(금) 19:00 확정 실측, 1/22경 Linktree 구글폼 오픈 즉시 신청 필수!",
         "source": "Instagram",
         "url": "https://www.instagram.com/onokore/"
       },
@@ -1259,42 +1449,23 @@
         "url": "https://lin.ee/diPXnyS"
       },
       {
-        "name": "코코마데(ここまで) 도쿄 20대 한일교류회 (유튜브 소개)",
-        "handle": "YouTube / 인스타 @shxkz__0",
+        "name": "shibataku 도쿄 신오쿠보 맛집·한국요리 회식형 교류회 (@shibataku_shinookubo)",
+        "handle": "@shibataku_shinookubo / LINE @jey0230e (lin.ee/6rnOOg9)",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": false,
         "tags": [
-          "20대 중심",
-          "편안한 분위기",
-          "유튜브 소개"
+          "맛집·회식형 교류",
+          "1월 일정 확인",
+          "공식 LINE"
         ],
-        "schedule": "1월 말 일정 유튜브 및 인스타(@shxkz__0) 확인",
-        "location": "도쿄 시내",
-        "cost_and_rule": "20대 중심 편안한 분위기 호스팅, 인스타 DM 문의 가능",
-        "summary": "20대 또래 중심으로 편안하게 진행되는 도쿄 한일교류회. 유튜브 영상으로 분위기 사전 확인 가능.",
-        "source": "YouTube / Instagram",
-        "url": "https://www.youtube.com/watch?v=KNhgHKUFDWM"
-      },
-      {
-        "name": "shibataku 도쿄 20대 MBTI 한일교류회 (@shibataku_shinookubo)",
-        "handle": "@shibataku_shinookubo / LINE lin.ee/3QU3EdC",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "20대 MBTI 한일",
-          "팔로워 1,983 활성",
-          "공식 LINE·DM"
-        ],
-        "schedule": "1월 말 소규모 일정 공식 LINE 확인",
+        "schedule": "1월 일정 미공지 (공식 LINE @jey0230e 문의)",
         "location": "도쿄 신오쿠보·긴자",
         "cost_and_rule": "20대 소규모 모임, 공식 LINE 직접 문의",
-        "summary": "20대 중심 MBTI 대화 유도 아늑한 소규모 한일교류회. 공식 LINE 또는 인스타 DM으로 한국 직접 신청.",
+        "summary": "신오쿠보 맛집·한국요리 회식형 한일교류회. 1월 말 일정은 공식 LINE(@jey0230e)으로 직접 확인.",
         "source": "공식 LINE",
-        "url": "https://lin.ee/3QU3EdC"
+        "url": "https://lin.ee/6rnOOg9"
       },
       {
         "name": "[일본어 선택 카드] EMBLE TOKYO MBTI 소셜 교류회 (@emble.tokyo)",
@@ -2380,31 +2551,12 @@
           "비음주 착석",
           "한국어 가능"
         ],
-        "schedule": "2027-01-29(금) 19:00 확정",
-        "location": "도쿄 시내",
-        "cost_and_rule": "주제: 한국인의 일상생활 & 한일 문화의 차이, 비음주 착석 대화(Meetup 공식 경로 직접 신청)",
+        "schedule": "2027-01-29(금) 19:00~20:30 확정·모집중 (언어고래 마감 시 즉시 백업!)",
+        "location": "시부야구 진구마에 지역교류센터 (神宮前区民施設)",
+        "cost_and_rule": "500엔/1명 · 비음주 공공시설 · Meetup 직접 신청(한국인·초보 환영)",
         "summary": "한국어 소통이 가능한 1/29 금요일 저녁 비음주 착석 한일 문화 교류회.",
-        "source": "moimu.app / Meetup",
-        "url": "https://moimu.app/ko/calendar/x/x_web_f47438f84e"
-      },
-      {
-        "name": "한일 미라이 팩토리 포럼 2027 in 쓰쿠바 (1/31 일 · 대학생 전용)",
-        "handle": "쓰쿠바대 주관 공식 포럼",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "1/31 일 10:00",
-          "대학생·대학원생 전용",
-          "순수·지적 100%"
-        ],
-        "schedule": "2027-01-31(일) 10:00",
-        "location": "쓰쿠바대 (아키하바라에서 TX 45분)",
-        "cost_and_rule": "대학생·대학원생 전용 공식 한일 교류 포럼, 한국 직접 신청",
-        "summary": "100% 또래 한일 대학생·대학원생만 모이는 지적이고 순수한 공식 교류 포럼.",
-        "source": "미라이 팩토리 공식",
-        "url": "https://miraefactory.jp/2027tsukuba/"
+        "source": "Meetup 공식 실측",
+        "url": "https://www.meetup.com/%ec%98%88%eb%bf%90%ea%b3%a0%ea%b5%ac%eb%a7%88-%e9%9f%93%e5%9b%bd%e8%aa%9e%e3%81%a8%e9%9f%93%e5%9b%bd%e6%96%87%e5%8c%96%e3%82%92%e6%a5%bd%e3%81%97%e3%82%80%e4%bc%9a/events/317629425/"
       },
       {
         "name": "모이조 도쿄 한일교류회 (@mo2zyo)",
@@ -2414,11 +2566,11 @@
         "no_jp_phone_ok": true,
         "login_needed": true,
         "tags": [
+          "1월 초 발표 대기",
           "팔로워 2,681 활성",
-          "한국어 100%",
-          "인스타 DM·LINE"
+          "한국어 100%"
         ],
-        "schedule": "1/25~1/31 도쿄 회차 인스타 DM 또는 LINE oshareppjp 문의",
+        "schedule": "1월 초 일정 발표 확인 대기 (도쿄·후쿠오카 회차 확인 · LINE oshareppjp)",
         "location": "도쿄 시내",
         "cost_and_rule": "인스타 DM 또는 공식 LINE 직접 문의 (서울 홍대 카톡방 링크 절대 미사용)",
         "summary": "도쿄·오사카·서울에서 활발히 운영되는 한일교류회. 한국어 100% 소통 가능.",
@@ -2426,23 +2578,42 @@
         "url": "https://www.instagram.com/mo2zyo/"
       },
       {
-        "name": "김치스시(kimchi-sushi) 도쿄 모임 & 일한모 도쿄 게시판",
-        "handle": "kimchi-sushi.com / korean.co.jp",
+        "name": "신오쿠보 한일교류회 (@kankokugo1 · 1/30 토 18:30 100엔 확정)",
+        "handle": "@kankokugo1",
         "region": "tokyo_w2",
         "friend_19_ok": false,
         "no_jp_phone_ok": true,
         "login_needed": false,
         "tags": [
-          "AI 자동번역",
-          "한국 계정·결제 OK",
-          "1월 신규 탐색"
+          "1/30 토 18:30 확정",
+          "100엔 초저가",
+          "초보·1인 대환영"
         ],
-        "schedule": "1월 중순 신규 개설 도쿄 오프라인 모임·1:1 언어교환 상시 탐색",
-        "location": "도쿄 전역",
-        "cost_and_rule": "한국 계정·결제 및 AI 번역 지원, VPN 불필요",
-        "summary": "한국어로 도쿄 현지 1:1 언어교환 동행 및 1월 말 신규 한일 소모임을 탐색하는 보조 플랫폼.",
-        "source": "김치스시 공식 실측",
-        "url": "https://kimchi-sushi.com/meetup"
+        "schedule": "2027-01-30(토) 18:30 확정 (매주 토 정기 · 오쿠보 지역센터 3층)",
+        "location": "도쿄 오쿠보 지역센터 3층",
+        "cost_and_rule": "참가비 100엔 · 스터디+교류+임의 2차 · 한국인/초보/1인 대환영",
+        "summary": "매주 토요일 저녁 100엔으로 부담 없이 참여하는 신오쿠보 인기 한일교류회. 1/30(토) 황금 동선 마무리용.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kankokugo1/"
+      },
+      {
+        "name": "Moibe 한일교류회 (Luma 14명 초소규모 · 한일 반반)",
+        "handle": "Luma 호스트 YURI",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "14명 초소규모",
+          "한일 티켓 반반",
+          "550엔 · 코쿠치즈 0"
+        ],
+        "schedule": "1/25~1/31 회차 Luma 호스트 YURI 오픈 체크 (12/27 가와구치 14명 개최 실측)",
+        "location": "가와구치 (신주쿠·이케부쿠로 15~25분)",
+        "cost_and_rule": "550엔 · 일본인/한국인 티켓 반반 분리 · 전반 40분(일20/한20)+자리이동+후반 40분 · 한국어 안내 완비",
+        "summary": "신규 실측 발굴! 14명 초소규모로 한일 비율을 반반 맞추고 한국어/일본어 시간을 균등 배분하는 최상급 언어교환.",
+        "source": "Luma 공식 실측",
+        "url": "https://luma.com/u2hj2l2a"
       }
     ],
     "kansai_w2": [
@@ -2865,6 +3036,101 @@
         "summary": "갓 튀긴 덴푸라와 함께 단정하게 혼술·대화할 수 있는 이마이즈미 실내 전석 금연 심야 카운터 타치노미.",
         "source": "Tabelog 실측 검증",
         "url": "https://tabelog.com/fukuoka/A4001/A400103/"
+      },
+      {
+        "name": "한국바 토키토키 TOKKI TOKKI (@koreanbar.tokkitokki)",
+        "handle": "@koreanbar.tokkitokki / @tokkitokki.fukuoka",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국어 혼술바",
+          "연중무휴",
+          "06 워크인 OK"
+        ],
+        "schedule": "연중무휴 20:00~02:00/03:00 (금·토 ~05:00 · 12/28 활성 확인)",
+        "location": "후쿠오카 다이묘",
+        "cost_and_rule": "06 단독 워크인 OK / 07 논알콜 출입 여부는 사전 DM 확인 필수",
+        "summary": "한국어가 통하는 다이묘 소규모 한일 혼술바. 2주차 분기 2B 월요일 등 평일 저녁 사교에 적합.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/koreanbar.tokkitokki/"
+      },
+      {
+        "name": "KOREAN BAR PLAY 텐진점·나카스점 (@koreanbar_play_tenjin)",
+        "handle": "@koreanbar_play_tenjin / @koreanbar_play_nakasu",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "혼술 환영",
+          "논알콜 변경 OK",
+          "무료 노래방"
+        ],
+        "schedule": "1/1~ 매일 20:00~03:00/05:00",
+        "location": "후쿠오카 텐진 · 나카스",
+        "cost_and_rule": "혼술 환영 · 무료 노래방 · 논알콜 변경 OK 표기 (07 출입 여부는 사전 DM 확인 필수)",
+        "summary": "혼자 가도 편하게 한국어로 어울릴 수 있는 텐진·나카스 코리안바.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/koreanbar_play_tenjin/"
+      },
+      {
+        "name": "K POP CAFE & BAR ONAIR (@kpopbar_onair)",
+        "handle": "@kpopbar_onair",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "카페&바 콘셉트",
+          "연중무휴",
+          "한국어 OK"
+        ],
+        "schedule": "연중무휴 20:00~06:00",
+        "location": "후쿠오카 다이묘",
+        "cost_and_rule": "06 워크인 OK / 07 논알콜 동반 여부는 사전 DM 확인",
+        "summary": "다이묘에 위치한 한국어 소통 가능 K-POP 카페&바 콘셉트 소셜 공간.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kpopbar_onair/"
+      },
+      {
+        "name": "KOREAN BAR STYLE 니시나카스점·텐진점 (@stylefukuoka)",
+        "handle": "@stylefukuoka / @styletenjin_fukuoka",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국인 스태프 상주",
+          "매일 영업",
+          "06 워크인 OK"
+        ],
+        "schedule": "1/1~3부터 매일 20:00~06:00",
+        "location": "후쿠오카 니시나카스 · 텐진",
+        "cost_and_rule": "한국인 스태프 상주 · 06 단독 워크인 OK (07 출입 여부 사전 DM 확인)",
+        "summary": "한국인 스태프가 상주해 일본어 부담 없이 어울릴 수 있는 소규모 코리안바.",
+        "source": "공식 웹 / Instagram 실측",
+        "url": "https://godbyoungsoo.com/"
+      },
+      {
+        "name": "[조건부 참고] 코이코이 후쿠오카 (@koikoi.one · 1/30·1/31 심사제)",
+        "handle": "@koikoi.one",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "조건부 참고",
+          "1/30·1/31 확정",
+          "06 학생 DM 필수"
+        ],
+        "schedule": "2027-01-30(토) 17:00 · 01-31(일) 11:00 텐진 확정",
+        "location": "후쿠오카 텐진",
+        "cost_and_rule": "여성 22~35세 / 남성 직업 심사제 → 06년생 대학생 가능 여부 사전 DM 필수",
+        "summary": "후쿠오카 주말 1:1 매칭 심사제 채널. 연령·학생 조건 사전 확인 후 조건부 참고.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/koikoi.one/"
       }
     ]
   },
