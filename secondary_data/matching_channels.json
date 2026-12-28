@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 16:45 KST (유튜브·LINE·인스타·네이버·카톡 심층 통합 65개 채널)",
+  "updated_at": "2026-12-28 21:00 KST (유튜브·LINE·인스타·네이버·카톡·타치노미 12곳 통합 77개 채널)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -823,6 +823,126 @@
         "summary": "2/1(월) 귀국 전날 일요일 오후에 참가 가능한 1:1 착석 코이카츠. 지방 상경녀·인도어파 비율 높음.",
         "source": "Fiore Party 공식",
         "url": "https://www.fiore-party.com/pref/pref_tokyo"
+      },
+      {
+        "name": "純米酒専門 YATA 渋谷店",
+        "handle": "타치노미 시부야 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "올 500엔"
+        ],
+        "schedule": "평일 17:30~23:00 / 주말 16:00~22:30",
+        "location": "도쿄 시부야 도겐자카",
+        "cost_and_rule": "오토시 없음 · 모든 메뉴 500엔(별세) · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "전석 금연·올 500엔 명랑회계 순마이슈 전문 타치노미. 점주에게 추천을 물으면 자연스럽게 사교 대화가 시작됨.",
+        "source": "YATA 공식 사이트",
+        "url": "https://junmaishu.net/"
+      },
+      {
+        "name": "立呑み 魚椿 高円寺マシタ店",
+        "handle": "타치노미 고엔지 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "무휴"
+        ],
+        "schedule": "매일 12:00~23:00 (연중무휴)",
+        "location": "도쿄 고엔지역 고가하",
+        "cost_and_rule": "오토시 없음 · 1품 주문 · 1인 1,500~2,500엔 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "모던 텐푸라와 신선한 회 안주가 강한 밝은 고가하 타치노미. 20대 손님이 많아 금요일 교류회 후 2차로 적합.",
+        "source": "타베로그 고엔지",
+        "url": "https://tabelog.com/tokyo/A1319/A131904/"
+      },
+      {
+        "name": "たちのみや 喜平",
+        "handle": "타치노미 이케부쿠로 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "실내 금연",
+          "07 불가",
+          "캐시온"
+        ],
+        "schedule": "16:00~21:30 (일·월·공휴일 휴무 주의)",
+        "location": "도쿄 미나미이케부쿠로",
+        "cost_and_rule": "오토시 없음 · 캐시온(현금 지참) · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "따뜻한 수제 오뎅으로 유명한 깔끔한 실내 금연 타치노미. 토요일 저녁 교류회 뒤 가볍게 들르기 좋음.",
+        "source": "타베로그 이케부쿠로",
+        "url": "https://tabelog.com/tokyo/A1305/A130501/"
+      },
+      {
+        "name": "vivo daily stand 高田馬場店",
+        "handle": "와인바 다카다노바바 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "금연",
+          "07 불가",
+          "캐시온"
+        ],
+        "schedule": "오후~심야 영업 (공식 시간 확인)",
+        "location": "도쿄 다카다노바바 (와세다 학생가)",
+        "cost_and_rule": "캐시온 · 1인 1,500~2,500엔 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "와세다 학생가 인근의 유럽풍 와인·델리 스탠드 바. 조용하고 세련돼 대학생 혼자 방문해도 부담이 적음.",
+        "source": "vivo 공식 사이트",
+        "url": "https://www.vivo.tokyo/"
+      },
+      {
+        "name": "立ち飲み居酒屋 炎天下",
+        "handle": "타치노미 다카다노바바 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "가성비"
+        ],
+        "schedule": "저녁 영업 (주문 룰 사전 확인)",
+        "location": "도쿄 다카다노바바",
+        "cost_and_rule": "세금 포함 가격 명시 · 가성비 해산물·닭안주 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "전석 금연에 가격표가 명확한 가성비 타치노미. 신주쿠 나카이 숙소에서 접근하기 편함.",
+        "source": "타베로그 다카다노바바",
+        "url": "https://tabelog.com/tokyo/A1305/A130503/"
+      },
+      {
+        "name": "立ち飲み処 おおの屋",
+        "handle": "타치노미 니시신주쿠 (06 단독)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "청결",
+          "07 불가",
+          "입문용"
+        ],
+        "schedule": "평일 저녁 영업",
+        "location": "도쿄 니시신주쿠",
+        "cost_and_rule": "가격 명시 · 1인 2,000엔 전후 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "밝고 청결하며 응대가 친절해 도쿄 혼술 데뷔용으로 안전한 타치노미. 신주쿠 숙소 복귀 전 한 잔 코스로 적합.",
+        "source": "Retty",
+        "url": "https://retty.me/"
       }
     ],
     "kansai_w2": [
@@ -1296,6 +1416,126 @@
         "summary": "텐진에서 주말 1:1 매칭을 운영하는 심사제 채널. 대학생 참가 가능 여부를 사전에 확인한 뒤 신청 권장.",
         "source": "koikoi.one 공식 / Instagram",
         "url": "https://www.koikoi.one/"
+      },
+      {
+        "name": "岩瀬串店 (이와세 쿠시텐)",
+        "handle": "타치노미 다이묘 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "코인제"
+        ],
+        "schedule": "매일 17:00~24:00 (06 단독 저녁 슬롯)",
+        "location": "후쿠오카 다이묘 (아카사카역 인근)",
+        "cost_and_rule": "오토시 없음 · 1,000엔 코인제 (이월 가능) · 1인 1,500~2,500엔 · 주류 제공으로 07(만 19세) 동반 입장 절대 불가",
+        "summary": "20~30대 여성 혼술과 직장인·대학생 손님이 많은 밝은 타치노미. 쇼케이스에서 안주를 고르는 명랑회계 구조라 초보자도 편함.",
+        "source": "타베로그 다이묘",
+        "url": "https://tabelog.com/fukuoka/A4001/A400104/"
+      },
+      {
+        "name": "NEO MEGUSTA 今泉店",
+        "handle": "타치노미 이마이즈미 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "무휴"
+        ],
+        "schedule": "매일 12:00~24:00 (연중무휴, 06 단독 슬롯)",
+        "location": "후쿠오카 이마이즈미 (텐진역 도보권)",
+        "cost_and_rule": "오토시 없음 · 가격 명시 · 1인 1,500~2,500엔 · 주류 제공으로 07(만 19세) 동반 입장 절대 불가",
+        "summary": "낮부터 열려 있어 17~19시 이른 시간에 들어가면 점주·옆자리와 자연스럽게 대화가 열리기 쉬운 현대식 타치노미.",
+        "source": "타베로그 텐진·이마이즈미",
+        "url": "https://tabelog.com/fukuoka/A4001/A400103/"
+      },
+      {
+        "name": "ちんぷんかんぷん Stand UP 大名店",
+        "handle": "타치노미 다이묘 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "전석 금연",
+          "07 불가",
+          "닭꼬치"
+        ],
+        "schedule": "매일 15:00~24:00 (06 단독 저녁 슬롯)",
+        "location": "후쿠오카 다이묘",
+        "cost_and_rule": "오토시 없음 · 닭꼬치 150엔~ 가격 명시 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "숨은 문 감성의 힙한 다이묘 타치노미. 젊은 층 비중이 높고 전석 금연이라 쾌적하게 혼술·가벼운 사교가 가능.",
+        "source": "타베로그 다이묘",
+        "url": "https://tabelog.com/fukuoka/A4001/A400104/"
+      },
+      {
+        "name": "春吉立呑 STAND MARIO",
+        "handle": "타치노미 하루요시 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "금연",
+          "07 불가",
+          "이탈리안"
+        ],
+        "schedule": "매일 17:00~24:00 (06 단독 저녁 슬롯)",
+        "location": "후쿠오카 하루요시 3초메",
+        "cost_and_rule": "가격 명시 · 1인 2,000엔 전후 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "밝고 개방적인 이탈리안 콘셉트 타치노미. 초보 혼술객도 어색하지 않고 1주차 목·금 하루요시 동선과 묶기 좋음.",
+        "source": "타베로그 하루요시",
+        "url": "https://tabelog.com/fukuoka/A4001/A400103/"
+      },
+      {
+        "name": "stand GRETEL",
+        "handle": "카운터 와인바 와타나베도리 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "타치노미",
+          "차분함",
+          "07 불가",
+          "와인"
+        ],
+        "schedule": "저녁 영업 (방문 전 당일 영업 여부 확인, 06 단독)",
+        "location": "후쿠오카 와타나베도리 5초메",
+        "cost_and_rule": "가격 명시 · 1인 1,500~2,500엔 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "나무 인테리어와 차분한 분위기의 와인·소접시 스탠드. 시끄러운 술집을 부담스러워하는 타입에게 잘 맞음.",
+        "source": "타베로그 와타나베도리",
+        "url": "https://tabelog.com/fukuoka/A4001/A400103/"
+      },
+      {
+        "name": "とどろき酒店 薬院Stand!",
+        "handle": "카쿠우치 야쿠인 (06 단독)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "카쿠우치",
+          "낮술 가능",
+          "07 불가",
+          "명랑회계"
+        ],
+        "schedule": "12:00~21:00 (일요일 휴무 확인, 06 단독)",
+        "location": "후쿠오카 야쿠인·시로가네 1초메",
+        "cost_and_rule": "쇼케이스 가격 명시 · 주류점 스탠드 · 07(만 19세) 동반 입장 절대 불가",
+        "summary": "깔끔한 주류 판매점 안쪽에서 즐기는 세련된 카쿠우치. 이른 저녁 한 잔 하며 사케 취향을 주제로 대화하기 좋음.",
+        "source": "토도로키 주점 공식",
+        "url": "https://www.todoroki-saketen.com/"
       }
     ]
   },
