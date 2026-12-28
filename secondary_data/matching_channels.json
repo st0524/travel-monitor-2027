@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 21:00 KST (유튜브·LINE·인스타·네이버·카톡·타치노미 12곳 통합 77개 채널)",
+  "updated_at": "2026-12-28 21:12 KST (유튜브·LINE·인스타·네이버·카톡·타치노미·X 통합 83개 채널)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -497,6 +497,26 @@
         "summary": "한국 번호로 가입 불가하거나 대졸·정사원 제한이 있는 혼활, 그리고 서양인 영어 교류 모임(@cheersfukuoka·UNPLAN·101 Hakatamingle)은 시간 낭비 방지를 위해 전면 배제.",
         "source": "사전 리서치 검증",
         "url": ""
+      },
+      {
+        "name": "ボードゲームカフェフレンズフレンズ (하카타 합석 보드게임)",
+        "handle": "@bgcfriends (X)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "X 검증",
+          "07 동반 가능",
+          "비음주",
+          "합석 모집"
+        ],
+        "schedule": "상설 13:00~23:00 (화요일 휴무, 18시 이후 합석·카탄회 수시 운영, 2026.12.28 공지 확인)",
+        "location": "후쿠오카 하카타구 기온마치 4초메 6 히라타빌딩 401",
+        "cost_and_rule": "프리타임 2,000엔(1음료 제공 공지 기준) · 음식 반입 가능 · 현장 결제 또는 프로필 웹 예약(연령·직업 제한 없음)",
+        "summary": "X로 당일 빈자리와 18시 합석(相席) 모집을 실시간 공지하는 활성 보드게임 카페. 비음주 환경이라 07년생(만 19세) 동행과 함께 낮~초저녁 사교 활동으로 이용 가능.",
+        "source": "X(트위터)",
+        "url": "https://x.com/bgcfriends"
       }
     ],
     "tokyo_w2": [
@@ -943,6 +963,86 @@
         "summary": "밝고 청결하며 응대가 친절해 도쿄 혼술 데뷔용으로 안전한 타치노미. 신주쿠 숙소 복귀 전 한 잔 코스로 적합.",
         "source": "Retty",
         "url": "https://retty.me/"
+      },
+      {
+        "name": "SOME ONE | 同世代飲み会 (도쿄)",
+        "handle": "@some_one_jp (X)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "X 검증",
+          "07 불가",
+          "1인 참가 70%+",
+          "20~35세"
+        ],
+        "schedule": "매주 금~일 중심 19:00~20:00경 시작 (2026.12.28 새해 매주 계속 공지 확인)",
+        "location": "도쿄 에비스·하라주쿠·우에노·이케부쿠로 일대",
+        "cost_and_rule": "만 20~35세 한정(20대 전용 회차 다수) · 특별회차 기준 남성 5,500엔 / 여성 3,500엔(3시간 무제한 음료) · 프로필 외부 페이지 신청(정사원 인증 불필요) · 07(만 19세) 불가",
+        "summary": "도쿄 주요 역세권에서 매주 열리는 20~35세 모임. 1인 참가 비율이 70% 이상으로 높아 도쿄 2주차 단독 일정에 적합.",
+        "source": "X(트위터)",
+        "url": "https://x.com/some_one_jp/status/2137450476597641619"
+      },
+      {
+        "name": "上野日韓交流会 TOKYO (우에노 한일 반반 모임)",
+        "handle": "@yunosukejapan (X)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "X 검증",
+          "07 불가",
+          "한일 반반",
+          "DM 신청"
+        ],
+        "schedule": "주로 금요일 20:00~22:00 부정기(월 1회 안팎, 2026.11.28 모집 확인 · 1월 말 일정 DM 문의 필수)",
+        "location": "도쿄 우에노 일대 이자카야·음식점 (정원 16~20명)",
+        "cost_and_rule": "음료 무제한 포함 코스(구체 참가비·개최일 X DM 확인) · 복잡한 앱 및 직장인 제한 없음 · 07(만 19세) 불가",
+        "summary": "2018년부터 우에노에서 한일 반반 비율로 소규모 교류 술자리를 이어오는 활성 계정. X DM만으로 간편하게 신청 가능.",
+        "source": "X(트위터)",
+        "url": "https://x.com/yunosukejapan/status/2126664060444017018"
+      },
+      {
+        "name": "신주쿠 20~30대 믹서 모임 (@party_3588)",
+        "handle": "@party_3588 (X)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "X 검증",
+          "07 불가",
+          "연 25회+",
+          "Peatix·LINE"
+        ],
+        "schedule": "평일·주말 18:00~20:00경 시작 2시간 (연 25회 이상 수시 개최, 2026.12.28 공지 확인)",
+        "location": "도쿄 신주쿠·가부키초 일대 (번화가 주의)",
+        "cost_and_rule": "20~30대 한정(1인·초참가 약 70%) · 남성 7,000엔 / 여성 3,000엔(무제한 음료 포함, 회차별 할인 상이) · Peatix·공식 LINE 신청 · 07(만 19세) 불가",
+        "summary": "신주쿠에서 매우 자주 열리는 20~30대 사교 모임. 1인 참가 비율이 높고 Peatix·공식 LINE으로 신청 쉬움(단 가부키초 일대라 회차·장소 사전 확인 권장).",
+        "source": "X(트위터)",
+        "url": "https://x.com/party_3588/status/2137459004616159529"
+      },
+      {
+        "name": "Social Parlor omnivore (가치도키 카운터 담화실)",
+        "handle": "@omnivore_tokyo (X)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "X 검증",
+          "07 불가",
+          "차지 없음",
+          "카운터 바"
+        ],
+        "schedule": "월·화·목·금·토 14:00~24:00 / 일·공휴일 14:00~22:00 (수요일 정기 휴무, 2026.12.28 공지 확인)",
+        "location": "도쿄 주오구 가치도키 3초메 5의 14 1F (8석 규모)",
+        "cost_and_rule": "자릿세(차지) 없음 · 음료 1잔 500엔~(세금 포함, 1인 1주문) · 예약 없이 현장 방문 및 결제 · 07(만 19세) 불가",
+        "summary": "오후 2시부터 늦은 밤까지 여는 8석 소규모 카운터 담화실. 자릿세 부담 없이 음료 한 잔으로 혼자 들어가 자연스럽게 대화하기 좋음.",
+        "source": "X(트위터)",
+        "url": "https://x.com/omnivore_tokyo"
       }
     ],
     "kansai_w2": [
@@ -1536,6 +1636,26 @@
         "summary": "깔끔한 주류 판매점 안쪽에서 즐기는 세련된 카쿠우치. 이른 저녁 한 잔 하며 사케 취향을 주제로 대화하기 좋음.",
         "source": "토도로키 주점 공식",
         "url": "https://www.todoroki-saketen.com/"
+      },
+      {
+        "name": "SOME ONE | 同世代飲み会 (후쿠오카 텐진)",
+        "handle": "@some_one_jp (X)",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "X 검증",
+          "07 불가",
+          "1인 참가 70%+",
+          "20~35세"
+        ],
+        "schedule": "매주 금~일 중심 19:00~20:00경 시작 (2026.12.28 새해 매주 계속 공지 확인)",
+        "location": "후쿠오카 텐진 일대",
+        "cost_and_rule": "만 20~35세 한정(20대 전용 회차 다수) · 특별회차 기준 남성 5,500엔 / 여성 3,500엔(3시간 무제한 음료) · 프로필 외부 페이지 신청(정사원 인증 불필요) · 07(만 19세) 불가",
+        "summary": "1인 참가 비율 70% 이상이라 만 20세 혼자 가기 부담 적은 주간 사교 모임. 후쿠오카 잔류 시 금~일 저녁 슬롯으로 활용 가능.",
+        "source": "X(트위터)",
+        "url": "https://x.com/some_one_jp/status/2136313708758618136"
       }
     ]
   },
