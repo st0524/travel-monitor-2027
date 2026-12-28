@@ -18,7 +18,7 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,7 +28,12 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Run travel monitor and build dashboard
+      - name: Install Playwright and Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Run live price fetcher, travel monitor, and build dashboard
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -37,6 +42,7 @@ jobs:
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
         run: |
+          python scripts/00_live_fetcher.py || true
           python scripts/01_travel_monitor.py
           python scripts/03_build_dashboard.py
 
@@ -45,9 +51,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html intermediate_results/latest_report.md intermediate_results/alert_state.json intermediate_results/monitor.log primary_data/price_history.csv || true
+          for f in docs/index.html intermediate_results/latest_report.md intermediate_results/alert_state.json intermediate_results/monitor.log primary_data/price_history.csv; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update travel monitor report and dashboard"
+            git commit -m "chore: update live travel prices and dashboard"
             git pull --rebase origin main || true
             git push || true
           fi

@@ -254,6 +254,67 @@ def render_channel_cards(channels: List[dict], region_key: str = "", enable_filt
     return "\n".join(cards)
 
 
+def build_dynamic_update_logs(
+    rows: List[dict],
+    summary: Dict[tuple, dict],
+    alerts: List[dict],
+) -> List[tuple[str, str, str]]:
+    """price_history.csv의 최신 날짜별 수집 건수 및 주요 최저가 변동을 최대 4줄 쉬운 한국어로 요약한다."""
+    logs: List[tuple[str, str, str]] = []
+
+    # 1) 날짜별 수집 건수 집계
+    day_counts: Dict[str, int] = {}
+    for r in rows:
+        day = (r.get("timestamp_kst") or "").strip()[:10]
+        if len(day) == 10:
+            day_counts[day] = day_counts.get(day, 0) + 1
+
+    sorted_days = sorted(day_counts.keys(), reverse=True)
+    latest_day = sorted_days[0] if sorted_days else ""
+    latest_mmdd = f"{int(latest_day[5:7])}/{int(latest_day[8:10])}" if len(latest_day) == 10 else "최근"
+
+    # 2) 최신 하락·신저가 항목 우선 반영 (최대 2줄)
+    for a in alerts[:2]:
+        tid = a.get("trip_id", "")
+        tname = SAFE_TRIP_NAMES.get(tid, tid).split(" (")[0]
+        cat_ko = CAT_LABELS.get(a.get("category", ""), a.get("category", ""))
+        new_min = int(a.get("new_min_krw", 0))
+        prev_min = int(a.get("prev_min_krw", 0))
+        diff = prev_min - new_min
+        if diff > 0:
+            msg = f"{tname} {cat_ko} {new_min:,}원으로 직전보다 {diff:,}원 내려감"
+        else:
+            msg = f"{tname} {cat_ko} {new_min:,}원 최저가 갱신"
+        logs.append((latest_mmdd, "green", msg))
+
+    # 3) 직전 대비 상승 또는 변동 대표 항목 1줄
+    if len(logs) < 3:
+        movers = []
+        for (tid, cat), info in summary.items():
+            pct = info.get("pct_change_vs_prior_min")
+            if isinstance(pct, (int, float)) and pct > 0:
+                movers.append((pct, tid, cat, info["latest_min_krw"]))
+        movers.sort(reverse=True)
+        if movers:
+            pct, tid, cat, latest_min = movers[0]
+            tname = SAFE_TRIP_NAMES.get(tid, tid).split(" (")[0]
+            cat_ko = CAT_LABELS.get(cat, cat)
+            logs.append((latest_mmdd, "red", f"{tname} {cat_ko} {latest_min:,}원으로 직전보다 {pct:.1f}% 올라감"))
+
+    # 4) 최신 날짜별 수집 완료 내역 (남은 슬롯 채워 최대 4줄)
+    for day in sorted_days:
+        if len(logs) >= 4:
+            break
+        mmdd = f"{int(day[5:7])}/{int(day[8:10])}"
+        cnt = day_counts[day]
+        logs.append((mmdd, "blue", f"강릉 · 후쿠오카 · 2주차 가격 {cnt}건 확인 완료"))
+
+    if not logs:
+        logs.append(("안내", "gray", "아직 모아둔 가격 기록이 없어요. 곧 첫 확인을 시작해요."))
+
+    return logs[:4]
+
+
 def build_html() -> str:
     config = tm.load_config(CONFIG_PATH)
     rows = tm.load_history(HISTORY_PATH)
@@ -341,12 +402,8 @@ def build_html() -> str:
     </section>
 """
 
-    # 최근 바뀐 소식 (업데이트 로그 3줄)
-    update_logs = [
-        ("12/27", "green", "후쿠오카 비행기(위탁 20kg 포함) 52.9만원으로 어제보다 3.4만원 내려감"),
-        ("12/27", "red", "후쿠오카 숙소 T103 · 201호 마감 확인 → 대체 숙소 T102(39.0만) · Arty Inn(잔여 1실)"),
-        ("12/26", "blue", "강릉 · 후쿠오카 · 2주차 첫 가격 비교표 준비 완료"),
-    ]
+    # 최근 바뀐 소식 (price_history.csv 기반 최대 4줄 동적 생성)
+    update_logs = build_dynamic_update_logs(rows, summary, alerts)
     update_log_html = "".join(
         f'<li><span class="pill {cls}">{esc(day)}</span><span>{esc(msg)}</span></li>'
         for day, cls, msg in update_logs

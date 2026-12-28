@@ -492,6 +492,8 @@ def main() -> int:
     alerts, summary, diagnostics = evaluate_trends(rows, config, drop_pct=threshold, logger=logger)
 
     state = load_alert_state()
+    if not STATE_PATH.exists():
+        save_alert_state(state)
     fresh_alerts, updated_state = filter_duplicate_alerts(alerts, state)
     report = render_report(config, summary, fresh_alerts, diagnostics)
 

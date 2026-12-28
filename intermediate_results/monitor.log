@@ -7,3 +7,15 @@
 2026-12-27 21:15:46,976 [INFO] Run completed: rows=34 alerts=1 fresh=1 skipped_outlier=0 skipped_expired=0
 2026-12-27 21:15:57,031 [INFO] Run completed: rows=34 alerts=1 fresh=1 skipped_outlier=0 skipped_expired=0
 2026-12-27 21:16:27,340 [INFO] Run completed: rows=34 alerts=1 fresh=1 skipped_outlier=0 skipped_expired=0
+2026-12-27 21:57:51,260 [INFO] Run completed: rows=34 alerts=1 fresh=1 skipped_outlier=0 skipped_expired=0
+2026-12-28 15:40:31,350 [INFO] Live fetch miss: fukuoka_w1_2027_01 / FLIGHT
+2026-12-28 15:40:55,488 [INFO] Live fetch miss: solo_w2_plan_a_fukuoka / FLIGHT
+2026-12-28 15:41:09,931 [INFO] Live fetch miss: solo_w2_plan_b_tokyo / FLIGHT_DOM
+2026-12-28 15:41:24,372 [INFO] Live fetch appended 3 rows
+2026-12-28 15:42:07,414 [INFO] Live fetch miss: fukuoka_w1_2027_01 / FLIGHT
+2026-12-28 15:42:35,296 [INFO] Live fetch miss: solo_w2_plan_a_fukuoka / FLIGHT
+2026-12-28 15:42:53,268 [INFO] Live fetch miss: solo_w2_plan_b_tokyo / FLIGHT_DOM
+2026-12-28 15:43:11,275 [INFO] Live fetch miss: solo_w2_plan_c_kansai / FLIGHT_DOM
+2026-12-28 15:43:11,452 [INFO] Live fetch appended 2 rows
+2026-12-28 15:43:11,632 [INFO] Run completed: rows=36 alerts=3 fresh=3 skipped_outlier=0 skipped_expired=0
+2026-12-28 15:43:51,792 [INFO] Run completed: rows=36 alerts=3 fresh=1 skipped_outlier=0 skipped_expired=0
