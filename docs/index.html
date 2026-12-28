@@ -494,7 +494,7 @@
     <section class="live-bar">
       <div class="live-status">
         <span class="live-dot" aria-hidden="true"></span>
-        <span>마지막 확인: 12월 29일 오전 2시 26분 · 다음 확인: 오늘 아침 8:30</span>
+        <span>마지막 확인: 12월 29일 오전 5시 38분 · 다음 확인: 오늘 아침 8:30</span>
         <span class="pill gray">매일 아침 8:30 · 저녁 8:30 자동 확인</span>
       </div>
       <ul class="update-list">
@@ -504,11 +504,13 @@
 
     <section class="status-banner">
       <div class="status-group">
-        <span class="status-title">예약 현황</span>
+        <span class="status-title">확정 · 예약 현황</span>
+        <span class="pill green">강릉 KTX · 에메랄드 · 20:00 불멍 확정</span>
+        <span class="pill green">트리니티 · 파라타 항공 발권 완료</span>
+        <span class="pill green">도쿄 나카이역 확정</span>
+        <span class="pill blue">후쿠오카 jkhouse10 승인대기</span>
         <span class="pill green">네시건(1/21) 확정</span>
-        <span class="pill blue">URI(1/23) 취소 대기</span>
-        <span class="pill gray">HARU 미응답</span>
-        <span class="pill blue">상우상(1/23) 신청 완료 · 선발 미정</span>
+        <span class="pill blue">URI(1/23) 대기 · 상우상(1/23) 신청</span>
       </div>
       <a class="btn-primary" style="text-decoration:none" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>
     </section>
@@ -554,49 +556,44 @@
           <h3>내일(12/28) 예약 체크리스트</h3>
           <div class="progress-box">
             <div class="progress-track"><div id="chk-bar" class="progress-fill"></div></div>
-            <span id="chk-count" class="progress-txt">0 / 8 완료</span>
+            <span id="chk-count" class="progress-txt">0 / 7 완료</span>
           </div>
         </div>
         <p class="section-sub">체크한 항목은 이 브라우저에 자동으로 남아요. 상세 일정은 <a class="item-link" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>에서 바로 볼 수 있어요.</p>
         
-            <label class="chk-row urgent-row" for="chk_0">
+            <label class="chk-row" for="chk_0">
               <input type="checkbox" id="chk_0" data-key="chk_0" />
-              <span class="chk-body"><span class="pill red">긴급 마감 주의</span> <span class="chk-text">후쿠오카 T103·201호 마감! 대체 숙소 jkhouse10(32.0만 무료취소) / JKhouse6(38.3만 무료취소) / T102(39.1만) 즉시 선점 + 트립닷컴 트리니티 06:55/19:55 저녁 귀국 위탁 20kg 포함 1인 531,700원(12:45 귀국과 동일가) 확보!</span></span>
+              <span class="chk-body"><span class="pill blue">강릉 확정</span> <span class="chk-text">1/11 12:11→14:14 KTX · 경포 에메랄드 호텔(15:00~12:00) · 20:00 씨에스타 불멍 확정 + 야화 혼술바(혼잡 시 대안) · 1/12 16:45 KTX 귀국 확정</span></span>
             </label>
             
             <label class="chk-row" for="chk_1">
               <input type="checkbox" id="chk_1" data-key="chk_1" />
-              <span class="chk-body"><span class="pill blue">1순위 항공</span> <span class="chk-text">후쿠오카 1주차 오전 항공(위탁 포함): 진에어 06:55 51.1만(위탁15kg) / 트립닷컴 트리니티 06:55·19:55 531,700원(위탁20kg) 비교 확정 (기내 전용 GF 45.1만)</span></span>
+              <span class="chk-body"><span class="pill blue">일본 항공 확정</span> <span class="chk-text">1/21 06:55 ICN→FUK 트리니티(256,500원) · 2/1 15:05 NRT→ICN 파라타(254,600원) 발권 완료</span></span>
             </label>
             
             <label class="chk-row" for="chk_2">
               <input type="checkbox" id="chk_2" data-key="chk_2" />
-              <span class="chk-body"><span class="pill blue">2순위 숙소</span> <span class="chk-text">후쿠오카 1주차 대체 숙소 3박 예약: jkhouse10(32.0만 무료취소) / JKhouse6(38.3만 무료취소) / T102(39.1만) 중 택1 (숙박세·짐보관 확인)</span></span>
+              <span class="chk-body"><span class="pill blue">일본 숙소 현황</span> <span class="chk-text">후쿠오카 jkhouse10(319,995원 승인대기 · 1/7 무료취소) / 도쿄 나카이역 4분(416,616원 확정 · 1/23 무료취소)</span></span>
             </label>
             
             <label class="chk-row" for="chk_3">
               <input type="checkbox" id="chk_3" data-key="chk_3" />
-              <span class="chk-body"><span class="pill blue">2주차 안전망</span> <span class="chk-text">2주차 2/1(월) 귀국 + 무료취소 숙소: 후쿠오카 진에어 47.1만(기내 40.5만) + 梅光園 40.6만 / 도쿄 오픈조+젯스타 약 61~63만(기내 54.6만) + 신주쿠 나카이 37.5만·와세다 49.2만</span></span>
+              <span class="chk-body"><span class="pill blue">후쿠오카 1/22 번외</span> <span class="chk-text">1/22(금) 히타 진격의 거인 투어 → 18:30 하카타역 → 야오지노유(八百治の湯, 12:00~24:00, 평일 1,200엔, 07 가능) + 미미쿠루/RETREAT · 잔카라 가라오케</span></span>
             </label>
             
             <label class="chk-row" for="chk_4">
               <input type="checkbox" id="chk_4" data-key="chk_4" />
-              <span class="chk-body"><span class="pill blue">3순위 강릉 KTX</span> <span class="chk-text">강릉 KTX 왕복(1/11 08:57/09:55 서울역 → 1/12 16:45/17:01 강릉역) 만 24세 이하 &#x27;청소년 드림(10~30%)&#x27; 각자 계정 예매</span></span>
+              <span class="chk-body"><span class="pill blue">후쿠오카 교류</span> <span class="chk-text">네시건(1/21 19:00) 확정 · URI(1/23) 취소 대기 · HARU 미응답 · 상우상(1/23) 신청 완료(선발 미정) · 불발 시 福岡カフェ会(1/23 17:00) · ニコリカフェ会 · 하카타 보드게임(1/23 13:00)</span></span>
             </label>
             
             <label class="chk-row" for="chk_5">
               <input type="checkbox" id="chk_5" data-key="chk_5" />
-              <span class="chk-body"><span class="pill blue">3순위 강릉 숙소</span> <span class="chk-text">강릉 3인 숙소 1박(불멍+야화 동선): 경포 에메랄드 57,585원 / 경포 아르떼 65,400원 / 펜션바우 77,700원 / 라카이 111,600원 / 세인트존스 122,220원</span></span>
+              <span class="chk-body"><span class="pill blue">도쿄 2주차 확정</span> <span class="chk-text">유지 4곳(언어고래 · アイリス · ThreeTimes 1부 · omnivore) + Edgeplace 1/30(토) 11:00·15:00 2픽 + shibataku · EMBLE · EnjoyJapan · KOIKOI 애니콘</span></span>
             </label>
             
             <label class="chk-row" for="chk_6">
               <input type="checkbox" id="chk_6" data-key="chk_6" />
-              <span class="chk-body"><span class="pill blue">강릉 파티</span> <span class="chk-text">강릉 1/11(월) 메인 확정: 19:30 씨에스타 불멍파티(1.5만, 3인 예약 시 월요일 오픈) + 22:30 야화혼술바 강문해변점 2차 (사전매칭 완전 제외)</span></span>
-            </label>
-            
-            <label class="chk-row" for="chk_7">
-              <input type="checkbox" id="chk_7" data-key="chk_7" />
-              <span class="chk-body"><span class="pill blue">사전 DM</span> <span class="chk-text">예약 현황 점검: 네시건(1/21) 확정 · URI(1/23) 취소 대기 · HARU 미응답 · 상우상(1/23) 신청 완료(선발 미정) · 도쿄 Edgeplace 카톡 edgeplace 예약</span></span>
+              <span class="chk-body"><span class="pill blue">대학 서클 DM</span> <span class="chk-text">여초/여대 중심 대학 서클 46개(후쿠오카 24 · 도쿄 22) + 기존 8장 28개 = 총 74개 실존 서클 중 관심 계정 DM 발송 (1월 말 시험기간 배려 템플릿 활용)</span></span>
             </label>
             
       </div>
@@ -753,24 +750,24 @@
         <p class="section-sub">2026년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
         <div class="timeline">
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 오전</div>
-            <div class="tl-title">서울역 KTX 출발</div>
-            <div class="tl-desc">08:57 또는 09:55 출발 · 청소년 드림(10~30%) 각자 예매</div>
+            <div class="tl-time">1/11(월) 12:11 → 14:14</div>
+            <div class="tl-title">서울역 KTX 확정</div>
+            <div class="tl-desc">12:11 출발 · 14:14 강릉역 도착</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 오후</div>
-            <div class="tl-title">숙소 체크인</div>
-            <div class="tl-desc">경포(라카이·세인트존스) 또는 강릉역·교동택지(마인드빌라2)</div>
+            <div class="tl-time">1/11(월) 15:00 체크인</div>
+            <div class="tl-title">경포 에메랄드 호텔 확정</div>
+            <div class="tl-desc">15:00 체크인 ~ 익일 12:00 체크아웃 · 바닷가 자유 산책</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 밤</div>
-            <div class="tl-title">월요일 밤 코스 A / B</div>
-            <div class="tl-desc">A: 솔게하·씨에스타 → 난장판포차 / B: 교동택지 난장혼술바·야화 (대동집 휴무)</div>
+            <div class="tl-time">1/11(월) 20:00~</div>
+            <div class="tl-title">씨에스타 불멍 + 야화 혼술바</div>
+            <div class="tl-desc">20:00 씨에스타 불멍 확정 → 야화 강문해변점(혼잡 시 대안)</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/12(화) 오후</div>
-            <div class="tl-title">강릉역 KTX 귀가</div>
-            <div class="tl-desc">16:45 또는 17:01 출발 → 저녁 서울 도착</div>
+            <div class="tl-time">1/12(화) 16:45 귀국</div>
+            <div class="tl-title">강릉역 KTX 귀가 확정</div>
+            <div class="tl-desc">12:00 체크아웃 후 자유 관광 → 16:45 KTX 탑승</div>
           </div>
         </div>
         <div class="card-grid">
@@ -1070,13 +1067,13 @@
                   <div class="handle">Event-Box 하카타</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/23 토 낮</span><span class="pill gray">초보자 환영</span><span class="pill gray">보드게임</span></div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/23 토 13:00</span><span class="pill gray">URI·상우상 대안</span><span class="pill gray">이메일·19세 사전확인</span></div>
               <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-23(토) 13:00~16:00</span></div>
+                <div><span class="info-k">언제</span><span>2027-01-23(토) 13:00~16:00 (현재 12명 예약 / 정원 20명 / 잔석 8명)</span></div>
                 <div><span class="info-k">어디</span><span>후쿠오카 하카타역 도보 5분</span></div>
-                <div><span class="info-k">비용·조건</span><span>1,500엔~ (이메일 가입, 일본 번호 불필요, 만 19세 동행 사전 문의 권장)</span></div>
+                <div><span class="info-k">비용·조건</span><span>1,500엔~, 비음주·실내 금연, 이메일 가입(일본 번호 불요, 19세 동반 주최자 사전 확인 조건부)</span></div>
               </div>
-              <p class="desc">일본어 부담이 적은 보드게임 기반 20~30대 오프라인 교류회. URI 오전(10:00) 이후 오후 동선으로 연계 가능.</p>
+              <p class="desc">4~8인 착석 테이블 로테이션 + 스태프 팔로우 + 임의 간친회. 1/23(토) URI·상우상 불발 시 최강 공동 대안.</p>
               <div class="card-foot">
                 <span class="source">Event-Box</span>
                 <a class="btn-outline" href="https://event-box.jp/event/7104/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
@@ -1692,6 +1689,384 @@
               </div>
             </article>
             
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>福岡カフェ会 텐진 스위츠 파라다이스 카페회 (1/23 토 17:00)</h4>
+                  <div class="handle">공식 LINE 신청</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/23 토 17:00</span><span class="pill gray">URI·상우상 대안</span><span class="pill gray">스위츠 20대 여성</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>2027-01-23(토) 17:00 (30~50대·이업종 회차 제외, 스위츠 회차만 콕 집어 선택)</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카 텐진</span></div>
+                <div><span class="info-k">비용·조건</span><span>1,000~1,500엔+음료, 공식 LINE 직접 신청(19세 동반 LINE 1줄 확인)</span></div>
+              </div>
+              <p class="desc">디저트를 좋아하는 20대 여성 접점이 우수한 1/23(토) 오후 스위츠 카페회. URI·상우상 대안 1순위.</p>
+              <div class="card-foot">
+                <span class="source">福岡カフェ会 공식</span>
+                <a class="btn-outline" href="https://cafekai.jp/event/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>ニコリカフェ会 (니코리 카페회 · 20~30대 독신 연애·우정)</h4>
+                  <div class="handle">공식 LINE 신청</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">친구 2인 동반 환영</span><span class="pill gray">비음주 카페회</span><span class="pill gray">공식 LINE</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1/21~1/24 일정 및 19세 동반 공식 LINE 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카 텐진·하카타</span></div>
+                <div><span class="info-k">비용·조건</span><span>비음주 소규모 연애·우정·보드게임 카페회, 친구 동반(2인) 대환영 명시</span></div>
+              </div>
+              <p class="desc">06+07 두 명이 함께 부담 없이 참가할 수 있는 비음주 20~30대 독신 한정 카페회.</p>
+              <div class="card-foot">
+                <span class="source">ニコリカフェ会 공식</span>
+                <a class="btn-outline" href="https://nicoricafe.com/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>하카타 데이토스·텐진 전석 금연 카운터/소셜 다이닝 (07 동반 가능)</h4>
+                  <div class="handle">博多ほろよい通り · 다이묘</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">전석 금연 확인</span><span class="pill gray">07 논알콜 합법</span><span class="pill gray">1/21~22 저녁</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1/21~1/22 저녁 공동 식사·대화</span></div>
+                <div><span class="info-k">어디</span><span>하카타 데이토스 博多ほろよい通り · 다이묘·텐진</span></div>
+                <div><span class="info-k">비용·조건</span><span>입구 全席禁煙 마크 확인 필수, 만 19세 소프트드링크 동반 합법(흡연 업장 절대 불가)</span></div>
+              </div>
+              <p class="desc">일본 개정 건강증진법상 전석 금연 일반 식당·카운터(ニューコマツ 등)는 07년생 소프트드링크 동반 식사 합법.</p>
+              <div class="card-foot">
+                <span class="source">JR 하카타시티 공식</span>
+                <a class="btn-outline" href="https://www.jrhakatacity.com/shop/horoyoi/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[1/22 히타 투어 후] 야오지노유 (八百治の湯 · 하카타역 도보 5분 온천)</h4>
+                  <div class="handle">1/22 18:30 하카타역 도착 후</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/22 금 확정 동선</span><span class="pill gray">평일 1,200엔</span><span class="pill gray">07 가능</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>12:00~24:00 (1/22 히타 진격거 투어 → 18:30 하카타역 도착 후 직행)</span></div>
+                <div><span class="info-k">어디</span><span>하카타역 도보 5분 (야오지 하카타 호텔 1F)</span></div>
+                <div><span class="info-k">비용·조건</span><span>평일 1,200엔(타월 300엔), 만 19세 단독·공동 이용 가능 (천연 온천)</span></div>
+              </div>
+              <p class="desc">1/22(금) 히타 진격의 거인 투어 피로를 푸는 하카타역 초근접 천연 온천. 시내 접근성 최상.</p>
+              <div class="card-foot">
+                <span class="source">야오지 호텔 공식</span>
+                <a class="btn-outline" href="https://www.yaoji.co.jp/onsen/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[후쿠오카 번외] 건전 미미카키텐 (미미쿠루 텐진점 · RETREAT 하카타)</h4>
+                  <div class="handle">이어에스테 · 07 가능</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">건전 이어에스테</span><span class="pill gray">40분 4,480엔</span><span class="pill gray">사전 예약</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1/21~1/24 빈 시간대 사전 온라인 예약</span></div>
+                <div><span class="info-k">어디</span><span>텐진미나미역 도보 2분 (미미쿠루) / 하카타구 (RETREAT)</span></div>
+                <div><span class="info-k">비용·조건</span><span>미미쿠루 40분 약 4,480엔 / 60분 약 6,480엔, 남녀공용 완전 건전(19세 제한 없음)</span></div>
+              </div>
+              <p class="desc">귀청소·귀혈 마사지 전문 건전 리락제이션 이어에스테. 핫페퍼·공식웹 24시간 예약 가능.</p>
+              <div class="card-foot">
+                <span class="source">미미쿠루 공식</span>
+                <a class="btn-outline" href="https://mimikuru.com/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[후쿠오카 번외] 가라오케 (잔카라 · 마네키네코 · 07 논알콜 가능)</h4>
+                  <div class="handle">텐진·하카타 가라오케</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">07 낮·심야 가능</span><span class="pill gray">논알콜 필수</span><span class="pill gray">여권 지참</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>낮·심야 전원 이용 가능 (후쿠오카현 조례 제한은 18세 미만)</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카 텐진·하카타</span></div>
+                <div><span class="info-k">비용·조건</span><span>잔카라 소프트드링크 무제한 포함 / 마네키네코 외부음식 반입 OK (여권 필수, 07 음주·흡연 불가)</span></div>
+              </div>
+              <p class="desc">06+07 공동으로 낮·심야 모두 편하게 이용 가능한 가성비 가라오케.</p>
+              <div class="card-foot">
+                <span class="source">잔카라 공식</span>
+                <a class="btn-outline" href="https://jankara.ne.jp/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 후쿠오카여대 합창 서클 ConPas</h4>
+                  <div class="handle">@fwu_chorus_club</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 카스미제·지역 합창 활동 응원 인사 및 후쿠오카 음악·카페 취향 공유</span></div>
+              </div>
+              <p class="desc">178 팔로워·10 게시물. 공립 여대 특유의 단정하고 순수한 합창 서클, 어장·술문화 없는 온화한 분위기.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/fwu_chorus_club/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 치쿠시여학원대 필하모니 관현악단</h4>
+                  <div class="handle">@chikujyophil</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>치쿠시여학원대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 정기연주회 응원 메시지 및 클래식·어쿠스틱 음악 감상 취향 공유</span></div>
+              </div>
+              <p class="desc">604 팔로워·105 게시물 초활성 여대 오케스트라. 지방 출신·차분한 성격 비율 높음.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/chikujyophil/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 치쿠시여학원대 학생 지원 봉사단 MSG</h4>
+                  <div class="handle">@msg_cj</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>치쿠시여학원대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 따뜻한 학내 봉사 활동 응원 및 한일 대학생 봉사·캠퍼스 문화 교류 인사</span></div>
+              </div>
+              <p class="desc">94 팔로워·9 게시물 학내 학습지원 봉사. 타인을 배려하는 따뜻한 봉사 단체, 착하고 투명한 성격 최상.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/msg_cj/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 후쿠오카여학원대 창작무용부</h4>
+                  <div class="handle">@fukujo_cd</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카여학원대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 1,000건 넘는 활동 기록 응원 및 한국·일본 예술 공연 이야기 공유</span></div>
+              </div>
+              <p class="desc">344 팔로워·1,060 게시물 초활성. 예술·표현 중심의 미션계 여대 무용부, 꾸준하고 성실한 활동력.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/fukujo_cd/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 후쿠오카여학원대 영화연구부</h4>
+                  <div class="handle">@fukujo.eiken_</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카여학원대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 좋아하는 일본·한국 영화 추천 교환 및 후쿠오카 독립영화관·카페 문의</span></div>
+              </div>
+              <p class="desc">92 팔로워·9 게시물. 영화 감상·토론·제작 중심의 정적인 여대 서클, 집순이·감성 성향 높음.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/fukujo.eiken_/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 후쿠오카여학원대 학생홀 운영위 크로코부</h4>
+                  <div class="handle">@kurokobu_fukujo</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카여학원대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 무대 스태프 활동 응원 및 1월 말 후쿠오카 방문 정중한 교류 인사</span></div>
+              </div>
+              <p class="desc">147 팔로워·2026 신환 확증. 무대 뒤에서 묵묵히 행사를 받쳐주는 성실파 여대생 중심.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/kurokobu_fukujo/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 세이난가쿠인대 성가대 채플콰이어</h4>
+                  <div class="handle">@chapelchoir1954</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>세이난가쿠인대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 채플 콘서트·합창 활동 응원 및 니시진 인근 조용한 카페 추천 문의</span></div>
+              </div>
+              <p class="desc">723 팔로워·352 게시물 초활성(1954년 창립). 채플 합창 중심의 청순하고 단아한 전통 성가대.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/chapelchoir1954/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 세이난가쿠인대 수화 서클 토비우메</h4>
+                  <div class="handle">@seinan.tobiume</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>세이난가쿠인대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한국·일본 수화 및 언어 교류 관심 전달과 시험기간 배려 인사</span></div>
+              </div>
+              <p class="desc">543 팔로워·59 게시물. 수화 학습과 청각장애 지원 봉사를 이어가는 여초 서클, 배려심 최상.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/seinan.tobiume/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 세이난가쿠인대 카지카 기타앙상블</h4>
+                  <div class="handle">@kjk_seinen_gt</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>세이난가쿠인대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 클래식 기타·어쿠스틱 선율 감상 소감 및 연주회 응원 인사</span></div>
+              </div>
+              <p class="desc">450 팔로워·192 게시물 활발. 클래식 기타 합주 중심의 부드럽고 차분한 음악 서클.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/kjk_seinen_gt/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 규슈대 서도부</h4>
+                  <div class="handle">@kyudaishodo</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>규슈대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한국 서예·전통 예술 관심 공유 및 후쿠오카 전시·미술관 추천 문의</span></div>
+              </div>
+              <p class="desc">927 팔로워·304 게시물 초활성. 한자·가나 서예 작품 전시 중심의 정숙하고 단정한 서클.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/kyudaishodo/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 규슈대 방악부 (쟁곡·전통악기)</h4>
+                  <div class="handle">@qdaihougaku</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>규슈대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한국 가야금·거문고와 일본 고토 전통 현악 비교 관심 전달</span></div>
+              </div>
+              <p class="desc">852 팔로워·347 게시물 초활성. 고토·샤미센 전통 현악기 연주부, 여성 비중 매우 높고 단아한 분위기.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/qdaihougaku/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" data-friend19="1" data-nojp="1">
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 후쿠오카대 만돌린 클럽</h4>
+                  <div class="handle">@fumc_mandolin</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill green">친구(19세) 같이 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">공학 내 여초</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>후쿠오카대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 만돌린 합주 응원 및 후쿠오카 로컬 카페·문화 교류 인사</span></div>
+              </div>
+              <p class="desc">488 팔로워·228 게시물 초활성. 어쿠스틱 만돌린 합주 중심의 온화하고 소박한 로컬 대학생 서클.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/fumc_mandolin/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
         </div>
       </div>
     </section>
@@ -1699,7 +2074,7 @@
     <section id="tab-w2" class="tab-pane">
       <div class="rec-banner">
         <h3>2주차 결정 가이드: 1/23 밤~1/24 아침에 정하기</h3>
-        <p>복잡한 일본 매칭 앱이나 포털 없이 한국에서 바로 신청 가능한 오프라인 채널만 비교한 결과: ① 도쿄는 Edgeplace(카톡·LINE 예약, 1/29~30 신오쿠보 낮 카페·스터디 1,000엔)+Meetup/Peatix(YEPKOGUMA·가나다·신오쿠보)+EMBLE(1/29)+타치노미·X 교류회로 평일·주말 모수가 압도적 1위입니다. ② 간사이의 경우 나라는 정기 교류회가 0건이라 단독 불가하며, 교토(Edgeplace 1/25)+오사카(Edgeplace 우메다 1/26~27, URI 1/30~31 3연속, MOIMU 1/30, @cafe_o.ngi, NORI × DODAM)로 묶어야 합니다. ③ 후쿠오카+사가는 사가 공개 모임이 전무하므로 1/23 밤~1/24 아침 체크포인트에서 1주차 애프터가 1명 이상 확정됐을 때만 잔류하고, 0명이면 1/25(월) 젯스타(5.8만)로 도쿄 점프하는 전략이 최선입니다.</p>
+        <p>복잡한 일본 앱 없이 한국에서 바로 신청 가능한 오프라인 채널만 엄선한 결과: ① 도쿄는 언어고래(@onokore) · アイリス · ThreeTimes 1부 · omnivore 4곳을 축으로, Edgeplace 1/30(토) 11:00·15:00 2개 회차 픽 + shibataku MBTI · EMBLE · EnjoyJapan · 이케부쿠로 보드게임 · KOIKOI 애니콘 + 여초/여대 서클로 완성됩니다. ② 후쿠오카 1주차는 1/21 네시건 확정, 1/22 히타 진격거 투어→18:30 하카타→야오지노유 온천+미미카키텐, 1/23 URI·상우상 대안(福岡カフェ会 17:00 · ニコリカフェ会 · 하카타 보드게임 13:00 · @bgcfriends)으로 06+07 공동 운영 가능합니다.</p>
       </div>
 
       <div class="section-card">
@@ -1713,8 +2088,8 @@
                 <span class="pill green">모임 제일 많음</span>
               </div>
               <div class="info-list">
-                <div><span class="info-k">평일 모임</span><span>최상: Edgeplace 1/29~30 낮 카페·공부회, 1/29 YEPKOGUMA·가나다·EMBLE</span></div>
-                <div><span class="info-k">주말 모임</span><span>최상: 1/30 신오쿠보 100엔 비음주·Edgeplace 낮 3연속·도쿄 타치노미·X 교류회</span></div>
+                <div><span class="info-k">평일 모임</span><span>최상: 언어고래(@onokore) · アイリス · omnivore · EMBLE · EnjoyJapan · 도쿄 여대 서클</span></div>
+                <div><span class="info-k">주말 모임</span><span>최상: 1/30 Edgeplace 11:00·15:00 2픽 · 이케부쿠로 보드게임 13:00 · shibataku MBTI · KOIKOI 애니콘</span></div>
                 <div><span class="info-k">예약 편함</span><span>가장 쉬움 (카톡·LINE·Meetup·Peatix 한국 사전예약)</span></div>
                 <div><span class="info-k">예상 비용</span><strong>오픈조 47.3만 + 국내선 5.8만 + 7박 42.9~60.8만 (총 96~114만)</strong></div>
               </div>
@@ -1758,83 +2133,20 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>Edgeplace 도쿄 (낮 카페·공부회 7회)</h4>
+                  <h4>Edgeplace 도쿄 신오쿠보 (1/30 토 11:00 교류회 · 15:00 공부회 2픽)</h4>
                   <div class="handle">카톡 edgeplace / LINE lin.ee/MUz4ZzI · lin.ee/Ykjrvmd</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">평일 최강</span><span class="pill gray">낮 비음주</span><span class="pill gray">1,000엔</span></div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/30 토 2개 회차 픽</span><span class="pill gray">비음주 각 1,000엔</span><span class="pill gray">카톡·LINE 예약</span></div>
               <div class="info-list">
-                <div><span class="info-k">언제</span><span>1/29(금) 19:00 신오쿠보 술자리(¥5,000) · 1/30(토) 11:00 교류회 / 13:00 런치 / 15:00 스터디(각 ¥1,000)</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 신주쿠·시부야 등 중심가 카페</span></div>
-                <div><span class="info-k">비용·조건</span><span>회당 1,000엔, 카카오톡(edgeplace) 또는 공식 LINE(https://lin.ee/MUz4ZzI)으로 한국에서 즉시 예약 가능</span></div>
+                <div><span class="info-k">언제</span><span>픽1: 1/30(토) 11:00~12:45 ☆日韓交流会 新大久保☆ / 픽2: 1/30(토) 15:00~16:30 ☆日韓交流勉強会☆</span></div>
+                <div><span class="info-k">어디</span><span>오쿠보 1-17-10 (11:00) / 히야쿠닌초 1-11-22 B1F (15:00)</span></div>
+                <div><span class="info-k">비용·조건</span><span>각 1,000엔 비음주, 카톡(edgeplace) 또는 공식 LINE(https://lin.ee/MUz4ZzI) 신청 (20대 비중 1줄 확인 권장)</span></div>
               </div>
-              <p class="desc">공식 일정표 오픈 확인! 특히 1/30(토) 신오쿠보 낮 3연속(Cafe du Riche · 런치 · TheCookie594 스터디, 각 1,000엔)이 차분한 성향에 최적. 카톡 edgeplace · 공식 LINE(lin.ee/MUz4ZzI) 예약 가능.</p>
+              <p class="desc">1/25~2/1 총 10개 회차 중 직장인·40UP·술자리 8개 제외하고 20대 한일·비음주 2개 회차만 콕 집어 선정!</p>
               <div class="card-foot">
                 <span class="source">Edgeplace 공식</span>
                 <a class="btn-outline" href="https://edge-place.com/event/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>YEPKOGUMA 시부야 한일교류회</h4>
-                  <div class="handle">Peatix / Meetup</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">금요일 저녁</span><span class="pill gray">500엔</span><span class="pill gray">Peatix 직접 신청</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-29(금) 19:00</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 시부야</span></div>
-                <div><span class="info-k">비용·조건</span><span>참가비 500엔, Peatix에서 일본 번호 없이 바로 사전 신청</span></div>
-              </div>
-              <p class="desc">금요일 저녁 합리적인 비용으로 참가할 수 있는 도쿄 한일교류회. Edgeplace 낮 일정과 연계 최적.</p>
-              <div class="card-foot">
-                <span class="source">Peatix 공식</span>
-                <a class="btn-outline" href="https://peatix.com/event/5298199" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>가나다 한일교류회 (@ganada_krjp · 18~39세 ONLY)</h4>
-                  <div class="handle">@ganada_krjp</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">금요일 1부 보조</span><span class="pill gray">중규모 20~40명</span><span class="pill gray">18~39세</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>매주 금요일 신오쿠보 정기 개최 (1/29 금)</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 신오쿠보</span></div>
-                <div><span class="info-k">비용·조건</span><span>남성 ¥1,500 / 여성 ¥500 (DM 또는 공식 웹 신청, 일본 번호 불필요)</span></div>
-              </div>
-              <p class="desc">팩트체크: 혼참 환영이나 중규모(20~40명) 자유 대화+2차 술자리 구조로 인싸·화술 경쟁 구도 발생 가능. 금요일 1부 체험 후 안 맞으면 이탈하는 보조 카드로만 권장.</p>
-              <div class="card-foot">
-                <span class="source">가나다 공식 / Instagram</span>
-                <a class="btn-outline" href="https://ganada-tokyo.jp/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>新大久保日韓交流会 (신오쿠보 토요일 100엔 비음주)</h4>
-                  <div class="handle">Meetup 신오쿠보</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">100엔 안전 백업</span><span class="pill gray">스태프 좌석 지정</span><span class="pill gray">비음주 공부회</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 18:30</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 신오쿠보</span></div>
-                <div><span class="info-k">비용·조건</span><span>100엔 비음주 모임, Meetup 웹 직접 신청 (일본 번호 불필요)</span></div>
-              </div>
-              <p class="desc">팩트체크: 1/30(토) 18:30 확정 오픈, 스태프 레벨별 좌석 지정 비음주 공부회(혼참 안전·존잘 독식 0). 단, 30~50대 고정 멤버도 섞이므로 또래 소개팅보다 안전한 100엔 토요일 저녁 백업.</p>
-              <div class="card-foot">
-                <span class="source">Meetup 공식</span>
-                <a class="btn-outline" href="https://www.meetup.com/%e6%96%b0%e5%a4%a7%e4%b9%85%e4%bf%9d%e6%97%a5%e9%9f%93%e4%ba%a4%e6%b5%81%e4%bc%9a/events/317964208/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -1846,13 +2158,13 @@
                   <div class="handle">Event-Box 하카타</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1인 참가 8~9할</span><span class="pill gray">1/30 토 낮</span><span class="pill gray">초보자 환영</span></div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/30 토 13:00</span><span class="pill gray">1인 참가 8할+</span><span class="pill gray">이메일 조건부</span></div>
               <div class="info-list">
-                <div><span class="info-k">언제</span><span>2027-01-30(토) 13:00~16:00</span></div>
+                <div><span class="info-k">언제</span><span>2027-01-30(토) 13:00~16:00 (현재 11명 예약 / 정원 20명 / 잔석 9명)</span></div>
                 <div><span class="info-k">어디</span><span>도쿄 이케부쿠로</span></div>
-                <div><span class="info-k">비용·조건</span><span>1,500~2,000엔 (1인 참가 8~9할, 일본 번호 불필요)</span></div>
+                <div><span class="info-k">비용·조건</span><span>1,500~2,000엔, 이메일 가입(일본 번호 불요), 4~8인 착석 로테이션</span></div>
               </div>
-              <p class="desc">혼자 참가하는 비율이 80~90%로 높아 어색함 없이 어울리기 좋은 이케부쿠로 낮 보드게임회.</p>
+              <p class="desc">8할 이상 1인 참가 초보자 보드게임 교류회. 스태프 팔로우로 집순이·순수 성향 접점 최상.</p>
               <div class="card-foot">
                 <span class="source">Event-Box</span>
                 <a class="btn-outline" href="https://event-box.jp/event/6744/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
@@ -1947,17 +2259,17 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>shibataku 도쿄 소규모 20대 한일교류회</h4>
-                  <div class="handle">공식 LINE @jey0230e</div>
+                  <h4>shibataku 도쿄 20대 MBTI 한일교류회 (@shibataku_shinookubo)</h4>
+                  <div class="handle">@shibataku_shinookubo / LINE lin.ee/3QU3EdC</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20대 소규모</span><span class="pill gray">공식 LINE</span><span class="pill gray">아자부주반·긴자</span></div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20대 MBTI 한일</span><span class="pill gray">팔로워 1,983 활성</span><span class="pill gray">공식 LINE·DM</span></div>
               <div class="info-list">
                 <div><span class="info-k">언제</span><span>1월 말 소규모 일정 공식 LINE 확인</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 아자부주반·히가시긴자</span></div>
+                <div><span class="info-k">어디</span><span>도쿄 신오쿠보·긴자</span></div>
                 <div><span class="info-k">비용·조건</span><span>20대 소규모 모임, 공식 LINE 직접 문의</span></div>
               </div>
-              <p class="desc">대형 파티보다 차분한 대화를 선호할 때 적합한 아자부주반·히가시긴자 20대 소규모 한일교류회.</p>
+              <p class="desc">20대 중심 MBTI 대화 유도 아늑한 소규모 한일교류회. 공식 LINE 또는 인스타 DM으로 한국 직접 신청.</p>
               <div class="card-foot">
                 <span class="source">공식 LINE</span>
                 <a class="btn-outline" href="https://lin.ee/3QU3EdC" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
@@ -1972,13 +2284,13 @@
                   <div class="handle">@emble.tokyo</div>
                 </div>
               </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">1/29 금 확정</span><span class="pill gray">남녀 1:1 비율</span><span class="pill gray">혼참 60%</span></div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">MBTI 교류회</span><span class="pill gray">혼참 60%+</span><span class="pill gray">공식 LINE 예약</span></div>
               <div class="info-list">
                 <div><span class="info-k">언제</span><span>2027-01-29(금) 20:00~23:00</span></div>
                 <div><span class="info-k">어디</span><span>도쿄 에비스 CityCamp</span></div>
                 <div><span class="info-k">비용·조건</span><span>남녀 1:1 비율 관리, 1인 참가 60%, 공식 웹 사전 신청</span></div>
               </div>
-              <p class="desc">MBTI 기반으로 대화 시작이 자연스러운 에비스 소셜 교류회. 혼자 참가하는 비율이 60%로 높음.</p>
+              <p class="desc">에비스·시부야 만 20세 이상 MBTI 성격유형 교류회. 1인 참가 60%+, 중도 입퇴장 자유, 공식 LINE으로 1월 말 일정·연령 문의.</p>
               <div class="card-foot">
                 <span class="source">EMBLE 공식 / Instagram</span>
                 <a class="btn-outline" href="https://emble.jp/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
@@ -2213,48 +2525,6 @@
               <div class="card-foot">
                 <span class="source">X(트위터)</span>
                 <a class="btn-outline" href="https://x.com/omnivore_tokyo" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>OHANA BLOOM 한일 언어교환 (교사 직접 관리)</h4>
-                  <div class="handle">OHANA BLOOM 공식</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">일본어 워밍업 보조</span><span class="pill gray">다국적·학습형</span><span class="pill gray">300~500엔</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>1/25~2/1 일정 공식 웹·LINE·카톡 확인</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 니시이케부쿠로 (또는 IKE BIZ)</span></div>
-                <div><span class="info-k">비용·조건</span><span>300~500엔, 비음주 소규모 착석·자리이동, 공식 웹·LINE·카톡·Meetup 신청</span></div>
-              </div>
-              <p class="desc">팩트체크: 일본어 교실이 본업이며 다국적·전연령 학습형 성격이 강해 친목·이성 발전 가능성은 낮음. 메인 매칭용 기대 금물, 안전한 일본어 워밍업 보조 카드로만 분류.</p>
-              <div class="card-foot">
-                <span class="source">OHANA BLOOM 공식</span>
-                <a class="btn-outline" href="https://ohanabloom.co.jp/ko/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
-                  <h4>cafe123 (카페 하나둘셋 · 4인 1조 소그룹)</h4>
-                  <div class="handle">@cafe123_tokyo / Meetup</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">4인 1조 착석</span><span class="pill gray">비음주 600엔</span><span class="pill gray">닛포리</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>1/25~2/1 개최 여부 Meetup 사전 확인</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 닛포리</span></div>
-                <div><span class="info-k">비용·조건</span><span>600엔, 18세 이상 비음주 4인 1조 착석 로테이션, Meetup 예약 또는 당일 참가</span></div>
-              </div>
-              <p class="desc">외모 원탑 독식 없이 4인 소그룹 테이블로 차분히 대화할 수 있는 비음주 카페 언어교환.</p>
-              <div class="card-foot">
-                <span class="source">Meetup / Instagram</span>
-                <a class="btn-outline" href="https://www.meetup.com/cafe123/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             
@@ -2661,27 +2931,6 @@
             <article class="card channel-card" >
               <div class="card-top">
                 <div>
-                  <h4>Korean Language Exchange at MAPPY COFFEE (산겐자야)</h4>
-                  <div class="handle">Meetup 산겐자야 카페</div>
-                </div>
-              </div>
-              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">초소규모 카페</span><span class="pill gray">무료+1음료</span><span class="pill gray">집순이 감성</span></div>
-              <div class="info-list">
-                <div><span class="info-k">언제</span><span>1/25~2/1 일정 Meetup 직접 확인·신청</span></div>
-                <div><span class="info-k">어디</span><span>도쿄 산겐자야역 도보 3분</span></div>
-                <div><span class="info-k">비용·조건</span><span>참가비 무료(1음료 주문), 소규모 테이블 로테이션, 일본 번호 불필요</span></div>
-              </div>
-              <p class="desc">아담한 감성 카페에서 소규모 테이블로 조용히 대화하는 교류회. 집순이·순수 성향 접점 우수(소수 다국적 유입 가능).</p>
-              <div class="card-foot">
-                <span class="source">Meetup 실측 검증</span>
-                <a class="btn-outline" href="https://www.meetup.com/korean-language-exchange-at-mappy-coffee/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
-              </div>
-            </article>
-            
-
-            <article class="card channel-card" >
-              <div class="card-top">
-                <div>
                   <h4>[여초/여대 서클] 오차노미즈여대 미술부</h4>
                   <div class="handle">@ochadai_bijutsubu</div>
                 </div>
@@ -2969,6 +3218,216 @@
               <div class="card-foot">
                 <span class="source">Instagram 실존 검증 (11장)</span>
                 <a class="btn-outline" href="https://www.instagram.com/otsuma_chorus/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>EnjoyJapan 도쿄 20대 한정 연애/우정 카페회 · 스위츠 교류회</h4>
+                  <div class="handle">공식 LINE 직접 신청</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">20대 한정</span><span class="pill gray">혼참 7~9할</span><span class="pill gray">공식 LINE 신청</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1/25~2/1 일정 공식 LINE으로 한국에서 직접 신청</span></div>
+                <div><span class="info-k">어디</span><span>도쿄 시부야·신주쿠·긴자</span></div>
+                <div><span class="info-k">비용·조건</span><span>20대 한정 소규모 착석 카페·스위츠 교류회, 프로필 카드·LINE 교환 타임 제공 (반드시 공식 LINE 직접 신청)</span></div>
+              </div>
+              <p class="desc">1인 참가 비율 70~90%의 20대 한정 소규모 착석 스위츠·카페 교류회.</p>
+              <div class="card-foot">
+                <span class="source">EnjoyJapan 공식</span>
+                <a class="btn-outline" href="https://enjoyjp.jp/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>KOIKOI 애니·게임 취미 코이카츠 (アニメコン · 공식 LINE 확인 조건부)</h4>
+                  <div class="handle">KOIKOI 애니콘 공식</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">만 20세 학생 OK</span><span class="pill gray">겜순이·집순이 최상</span><span class="pill gray">혼참 75%+</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1/25~2/1 이케부쿠로·신주쿠·아키하바라 일정 확인</span></div>
+                <div><span class="info-k">어디</span><span>도쿄 이케부쿠로·신주쿠·아키하바라</span></div>
+                <div><span class="info-k">비용·조건</span><span>남 7,900~9,900엔 / 여 1,200~1,900엔, 만 20세 학생 OK (결제 단계 전화번호 요구 시 공식 LINE으로 여행자 예약 확인 조건부)</span></div>
+              </div>
+              <p class="desc">1인 참가 75%+ 완전 착석 테이블 로테이션 + 공식 연락처 교환 타임. 집순이·겜순이·애니 취미 순수 비율 최상.</p>
+              <div class="card-foot">
+                <span class="source">KOIKOI 공식</span>
+                <a class="btn-outline" href="https://koikoi.co.jp/ikoiko/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 도쿄여대 서도부</h4>
+                  <div class="handle">@twcu_shodo</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>도쿄여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한일 서예·전통 문자 예술 관심 공유 및 키치조지 인근 찻집 추천 문의</span></div>
+              </div>
+              <p class="desc">371 팔로워·17 게시물. 리버럴아츠 명문 여대의 차분한 전통 서예 동아리, 단정하고 진중한 성격.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/twcu_shodo/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 도쿄여대 소게츠류 화도연구회</h4>
+                  <div class="handle">@twcu_sougetsu</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>도쿄여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 꽃꽂이 작품 감상 소감 전달 및 1월 말 시험기간 배려한 정중한 인사</span></div>
+              </div>
+              <p class="desc">35 팔로워·13 게시물. 계절 꽃을 다루는 정숙하고 우아한 여대 화도부, 현모양처·집순이 감성.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/twcu_sougetsu/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 오츠마여대 관현악단</h4>
+                  <div class="handle">@otsuma_orchestra</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>오츠마여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 정기연주회 응원 메시지 및 도쿄 클래식 공연·카페 추천 문의</span></div>
+              </div>
+              <p class="desc">673 팔로워·70 게시물. 가사·피복 명문 오츠마여대의 성실한 클래식 오케스트라.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/otsuma_orchestra/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 오츠마여대 수화 서클 히마와리</h4>
+                  <div class="handle">@otsuma_himawari</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>오츠마여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한일 수화·언어 소통 관심 표현 및 치요다·이치가야 인근 추천 카페 문의</span></div>
+              </div>
+              <p class="desc">298 팔로워·45 게시물. 다정하고 배려심 깊은 봉사 성향 여대생 중심, 높은 순수 비율.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/otsuma_himawari/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 츠다주쿠대 합창단 유마니테</h4>
+                  <div class="handle">@humanite1958</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여초 합창단</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>츠다주쿠대·히토츠바시대 합동</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 전통 합창단 활동 응원 및 한일 대학생 음악·어학 교류 인사</span></div>
+              </div>
+              <p class="desc">550 팔로워·46 게시물(1958년 창립). 어학·지성에 강한 츠다주쿠대 학생 주축 전통 합창단.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/humanite1958/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 오차노미즈·일본여대 미도리카이 합창단</h4>
+                  <div class="handle">@midorikaichorus</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여초 합창단</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>오차노미즈여대·일본여대 중심</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 정기연주회 감상·응원 인사 및 문쿄구·혼고 인근 북카페 추천 문의</span></div>
+              </div>
+              <p class="desc">785 팔로워·222 게시물 초활성. 지방 상경 성실파 비중 높은 명문 여대 중심 합창단.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/midorikaichorus/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 교리츠여대 향도부</h4>
+                  <div class="handle">@kwu_kodo</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>교리츠여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 한국 전통 향문화와 일본 향도 비교 관심 전달 및 정중한 문화 교류 문의</span></div>
+              </div>
+              <p class="desc">153 팔로워·86 게시물. 일본 전통 향 예절을 익히는 희귀·초정숙 여대 전통 동아리.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/kwu_kodo/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="card channel-card" >
+              <div class="card-top">
+                <div>
+                  <h4>[여초/여대 서클] 교리츠여대 만돌린 클럽</h4>
+                  <div class="handle">@kmc_mandolin</div>
+                </div>
+              </div>
+              <div class="pill-row"><span class="pill purple">나 혼자만 가능</span><span class="pill blue">한국에서 미리 예약</span><span class="pill gray">여초/여대 중심</span><span class="pill gray">여대 100%</span><span class="pill gray">인스타 DM</span></div>
+              <div class="info-list">
+                <div><span class="info-k">언제</span><span>1월 하순 기말시험 배려 · 출국 전 사전 DM 문의</span></div>
+                <div><span class="info-k">어디</span><span>교리츠여대</span></div>
+                <div><span class="info-k">비용·조건</span><span>첫 DM 포인트: 만돌린 연주 응원 및 진보초 인근 조용한 카페·고서점 추천 문의</span></div>
+              </div>
+              <p class="desc">321 팔로워·145 게시물 초활성. 어쿠스틱 만돌린 합주 중심의 따뜻하고 소박한 여대 음악부.</p>
+              <div class="card-foot">
+                <span class="source">Instagram 실존 검증 (11장 확장)</span>
+                <a class="btn-outline" href="https://www.instagram.com/kmc_mandolin/" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a>
               </div>
             </article>
             </div>

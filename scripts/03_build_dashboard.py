@@ -988,11 +988,13 @@ def build_html() -> str:
 
     <section class="status-banner">
       <div class="status-group">
-        <span class="status-title">예약 현황</span>
+        <span class="status-title">확정 · 예약 현황</span>
+        <span class="pill green">강릉 KTX · 에메랄드 · 20:00 불멍 확정</span>
+        <span class="pill green">트리니티 · 파라타 항공 발권 완료</span>
+        <span class="pill green">도쿄 나카이역 확정</span>
+        <span class="pill blue">후쿠오카 jkhouse10 승인대기</span>
         <span class="pill green">네시건(1/21) 확정</span>
-        <span class="pill blue">URI(1/23) 취소 대기</span>
-        <span class="pill gray">HARU 미응답</span>
-        <span class="pill blue">상우상(1/23) 신청 완료 · 선발 미정</span>
+        <span class="pill blue">URI(1/23) 대기 · 상우상(1/23) 신청</span>
       </div>
       <a class="btn-primary" style="text-decoration:none" href="https://docs.google.com/document/d/1so4viQV6tJ-OByTYFjlKVY9OakBjU2Ur-U_SH7FwUQs/edit" target="_blank" rel="noopener noreferrer">패키지 시간표 (Google Docs) ↗</a>
     </section>
@@ -1072,24 +1074,24 @@ def build_html() -> str:
         <p class="section-sub">2026년 1월 1일부터 07년생도 전원 성인이에요. 실물·모바일 신분증만 꼭 챙기세요.</p>
         <div class="timeline">
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 오전</div>
-            <div class="tl-title">서울역 KTX 출발</div>
-            <div class="tl-desc">08:57 또는 09:55 출발 · 청소년 드림(10~30%) 각자 예매</div>
+            <div class="tl-time">1/11(월) 12:11 → 14:14</div>
+            <div class="tl-title">서울역 KTX 확정</div>
+            <div class="tl-desc">12:11 출발 · 14:14 강릉역 도착</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 오후</div>
-            <div class="tl-title">숙소 체크인</div>
-            <div class="tl-desc">경포(라카이·세인트존스) 또는 강릉역·교동택지(마인드빌라2)</div>
+            <div class="tl-time">1/11(월) 15:00 체크인</div>
+            <div class="tl-title">경포 에메랄드 호텔 확정</div>
+            <div class="tl-desc">15:00 체크인 ~ 익일 12:00 체크아웃 · 바닷가 자유 산책</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/11(월) 밤</div>
-            <div class="tl-title">월요일 밤 코스 A / B</div>
-            <div class="tl-desc">A: 솔게하·씨에스타 → 난장판포차 / B: 교동택지 난장혼술바·야화 (대동집 휴무)</div>
+            <div class="tl-time">1/11(월) 20:00~</div>
+            <div class="tl-title">씨에스타 불멍 + 야화 혼술바</div>
+            <div class="tl-desc">20:00 씨에스타 불멍 확정 → 야화 강문해변점(혼잡 시 대안)</div>
           </div>
           <div class="tl-step">
-            <div class="tl-time">1/12(화) 오후</div>
-            <div class="tl-title">강릉역 KTX 귀가</div>
-            <div class="tl-desc">16:45 또는 17:01 출발 → 저녁 서울 도착</div>
+            <div class="tl-time">1/12(화) 16:45 귀국</div>
+            <div class="tl-title">강릉역 KTX 귀가 확정</div>
+            <div class="tl-desc">12:00 체크아웃 후 자유 관광 → 16:45 KTX 탑승</div>
           </div>
         </div>
         <div class="card-grid">
