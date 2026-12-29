@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:25 KST (전면 리뉴얼 v2 · 총 161개 · 100% 내용물 실측)",
+  "updated_at": "2026-12-29 10:05 KST (후쿠오카 그룹 A 13개 보강 · 굿즈샵 TOP 2 압축 · 총 175개)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -1369,6 +1369,272 @@
         "summary": "한일 매칭 플랫폼 아이사츄. 매월 1일 오픈 시 베이직 코스 심사 조건 확인 후 참고.",
         "source": "아이사츄 공식",
         "url": "https://www.aisachu.com/"
+      },
+      {
+        "name": "Assemble Community 한국 좋아 카페회 (@772nfflf)",
+        "handle": "공식 LINE @772nfflf",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "비음주 카페회",
+          "공식 LINE 직접신청",
+          "06+07 가능"
+        ],
+        "schedule": "1/21~24 · 1/31 일정 공식 LINE 직접 문의 (12/20·1/17 정기 실측)",
+        "location": "후쿠오카 주오구·텐진 카페",
+        "cost_and_rule": "1,000엔+음료, 비음주 소규모 착석, 공식 LINE 직접 신청(06+07 가능)",
+        "summary": "한국 관심 일본인과 착석 대화하는 비음주 소규모 카페회.",
+        "source": "공식 LINE 실측",
+        "url": "https://lin.ee/IYo7fQk"
+      },
+      {
+        "name": "FUKUOKA KOREA FRIENDS (@fukuoka.korea.friends)",
+        "handle": "@fukuoka.korea.friends",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "6~8명 초소규모",
+          "800엔+음료",
+          "06+07 가능"
+        ],
+        "schedule": "12/28 최신 공고 · 1월 말 번개·추가 회차 DM 문의",
+        "location": "후쿠오카 텐진 카페",
+        "cost_and_rule": "800엔+음료, 연령 제한 없음(06+07 가능), 인스타 DM 문의",
+        "summary": "텐진 6~8명 초소규모 한일 카페 교류회.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/fukuoka.korea.friends/"
+      },
+      {
+        "name": "fukuoka_atsumari (@fukuoka_atsumari)",
+        "handle": "Threads @fukuoka_atsumari",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "10명 내외 소규모",
+          "Threads DM",
+          "06+07 가능"
+        ],
+        "schedule": "12/8 활성 · 1/21~24 일정 Threads DM·댓글 문의",
+        "location": "후쿠오카 시내 카페·식당",
+        "cost_and_rule": "10명 내외 소규모 한일 카페·식사회",
+        "summary": "후쿠오카 소규모 한일 카페·식사회 커뮤니티.",
+        "source": "Threads 실측",
+        "url": "https://www.threads.com/@fukuoka_atsumari"
+      },
+      {
+        "name": "[한국 오너 카페] OFFOFF 다이묘 (@offoff_daimyo)",
+        "handle": "@offoff_daimyo (7.1K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국인 오너",
+          "11:00~22:00",
+          "만다라케 직선"
+        ],
+        "schedule": "11:00~22:00 (L.O. 21:00, 부정기 휴무)",
+        "location": "후쿠오카 다이묘 1초메",
+        "cost_and_rule": "전석 금연 비음주 · 06+07 가능 · 1/21 낮·1/22 야간 최적",
+        "summary": "한국인 오너 운영 다이묘 감성 카페. 만다라케 직선 동선 및 1/22 야간 카페 거점.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/offoff_daimyo/"
+      },
+      {
+        "name": "[한국 오너 카페] enhance coffee 텐진북 (@enhance_fuk)",
+        "handle": "@enhance_fuk (6.6K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국인 부부 오너",
+          "텐진북",
+          "2:2 카페 최적"
+        ],
+        "schedule": "1/2~ 매일 09:00~19:00",
+        "location": "후쿠오카 텐진역 도보 7분",
+        "cost_and_rule": "비음주 06+07 가능 · 라 시크 텐진 직후 휴식·여초 서클 2:2 미팅 최적",
+        "summary": "한국인 부부 오너 운영 텐진북 인기 카페.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/enhance_fuk/"
+      },
+      {
+        "name": "[한국 오너 체험 카페] cafe+82 (@cafe_plus82)",
+        "handle": "@cafe_plus82 (15K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국인 오너",
+          "키링 DIY 체험",
+          "전석 금연"
+        ],
+        "schedule": "11:00~19:00 (부정기 휴무)",
+        "location": "후쿠오카 히라오·야쿠인역 도보권",
+        "cost_and_rule": "전석 금연 · 06+07 가능 · 크로플+커스텀 키링 DIY",
+        "summary": "한국 관심 20대 여성 비중 최상인 한국인 오너 체험 카페.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/cafe_plus82/"
+      },
+      {
+        "name": "[한국 오너 카페] CAFE COMMA 시로가네·야쿠인 (@comma9.cafe)",
+        "handle": "@comma9.cafe (3.7K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "서울 출신 오너",
+          "1/21~24 전일 영업",
+          "야쿠인"
+        ],
+        "schedule": "09:00~19:00 (화·둘째수 휴무 → 1/21~24 전일 정상 영업)",
+        "location": "후쿠오카 야쿠인역 도보 9분",
+        "cost_and_rule": "비음주 06+07 가능 · 여초 서클 2:2 낮 카페·애프터 최적",
+        "summary": "서울 출신 한국인 오너가 운영하는 20대 여성 인기 감성 카페.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/comma9.cafe/"
+      },
+      {
+        "name": "[한일 협업 로스터리] sym coffee roasters (@sym_coffee_roasters)",
+        "handle": "@sym_coffee_roasters (14K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "부산 모모스 출신",
+          "금·토 ~22:00",
+          "완전 금연"
+        ],
+        "schedule": "일~목 08:00~20:00 / 금·토 08:00~22:00 (L.O. 21:30)",
+        "location": "마이다시규다이뵤인마에역 5번 출구 앞 (2호점 마이즈루)",
+        "cost_and_rule": "완전 금연 · 06+07 가능 · 1/22 금 야오지노유 직후 야간 카페 최적",
+        "summary": "부산 모모스커피 출신 한국인 로스터와 일본 바리스타 협업 스페셜티 로스터리.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/sym_coffee_roasters/"
+      },
+      {
+        "name": "[야간 한국 카페] NEDEN CAFE (미나 텐진 8F)",
+        "handle": "@neden_cafe (1.5K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "10:00~22:00",
+          "미나 텐진 8F",
+          "전석 금연"
+        ],
+        "schedule": "10:00~22:00 (L.O. 21:00)",
+        "location": "후쿠오카 미나 텐진 8F (텐진역 3분)",
+        "cost_and_rule": "상업시설 내 전석 금연 · 06+07 가능 · 1/21 낮·1/22 야간 최적",
+        "summary": "바스크치즈케이크·테린느와 프로젝터 감성의 텐진 야간 한국 카페.",
+        "source": "공식 웹 / Instagram 실측",
+        "url": "https://neden-cafe.com/"
+      },
+      {
+        "name": "[한국 오너 카페] AIMAI 하카타 (자매점 I don't knöw)",
+        "handle": "@aimai.hakata / @idontknow.hakata",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한국인 오너 계열",
+          "하카타역 앞",
+          "연중무휴"
+        ],
+        "schedule": "연중무휴 11:00~19:00",
+        "location": "후쿠오카 하카타역 앞",
+        "cost_and_rule": "비음주 06+07 가능 · 하카타권 미팅 거점",
+        "summary": "한국인 오너 계열의 하카타역 초근접 감성 카페.",
+        "source": "공식 웹 실측",
+        "url": "https://aimai-hakata.jp/"
+      },
+      {
+        "name": "[한국 오너 식당] SEESAW FUKUOKA 1F 식당 (@seesaw_fukuoka)",
+        "handle": "@seesaw_fukuoka (3.1K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "서울 출신 오너",
+          "1F 금연 식당 한정",
+          "~22:30"
+        ],
+        "schedule": "11:30~15:00 / 17:00~22:30 (L.O. 21:30, 화 휴무 → 1/21~22 영업)",
+        "location": "후쿠오카 아카사카·다이묘",
+        "cost_and_rule": "06+07 합동 가능(2F 바 제외, 1F 일반 금연 식당 한정)",
+        "summary": "서울 출신 오너가 운영하는 한국 가정식 반찬 정식 식당.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/seesaw_fukuoka/"
+      },
+      {
+        "name": "[한일 예술 커뮤니티] Artist Cafe Fukuoka",
+        "handle": "마이즈루공원 · jkhouse10 초근접",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "한일 예술 교류",
+          "숙소 초근접",
+          "비음주"
+        ],
+        "schedule": "1/21(목) 13:30~15:30 방문 최적",
+        "location": "마이즈루공원·오호리공원 인근 (jkhouse10 초근접)",
+        "cost_and_rule": "비음주 06+07 가능 · 후쿠오카시 운영 아트·전시·ZINE 커뮤니티",
+        "summary": "서울 아티스트 교류 전시 등이 열리는 한일 예술 문화 거점 카페.",
+        "source": "공식 웹 실측",
+        "url": "https://artistcafe.jp/"
+      },
+      {
+        "name": "[24시간 금연 북카페] LAMP LIGHT BOOKS CAFE 福岡",
+        "handle": "@lamplightbookshotel_fukuoka (5K)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "24시간 영업",
+          "관내 전면 금연",
+          "06+07 심야 안전"
+        ],
+        "schedule": "24시간 영업 (만다라케 도보 5분)",
+        "location": "후쿠오카 다이묘 1초메 15의 22",
+        "cost_and_rule": "관내 전면 금연 · 06+07 합동 100% 합법 심야 안전 거점",
+        "summary": "4,000권 책이 있는 24시간 전면 금연 북카페. 1/22 야간 휴식·정리 최적.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/lamplightbookshotel_fukuoka/"
+      },
+      {
+        "name": "[일본어 선택 카드] 보드게임 스페이스 AOMEL (@aomel_boardgame)",
+        "handle": "@aomel_boardgame",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "일본어 선택 카드",
+          "다이묘 아카사카역 1분",
+          "06+07 가능"
+        ],
+        "schedule": "평일 15:00~23:00 / 주말 13:00~23:00 (1/21~24 전일 정상 영업)",
+        "location": "후쿠오카 다이묘 (아카사카역 1분)",
+        "cost_and_rule": "비음주 보드게임 · 06+07 가능",
+        "summary": "다이묘 중심가에서 일본어 보드게임 합석을 즐길 수 있는 선택 카드.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/aomel_boardgame/"
       }
     ],
     "tokyo_w2": [
