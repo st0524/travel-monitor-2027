@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:05 KST (후쿠오카 그룹 A 13개 보강 · 굿즈샵 TOP 2 압축 · 총 175개)",
+  "updated_at": "2026-12-29 20:30 KST (라 시크 텐진 단독 확정 · 4.2 신규 13건 보강 · 총 188개)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
@@ -1635,6 +1635,215 @@
         "summary": "다이묘 중심가에서 일본어 보드게임 합석을 즐길 수 있는 선택 카드.",
         "source": "Instagram 실측",
         "url": "https://www.instagram.com/aomel_boardgame/"
+      },
+      {
+        "name": "Sarah 한일 매칭 이벤트 (@sarah.since2021 · 1/23 토 19:00 6:6)",
+        "handle": "Threads @sarah.since2021",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "1/23 토 19:00 확정",
+          "와타나베도리 6:6",
+          "1,000엔"
+        ],
+        "schedule": "2027-01-23(토) 19:00 확정 (12/26 활성)",
+        "location": "후쿠오카 와타나베도리",
+        "cost_and_rule": "1,000엔 · 한국어 OK · 연령제한 없음 · 한국인 남성·07 참가 여부 Threads DM 확인",
+        "summary": "1/23(토) 저녁 URI·상우상 이후 배치 가능한 6:6 한일 매칭 이벤트.",
+        "source": "Threads 실측",
+        "url": "https://www.threads.com/@sarah.since2021"
+      },
+      {
+        "name": "Fukuoka Global Friends Meetup (오호리공원 주간 소모임)",
+        "handle": "Meetup 후쿠오카",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "오호리공원 주간",
+          "비음주 야외",
+          "06+07 가능"
+        ],
+        "schedule": "1/21~31 추가 회차 Meetup 확인용",
+        "location": "후쿠오카 오호리공원",
+        "cost_and_rule": "비음주 야외 소모임 · 06+07 가능",
+        "summary": "오호리공원 주간 비음주 야외 소모임 모니터링 채널.",
+        "source": "Meetup 실측",
+        "url": "https://www.meetup.com/find/?location=jp--Fukuoka&keywords=Fukuoka%20Global%20Friends"
+      },
+      {
+        "name": "[한국 감성 카페] KOGUMA CAFE. (@kgmcafe · 시로가네·야쿠인)",
+        "handle": "@kgmcafe (5.9K · 1,120 게시물)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "초활성 1,120게시물",
+          "11:00~19:00",
+          "2:2 카페 최적"
+        ],
+        "schedule": "11:00~19:00 (L.O. 18:30, 부정기 휴무)",
+        "location": "후쿠오카 시로가네 1-9-7-3 (야쿠인역 도보권)",
+        "cost_and_rule": "비음주 06+07 가능 · 한국 고구마 디저트·K문화 감성",
+        "summary": "한국 관심 20대 여성 손님 비중 최상인 야쿠인 인기 카페.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/kgmcafe/"
+      },
+      {
+        "name": "[문화·일루미네이션] 아크로스 후쿠오카 (ACROS Fukuoka)",
+        "handle": "라 시크 텐진 도보 3분",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "라 시크 도보 3분",
+          "1/31까지 일루미네이션",
+          "전면 금연"
+        ],
+        "schedule": "낮 「아카리에의 세계」 전시 / 야간 스텝가든 일루미네이션 「코비토의 숲」(1/31까지)",
+        "location": "후쿠오카 텐진 1-1-1",
+        "cost_and_rule": "비음주 전면 금연 · 06+07 가능",
+        "summary": "라 시크 텐진 단독 방문 후 1/21 오후 산책 및 1/22 야간 일루미네이션 최적 거점.",
+        "source": "ACROS 공식 실측",
+        "url": "https://www.acros.or.jp/"
+      },
+      {
+        "name": "[대학·청년 단체] 규슈대 국제화학생위원회 SCIKyu (@scikyu.official)",
+        "handle": "@scikyu.official (280/51)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "규슈대 공식 게재",
+          "학생 국제교류",
+          "06+07 가능"
+        ],
+        "schedule": "1월 말 캠퍼스·카페 교류 DM 문의",
+        "location": "규슈대 이토 캠퍼스",
+        "cost_and_rule": "06+07 가능 · 학생 주도 국제교류 기획 조직",
+        "summary": "규슈대 공식 게재 국제화학생위원회.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/scikyu.official/"
+      },
+      {
+        "name": "[대학·청년 단체] AFS 일본협회 후쿠오카 지부 (@afs_fukuoka)",
+        "handle": "@afs_fukuoka (920/111)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "공익 국제교류",
+          "초활성 111게시물",
+          "06+07 가능"
+        ],
+        "schedule": "1월 말 방문 교류 DM 문의",
+        "location": "후쿠오카",
+        "cost_and_rule": "술문화 없는 100% 건전 공익 국제교류(06+07 가능)",
+        "summary": "공익재단 기반 유학생 지원·대학생 국제교류 네트워크.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/afs_fukuoka/"
+      },
+      {
+        "name": "[대학·청년 단체] 세이난가쿠인대 봉사 스태프 OPEN (@seinan_open)",
+        "handle": "@seinan_open (429/66 · 여초)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "여초 봉사단",
+          "세이난 공식 게재",
+          "06+07 가능"
+        ],
+        "schedule": "1월 말 낮 카페 교류 DM 문의",
+        "location": "세이난가쿠인대 니시진",
+        "cost_and_rule": "06+07 가능 · 여초 봉사·지역교류 학생 운영단",
+        "summary": "착하고 따뜻한 봉사 성향 대학생 중심의 학생 운영단.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/seinan_open/"
+      },
+      {
+        "name": "[대학·청년 단체] 세이난가쿠인대 E.S.S. (@seinan_ess)",
+        "handle": "@seinan_ess (858/262)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "초활성 262게시물",
+          "어학·국제교류",
+          "06+07 가능"
+        ],
+        "schedule": "1/21~24 낮 2:2 카페 교류 DM 문의",
+        "location": "세이난가쿠인대 니시진",
+        "cost_and_rule": "06+07 가능 · 전통 어학·국제교류 학생 동아리",
+        "summary": "해외 문화·외국인 교류에 열려 있는 로컬 대학생 풀.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/seinan_ess/"
+      },
+      {
+        "name": "[대학·청년 단체] 후쿠오카대 어학연구부 ESS (@fu_ess)",
+        "handle": "@fu_ess (348/33)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "학우회 공식 게재",
+          "어학·국제교류",
+          "06+07 가능"
+        ],
+        "schedule": "시험기간 배려 DM으로 낮 카페 교류 타진",
+        "location": "후쿠오카대 나나쿠마",
+        "cost_and_rule": "06+07 가능 · 로컬 대학생 어학·국제교류 동아리",
+        "summary": "후쿠오카대 학우회 공식 게재 어학연구부.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/fu_ess/"
+      },
+      {
+        "name": "[대학·청년 단체] 후쿠오카대 서도부 (@fu_syodo · 여초)",
+        "handle": "@fu_syodo (566/179 · 여초)",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "여초 전통문화부",
+          "초활성 179게시물",
+          "06+07 가능"
+        ],
+        "schedule": "동아시아 전통문화 공통 주제로 DM 문의",
+        "location": "후쿠오카대 나나쿠마",
+        "cost_and_rule": "06+07 가능 · 여성 비중 높은 차분한 전통 서예부",
+        "summary": "무형유산·서예 공통 주제로 자연스럽게 연결되는 전통 문화부.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/fu_syodo/"
+      },
+      {
+        "name": "[일본어 선택 카드] 福岡いろどりカフェ会 (@irodori_cafe_fukuoka)",
+        "handle": "@irodori_cafe_fukuoka",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "일본어 선택 카드",
+          "1/21·27·29 확정",
+          "6명 전면 금연"
+        ],
+        "schedule": "1/21(목) 19:30 · 1/27(수) 19:30 · 1/29(금) 11:00 확정",
+        "location": "후쿠오카 텐진·하카타",
+        "cost_and_rule": "500엔+음료 · 정원 6명 전면 금연 · 06+07 가능",
+        "summary": "일본어 회화 자신감 있을 때 선택하는 정원 6명 초소규모 금연 카페회.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/irodori_cafe_fukuoka/"
       }
     ],
     "tokyo_w2": [
@@ -3083,12 +3292,12 @@
           "800엔",
           "하카타"
         ],
-        "schedule": "2027-01-28(목) 17:00",
-        "location": "후쿠오카 하카타",
+        "schedule": "2027-01-28(목) 17:00~18:30 확정 (정원 6명 초소규모 비음주)",
+        "location": "하카타역·기온역 GOOD SPACE",
         "cost_and_rule": "참가비 800엔, Meetup 웹 신청",
-        "summary": "후쿠오카 잔류 시 목요일 오후에 참가 가능한 비음주 카페 교류회.",
+        "summary": "평점 4.8 정원 6명 초소규모 비음주 언어교환(800엔 · 06+07 가능). 1/28 목 19:00 네시건 직전 워밍업 최적.",
         "source": "Meetup",
-        "url": "https://www.meetup.com/"
+        "url": "https://www.meetup.com/japanese-cafe-in-fukuoka-language-cultural-exchange/events/317830081/"
       },
       {
         "name": "URI 후쿠오카 9회 (1/30 토)",
@@ -3397,6 +3606,44 @@
         "summary": "후쿠오카 주말 1:1 매칭 심사제 채널. 연령·학생 조건 사전 확인 후 조건부 참고.",
         "source": "Instagram 실측",
         "url": "https://www.instagram.com/koikoi.one/"
+      },
+      {
+        "name": "韓国語で話せBAR (@korean.japan_bar · 06 단독)",
+        "handle": "@korean.japan_bar",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "06 단독 전용",
+          "한국어 코리안바",
+          "수~월 영업"
+        ],
+        "schedule": "1/2~ 수~월 19:00~24:00 (금·토 ~05:00, 화 휴무)",
+        "location": "후쿠오카 (프로필 구글맵 지점 확인)",
+        "cost_and_rule": "06 단독 전용 코리안 바",
+        "summary": "한국어로 대화하는 후쿠오카 코리안 바.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/korean.japan_bar/"
+      },
+      {
+        "name": "[일본어 선택 카드] 福岡ふらっとカフェ (후쿠오카현 공식 무료 카페)",
+        "handle": "@fuk_flatcafe.official",
+        "region": "fukuoka_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "일본어 선택 카드",
+          "1/27 수 19:00 확정",
+          "후쿠오카현 공식 무료"
+        ],
+        "schedule": "2027-01-27(수) 19:00~20:00 확정",
+        "location": "후쿠오카 JTB 텐진",
+        "cost_and_rule": "무료 · 06 단독 전용 · 후쿠오카현 공식 운영",
+        "summary": "일본어 회화 자신감 있을 때 참여하는 후쿠오카현 공식 무료 카페.",
+        "source": "공식 웹 실측",
+        "url": "https://fukuoka-flatcafe.jp/"
       }
     ]
   },
