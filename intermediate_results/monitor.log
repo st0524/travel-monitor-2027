@@ -51,3 +51,5 @@
 2026-12-29 04:49:05,552 [INFO] Live fetch miss: solo_w2_plan_c_kansai / FLIGHT_DOM
 2026-12-29 04:49:05,623 [INFO] Live fetch appended 4 rows
 2026-12-29 04:49:05,718 [INFO] Run completed: rows=71 alerts=3 fresh=3 skipped_outlier=0 skipped_expired=0
+2026-12-29 18:59:46,628 [INFO] Live fetch appended 8 rows
+2026-12-29 18:59:46,746 [INFO] Run completed: rows=79 alerts=2 fresh=2 skipped_outlier=0 skipped_expired=0
