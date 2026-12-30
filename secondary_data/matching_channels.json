@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 20:30 KST (라 시크 텐진 단독 확정 · 4.2 신규 13건 보강 · 총 188개)",
+  "updated_at": "2026-12-30 19:42 KST (v3 개편 · 검증 채널 185개)",
   "recommendation": {
     "kpi_gangneung": "KTX 11.6~16.6만 + 숙소 8.3~12.1만",
     "kpi_fukuoka_w1": "항공 48.7~56.4만 + 숙소 32.6~40.8만",
     "top_w2_pick": "조건부 스위칭: 애프터 성사 시 후쿠오카 잔류 / 0명 시 도쿄 이동 (2/1 월 귀국)",
     "top_w2_reason": "앱 없이 오프라인 교류회 모수는 도쿄 압도적 1위, 사가·나라는 20세 공개 교류회 전무",
-    "detailed_verdict": "모든 항목의 실제 페이지 내용물(개최일·대상·한국인 자격·모집상태)을 100% 실측 검증해 오분류 4종을 제거했습니다. ① 후쿠오카는 네시건(=헨나 동일 공간 1/21 19:00 확정) · URI(1/23 대기·1/30 9회) · bar TOMINAGA + 신규 한일 채널 14개(모이zyo·수다쟁이·ii fukuoka 화요 러닝·부카츠·우리 한국어학교·규슈대 KUFSA/Q Mate/ISA/IYEO/KSA·코리안바 4선)로 전면 보강했습니다. ② 도쿄는 1/29(금) 주일한국문화원 매듭(16:00)→언어고래(19:00 확정, 백업 YEPKOGUMA), 1/30(토) 문화원/Edgeplace(11:00)→ThreeTimes 1부(15:20) 또는 Edgeplace 공부회(15:00 선착 2명 무료)→@kankokugo1 100엔 교류회(18:30) 황금 동선을 완성했습니다."
+    "detailed_verdict": "모든 항목의 실제 페이지 내용물(개최일·대상·한국인 자격·모집상태)을 100% 실측 검증했습니다. ① 후쿠오카는 네시건(=헨나 동일 공간 1/21 19:00 06+07 전원 합동 공식 허락 확정) · URI(1/23 대기·1/30 9회) · @kimamani_korea · bar TOMINAGA + 한일 채널 15개로 전면 보강했습니다. ② 도쿄는 1/27~28 이야기하자회·韓国語で話せBAR 시부야점, 1/29(금) 주일한국문화원 매듭(16:00)→언어고래(19:00 문의완료 · 백업 아이리스), 1/30(토) 문화원/Edgeplace(11:00)→ThreeTimes 1부(15:20 문의완료) 또는 Edgeplace 공부회(15:00 선착 2명 무료)→@kankokugo1 100엔 교류회(18:30)/Mine 도쿄, 1/31(일) 다카다노바바 미키하우스(14:00~18:00 워크인) 황금 동선을 완성했습니다."
   },
   "checklist_dec28": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "tag": "도쿄 황금 동선",
-      "text": "1/29 문화원 매듭(16:00, 1/18 마감) → 언어고래(19:00, 1/22 오픈 알람 / 백업 YEPKOGUMA) · 1/30 Edgeplace(11:00·15:00) → ThreeTimes(15:20) → @kankokugo1 100엔(18:30)"
+      "text": "1/27~28 이야기하자회 · 말해BAR 시부야점 · 오오시카 / 1/29 문화원 매듭(16:00, 1/18 마감) → 언어고래(19:00, 1/22 오픈 알람 · 백업 아이리스) / 1/30 Edgeplace(11:00·15:00) → ThreeTimes(15:20) → @kankokugo1 100엔(18:30)·Mine / 1/31 미키하우스(14:00~18:00 워크인)"
     },
     {
       "tag": "DM·메일 골든타임",
@@ -40,9 +40,9 @@
   "w2_comparison": [
     {
       "region": "도쿄 (신주쿠·시부야·이케부쿠로)",
-      "weekday_events": "최상: 1/29 주일한국문화원 매듭(16:00) · 1/29 언어고래(19:00 확정) · YEPKOGUMA(19:00) · omnivore · 아이리스 · Moibe",
-      "weekend_events": "최상: 1/30 Edgeplace(11:00·15:00 선착2명 무료) · ThreeTimes 1부(15:20) · @kankokugo1 100엔(18:30)",
-      "no_app_difficulty": "가장 쉬움 (카톡·LINE·Meetup·Peatix 한국 사전예약)",
+      "weekday_events": "최상: 1/27~28 이야기하자회 · 말해BAR 시부야점 · omnivore · 오오시카 / 1/29 주일한국문화원 매듭(16:00) · 언어고래(19:00 문의완료) · 아이리스 · Moibe",
+      "weekend_events": "최상: 1/30 Edgeplace(11:00·15:00 선착2명 무료) · ThreeTimes 1부(15:20 문의완료) · @kankokugo1 100엔(18:30) · Mine 도쿄 / 1/31 미키하우스 워크인",
+      "no_app_difficulty": "가장 쉬움 (카톡·LINE·인스타 DM·구글폼·워크인)",
       "est_cost_krw": "오픈조 47.3만 + 국내선 5.8만 + 7박 42.9~60.8만 (총 96~114만)",
       "verdict": "1순위 추천 (1주차 애프터 0명 시 비상 안전망 최강)"
     },
@@ -278,14 +278,14 @@
         "no_jp_phone_ok": true,
         "login_needed": true,
         "tags": [
-          "1/21 확정 메인",
-          "동일 공간 통합",
-          "한국어 100%"
+          "1/21 06+07 확정",
+          "논알콜 공식 허락",
+          "예약 불필요"
         ],
         "schedule": "낮 카페 12:00~18:00(선착순) / 밤 한일 친교회·바 목 19:00~22:00 (1/21 확정 메인)",
         "location": "후쿠오카 주오구 와타나베도리 5초메 15-35 CIELO 1F",
-        "cost_and_rule": "동일 매장 낮/밤 이원화 운영 · 07(만 19세) 논알콜 동반 입장 @ne_shigan DM 사전 1줄 확인 필수",
-        "summary": "두 계정이 완전히 같은 매장(CIELO 1F). 낮에는 일반 한국풍 카페, 목요일 밤 19:00은 한국어·한일 친교회 바로 운영(2주차 목요일 1/28 재방문도 동일 공간).",
+        "cost_and_rule": "동일 매장(CIELO 1F) · 공식 DM 허락 완료(\"연령 제한 없음 · 논알콜 칵테일 가능 · 기다리겠습니다\")",
+        "summary": "1/21(목) 19:00 06+07 전원 합동 확정 승격! 예약 불필요, 논알콜 칵테일 가능 공식 확인 완료.",
         "source": "Instagram 공식",
         "url": "https://www.instagram.com/ne_shigan/"
       },
@@ -307,25 +307,6 @@
         "summary": "1/23(토) 신청 완료(선발 미정). 네이버 카페 한남일녀 모집 기준 사원증·사업자 인증 및 남성 평균 만 38~41세로 대학생 기준 참고용.",
         "source": "YouTube / Instagram",
         "url": "https://cafe.naver.com/sangwoosang"
-      },
-      {
-        "name": "Fukuoka Language Exchange & Games (Cafe Meeple)",
-        "handle": "Meetup 텐진",
-        "region": "fukuoka_w1",
-        "friend_19_ok": true,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/22 금 저녁",
-          "1,000엔",
-          "다국적 혼합"
-        ],
-        "schedule": "2027-01-22(금) 19:00~23:00",
-        "location": "후쿠오카 텐진 Cafe Meeple",
-        "cost_and_rule": "1,000엔(게임+1음료, 일본 번호 불필요, 만 19세 동행 가능, 다국적 혼합)",
-        "summary": "텐진 중심 보드게임 카페 교류회. 다국적 혼합이므로 참고 후 선택 참여 권장.",
-        "source": "Meetup",
-        "url": "https://www.meetup.com/fukuoka-language-exchange-and-games/events/zqffxtykccbdc/"
       },
       {
         "name": "[유튜브 실전 브이로그] 동굿님 후쿠오카 한일교류회 1·2차 체험기",
@@ -1637,44 +1618,6 @@
         "url": "https://www.instagram.com/aomel_boardgame/"
       },
       {
-        "name": "Sarah 한일 매칭 이벤트 (@sarah.since2021 · 1/23 토 19:00 6:6)",
-        "handle": "Threads @sarah.since2021",
-        "region": "fukuoka_w1",
-        "friend_19_ok": true,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/23 토 19:00 확정",
-          "와타나베도리 6:6",
-          "1,000엔"
-        ],
-        "schedule": "2027-01-23(토) 19:00 확정 (12/26 활성)",
-        "location": "후쿠오카 와타나베도리",
-        "cost_and_rule": "1,000엔 · 한국어 OK · 연령제한 없음 · 한국인 남성·07 참가 여부 Threads DM 확인",
-        "summary": "1/23(토) 저녁 URI·상우상 이후 배치 가능한 6:6 한일 매칭 이벤트.",
-        "source": "Threads 실측",
-        "url": "https://www.threads.com/@sarah.since2021"
-      },
-      {
-        "name": "Fukuoka Global Friends Meetup (오호리공원 주간 소모임)",
-        "handle": "Meetup 후쿠오카",
-        "region": "fukuoka_w1",
-        "friend_19_ok": true,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "오호리공원 주간",
-          "비음주 야외",
-          "06+07 가능"
-        ],
-        "schedule": "1/21~31 추가 회차 Meetup 확인용",
-        "location": "후쿠오카 오호리공원",
-        "cost_and_rule": "비음주 야외 소모임 · 06+07 가능",
-        "summary": "오호리공원 주간 비음주 야외 소모임 모니터링 채널.",
-        "source": "Meetup 실측",
-        "url": "https://www.meetup.com/find/?location=jp--Fukuoka&keywords=Fukuoka%20Global%20Friends"
-      },
-      {
         "name": "[한국 감성 카페] KOGUMA CAFE. (@kgmcafe · 시로가네·야쿠인)",
         "handle": "@kgmcafe (5.9K · 1,120 게시물)",
         "region": "fukuoka_w1",
@@ -1844,6 +1787,25 @@
         "summary": "일본어 회화 자신감 있을 때 선택하는 정원 6명 초소규모 금연 카페회.",
         "source": "Instagram 실측",
         "url": "https://www.instagram.com/irodori_cafe_fukuoka/"
+      },
+      {
+        "name": "日韓ことばカフェ (@kimamani_korea · 텐진 500엔 비음주 소규모)",
+        "handle": "@kimamani_korea / LINE lin.ee/3QmNj5h",
+        "region": "fukuoka_w1",
+        "friend_19_ok": true,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "12/26 활성",
+          "텐진 500엔 비음주",
+          "06+07 가능"
+        ],
+        "schedule": "1/21~31 회차 공식 LINE 직접 문의",
+        "location": "후쿠오카 텐진",
+        "cost_and_rule": "500엔 비음주 소규모 언어교환 카페 · 공식 LINE 문의",
+        "summary": "12/26 활성 확인된 텐진 500엔 비음주 소규모 한일 언어교환 카페.",
+        "source": "Instagram / 공식 LINE 실측",
+        "url": "https://lin.ee/3QmNj5h"
       }
     ],
     "tokyo_w2": [
@@ -2177,25 +2139,6 @@
         "summary": "오후 2시부터 늦은 밤까지 여는 8석 소규모 카운터 담화실. 자릿세 부담 없이 음료 한 잔으로 혼자 들어가 자연스럽게 대화하기 좋음.",
         "source": "X(트위터)",
         "url": "https://x.com/omnivore_tokyo"
-      },
-      {
-        "name": "ENGLISH ONLY CAFE 한일 지정 세션 (조건부 참고)",
-        "handle": "진보초 4인 테이블",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "한일 타임만 선택",
-          "무료+음료1잔",
-          "4인 착석"
-        ],
-        "schedule": "Meetup에서 한일 지정 세션만 선택 예약",
-        "location": "도쿄 진보초",
-        "cost_and_rule": "무료(음료 1잔 주문), 주의: 영어/다국적 타임 제외하고 한일 지정 타임만 선택",
-        "summary": "4인 테이블 착석형 카페 교류회. 반드시 한일 지정 세션만 골라 참여 권장.",
-        "source": "공식 웹 / Meetup",
-        "url": "https://englishonlycafe.com/"
       },
       {
         "name": "[대학 서클] 와세다대 한국인학생회 (WUKSA)",
@@ -3015,25 +2958,6 @@
         "url": "https://www.koreanculture.jp/info_news_view.php?number=8627"
       },
       {
-        "name": "YEPKOGUMA 제11회 한일 문화 교류 (1/29 금 19:00 · Meetup 경로)",
-        "handle": "MOIMU / Meetup 공식 경로",
-        "region": "tokyo_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/29 금 19:00 확정",
-          "비음주 착석",
-          "한국어 가능"
-        ],
-        "schedule": "2027-01-29(금) 19:00~20:30 확정·모집중 (언어고래 마감 시 즉시 백업!)",
-        "location": "시부야구 진구마에 지역교류센터 (神宮前区民施設)",
-        "cost_and_rule": "500엔/1명 · 비음주 공공시설 · Meetup 직접 신청(한국인·초보 환영)",
-        "summary": "한국어 소통이 가능한 1/29 금요일 저녁 비음주 착석 한일 문화 교류회.",
-        "source": "Meetup 공식 실측",
-        "url": "https://www.meetup.com/%ec%98%88%eb%bf%90%ea%b3%a0%ea%b5%ac%eb%a7%88-%e9%9f%93%e5%9b%bd%e8%aa%9e%e3%81%a8%e9%9f%93%e5%9b%bd%e6%96%87%e5%8c%96%e3%82%92%e6%a5%bd%e3%81%97%e3%82%80%e4%bc%9a/events/317629425/"
-      },
-      {
         "name": "모이조 도쿄 한일교류회 (@mo2zyo)",
         "handle": "@mo2zyo / LINE oshareppjp",
         "region": "tokyo_w2",
@@ -3089,6 +3013,120 @@
         "summary": "신규 실측 발굴! 14명 초소규모로 한일 비율을 반반 맞추고 한국어/일본어 시간을 균등 배분하는 최상급 언어교환.",
         "source": "Luma 공식 실측",
         "url": "https://luma.com/u2hj2l2a"
+      },
+      {
+        "name": "Mickey House (미키하우스) 한국어 회화 테이블 (1/31 일 워크인 확정!)",
+        "handle": "다카다노바바 · 예약 불필요",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "매주 일 14:00~18:00",
+          "워크인 확정",
+          "학생 1,500엔 음료무제한"
+        ],
+        "schedule": "매주 일요일 14:00~18:00 (2027-01-31 일 확정 · 한국어 회화·초급 테이블만 이용)",
+        "location": "도쿄 다카다노바바 (와세다 학생가 · 나카이역 초근접)",
+        "cost_and_rule": "예약·가입 불필요 워크인 · 학생 1,500엔(학생증)/일반 1,900엔 · 커피·홍차 무제한 비음주",
+        "summary": "와세다 학생가 전통 언어교환 카페. 일요일 14~18시 한국어 테이블 한정 이용(술·유흥·존잘 독식 0).",
+        "source": "Mickey House 공식 실측",
+        "url": "https://mickeyhouse.jp/"
+      },
+      {
+        "name": "시모키타자와 이야기하자회 & 2030Kai (@easyeasykorean)",
+        "handle": "@easyeasykorean · 평점 4.7(362건)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "12/28 활성",
+          "수 아침활 · 주말 2030Kai",
+          "800엔 비음주"
+        ],
+        "schedule": "1/27(수) 아침활 & 1/30~31 주말(20~39세 2030Kai) · 1/4 오픈 체크 1순위",
+        "location": "도쿄 시모키타자와",
+        "cost_and_rule": "800엔 착석 소그룹 비음주 · STORES 예약/공식 안내 확인",
+        "summary": "평점 4.7(362건)의 차분한 착석 소그룹 비음주 한일 언어교환.",
+        "source": "공식 안내 / Instagram 실측",
+        "url": "https://iyagihaza.localinfo.jp/"
+      },
+      {
+        "name": "韓国語で話せBAR 시부야점 (@korean.japan_bar · 도쿄 이관)",
+        "handle": "@korean.japan_bar (3,784 팔로워)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "시부야점 이관",
+          "수·목·일 저녁",
+          "소프트드링크 OK"
+        ],
+        "schedule": "월·수·목·일 19:00~24:00 / 금·토 19:00~05:00 (화요일 휴무)",
+        "location": "도쿄 시부야구 사루가쿠초 2-14 나가오빌딩 4F",
+        "cost_and_rule": "차지 600엔 + 1시간 1음료(소프트드링크 OK) · 워크인 가능(DM 확인 권장) · 한국인 스태프 상주",
+        "summary": "시부야 소재 한국어 대화 테마 소셜 바. 1인 혼참 환영, 수·목·일 저녁 미확정 슬롯에 최적.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/korean.japan_bar/"
+      },
+      {
+        "name": "日韓交流会 Mine 도쿄 (@minestagram_official)",
+        "handle": "@minestagram_official",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": true,
+        "tags": [
+          "12/27 활성",
+          "1인 참가 80%+",
+          "남 1,000엔"
+        ],
+        "schedule": "1월 일정 인스타 DM 확인",
+        "location": "도쿄 신오쿠보",
+        "cost_and_rule": "1988~2008년생 · 남 1,000엔 · 지정석+2회 로테이션 · 1인 참가 80%+",
+        "summary": "신오쿠보 지정석+2회 로테이션 방식의 1인 참가 초친화 한일교류회.",
+        "source": "Instagram 실측",
+        "url": "https://www.instagram.com/minestagram_official/"
+      },
+      {
+        "name": "[일본어 선택 카드] 시부야 1인 전용 금연 바 おおしか (오오시카)",
+        "handle": "1인 전용 · 완전 금연 · 단골 없음",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "일본어 선택 카드",
+          "2인 입장 불가",
+          "23시 전 방문 필수"
+        ],
+        "schedule": "매일 14:00~05:00 (반드시 23시 전 방문!)",
+        "location": "도쿄 시부야구 도겐자카 1-17-10 4F",
+        "cost_and_rule": "낮~23시 전 남성 1시간 미니멈 2,000엔(23시 이후 30분 2,000엔 급등 주의) · 완전 금연 · 1인 전용",
+        "summary": "2인 이상 입장 불가·단골 없는 정책으로 혼자 가도 그룹 소외 0%인 시부야 1인 전용 금연 바.",
+        "source": "오오시카 공식 실측",
+        "url": "https://shibuya-ohshika.com/"
+      },
+      {
+        "name": "[조건부 참고] SARANG 도쿄 (@sarang.matching.jp · 1:1 로테이션)",
+        "handle": "@sarang.matching.jp (HARU 계열)",
+        "region": "tokyo_w2",
+        "friend_19_ok": false,
+        "no_jp_phone_ok": true,
+        "login_needed": false,
+        "tags": [
+          "조건부 참고",
+          "1/30·1/31 확정",
+          "PayPay 대체 DM 확인"
+        ],
+        "schedule": "1/30(토) 15:00~18:00 · 1/31(일) 11:00~14:00 확정",
+        "location": "도쿄 시내",
+        "cost_and_rule": "20~30대 1:1 로테이션 · 구글폼 신청(HARU 계열 · PayPay 대체 결제 사전 DM 확인)",
+        "summary": "도쿄 주말 1:1 로테이션 한일 매칭(조건부 참고).",
+        "source": "구글폼 / Instagram 실측",
+        "url": "https://forms.gle/oGo8kuf8e885Avu8A"
       }
     ],
     "kansai_w2": [
@@ -3147,24 +3185,6 @@
         "url": "https://edge-place.com/"
       },
       {
-        "name": "오사카 Meetup (Osaka Collective Events)",
-        "handle": "Meetup",
-        "region": "kansai_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "토요일 낮",
-          "웹 신청"
-        ],
-        "schedule": "2027-01-30(토) 15:15",
-        "location": "오사카 시내",
-        "cost_and_rule": "Meetup 사전 신청 (일본 번호 불필요)",
-        "summary": "토요일 오후 오사카 URI/저녁 일정 직전에 가볍게 연계 가능한 오사카 교류 모임.",
-        "source": "Meetup",
-        "url": "https://www.meetup.com/"
-      },
-      {
         "name": "오사카 인스타 한일교류회 (@cafe_o.ngi · @uri_kansai)",
         "handle": "@o.ngi_event",
         "region": "kansai_w2",
@@ -3201,25 +3221,6 @@
         "summary": "교토 1/25(월) 이후 오사카 평일(1/26~27) 공백을 완벽하게 채워주는 낮 카페·런치 교류회.",
         "source": "Edgeplace 공식",
         "url": "https://edge-place.com/area/osaka/"
-      },
-      {
-        "name": "OneCafe / ChoHa / hanakouryukai (오사카·교토 낮 카페 교류)",
-        "handle": "공식웹 / Meetup",
-        "region": "kansai_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "20~33세",
-          "500~1,100엔",
-          "낮 카페 정기"
-        ],
-        "schedule": "주간·주말 낮 정기 개최",
-        "location": "오사카 우메다·난바·교토",
-        "cost_and_rule": "500~1,100엔 (20~33세, 일본 번호 불필요)",
-        "summary": "우메다·난바·교토 중심의 20~33세 비음주 낮 카페 교류회 3종 묶음. 평일·주말 빈 슬롯 보강용.",
-        "source": "OneCafe 공식 / Meetup",
-        "url": "https://onecafe-osaka.jp/"
       },
       {
         "name": "[유튜브 실전 브이로그] 윤낭만 오사카 오하나(OHANA) 교류회 체험기",
@@ -3281,25 +3282,6 @@
     ],
     "fukuoka_w2": [
       {
-        "name": "Japanese Café in Fukuoka (1/28 목)",
-        "handle": "Meetup 하카타",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "평일 카페",
-          "800엔",
-          "하카타"
-        ],
-        "schedule": "2027-01-28(목) 17:00~18:30 확정 (정원 6명 초소규모 비음주)",
-        "location": "하카타역·기온역 GOOD SPACE",
-        "cost_and_rule": "참가비 800엔, Meetup 웹 신청",
-        "summary": "평점 4.8 정원 6명 초소규모 비음주 언어교환(800엔 · 06+07 가능). 1/28 목 19:00 네시건 직전 워밍업 최적.",
-        "source": "Meetup",
-        "url": "https://www.meetup.com/japanese-cafe-in-fukuoka-language-cultural-exchange/events/317830081/"
-      },
-      {
         "name": "URI 후쿠오카 9회 (1/30 토)",
         "handle": "@uri.fukuoka.official",
         "region": "fukuoka_w2",
@@ -3335,25 +3317,6 @@
         "summary": "사가대 학생 계정 등 학내 중심 채널만 존재해 현장 즉흥 매칭 불가. 1주차 애프터가 확정됐을 때만 잔류.",
         "source": "사전 리서치 검증",
         "url": "https://www.instagram.com/sagauniv_life/"
-      },
-      {
-        "name": "Fukuoka Language Exchange & Games (Cafe Meeple)",
-        "handle": "Meetup 텐진",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": true,
-        "tags": [
-          "1/29 금 저녁",
-          "1,000엔",
-          "보드게임"
-        ],
-        "schedule": "2027-01-29(금) 19:00~23:00",
-        "location": "후쿠오카 텐진 Cafe Meeple",
-        "cost_and_rule": "1,000엔 (일본 번호 불필요)",
-        "summary": "2주차 후쿠오카 잔류 시 금요일 저녁 텐진에서 가볍게 참여 가능한 보드게임·언어교류 모임.",
-        "source": "Meetup",
-        "url": "https://www.meetup.com/fukuoka-language-exchange-and-games/events/zqffxtykccbmc/"
       },
       {
         "name": "[유튜브 국내 예행연습] Douki 한일교류회 가이드",
@@ -3606,25 +3569,6 @@
         "summary": "후쿠오카 주말 1:1 매칭 심사제 채널. 연령·학생 조건 사전 확인 후 조건부 참고.",
         "source": "Instagram 실측",
         "url": "https://www.instagram.com/koikoi.one/"
-      },
-      {
-        "name": "韓国語で話せBAR (@korean.japan_bar · 06 단독)",
-        "handle": "@korean.japan_bar",
-        "region": "fukuoka_w2",
-        "friend_19_ok": false,
-        "no_jp_phone_ok": true,
-        "login_needed": false,
-        "tags": [
-          "06 단독 전용",
-          "한국어 코리안바",
-          "수~월 영업"
-        ],
-        "schedule": "1/2~ 수~월 19:00~24:00 (금·토 ~05:00, 화 휴무)",
-        "location": "후쿠오카 (프로필 구글맵 지점 확인)",
-        "cost_and_rule": "06 단독 전용 코리안 바",
-        "summary": "한국어로 대화하는 후쿠오카 코리안 바.",
-        "source": "Instagram 실측",
-        "url": "https://www.instagram.com/korean.japan_bar/"
       },
       {
         "name": "[일본어 선택 카드] 福岡ふらっとカフェ (후쿠오카현 공식 무료 카페)",
