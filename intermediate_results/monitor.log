@@ -81,3 +81,7 @@
 2027-01-01 03:55:10,625 [INFO] Live fetch miss: solo_w2_plan_c_kansai / FLIGHT_DOM
 2027-01-01 03:55:10,690 [INFO] Live fetch appended 4 rows
 2027-01-01 03:55:10,777 [INFO] Run completed: rows=101 alerts=5 fresh=3 skipped_outlier=0 skipped_expired=0
+2027-01-01 18:58:31,748 [INFO] Live fetch miss: solo_w2_plan_a_fukuoka / FLIGHT
+2027-01-01 18:58:53,716 [INFO] Live fetch miss: solo_w2_plan_c_kansai / FLIGHT_DOM
+2027-01-01 18:58:53,770 [INFO] Live fetch appended 6 rows
+2027-01-01 18:58:53,854 [INFO] Run completed: rows=107 alerts=2 fresh=2 skipped_outlier=0 skipped_expired=0
